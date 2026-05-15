@@ -1,0 +1,129 @@
+{
+  "generatedAt": "2026-03-17T14:14:19.785Z",
+  "basedOn": "data/reports/taxa_review_resolution.json",
+  "summary": {
+    "highPriorityExcludeCount": 6,
+    "removedFromCurrentDbCount": 0,
+    "alreadyAbsentCount": 6
+  },
+  "rows": [
+    {
+      "scientificName": "Hasora anura de Nicéville, 1889",
+      "canonicalName": "Hasora anura",
+      "family": "Hesperiidae",
+      "genus": "Hasora",
+      "occurrenceCount": 0,
+      "mappedProvinceCount": 0,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [],
+      "reasons": [
+        "无中国 occurrence 支撑",
+        "occurrence 记录偏少(0)",
+        "缺少中国省级映射支撑",
+        "建议从正式主库候选中剔除"
+      ],
+      "exclusionAction": "already_absent_marked_excluded",
+      "exclusionReason": "无中国 occurrence 支撑，且没有任何省级映射，保留会直接降低测试主数据可信度。",
+      "dbMatchedRows": []
+    },
+    {
+      "scientificName": "Plastingia naga de Nicéville, 1883",
+      "canonicalName": "Plastingia naga",
+      "family": "Hesperiidae",
+      "genus": "Plastingia",
+      "occurrenceCount": 0,
+      "mappedProvinceCount": 0,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [],
+      "reasons": [
+        "无中国 occurrence 支撑",
+        "occurrence 记录偏少(0)",
+        "缺少中国省级映射支撑",
+        "建议从正式主库候选中剔除"
+      ],
+      "exclusionAction": "already_absent_marked_excluded",
+      "exclusionReason": "无中国 occurrence 支撑，且没有任何省级映射，保留会直接降低测试主数据可信度。",
+      "dbMatchedRows": []
+    },
+    {
+      "scientificName": "Rapala rhoecus de Nicéville, 1895",
+      "canonicalName": "Rapala rhoecus",
+      "family": "Lycaenidae",
+      "genus": "Rapala",
+      "occurrenceCount": 0,
+      "mappedProvinceCount": 0,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [],
+      "reasons": [
+        "无中国 occurrence 支撑",
+        "occurrence 记录偏少(0)",
+        "缺少中国省级映射支撑",
+        "建议从正式主库候选中剔除"
+      ],
+      "exclusionAction": "already_absent_marked_excluded",
+      "exclusionReason": "无中国 occurrence 支撑，且没有任何省级映射，保留会直接降低测试主数据可信度。",
+      "dbMatchedRows": []
+    },
+    {
+      "scientificName": "Celaenorrhinus patula de Nicéville, 1889",
+      "canonicalName": "Celaenorrhinus patula",
+      "family": "Hesperiidae",
+      "genus": "Celaenorrhinus",
+      "occurrenceCount": 0,
+      "mappedProvinceCount": 0,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [],
+      "reasons": [
+        "无中国 occurrence 支撑",
+        "occurrence 记录偏少(0)",
+        "缺少中国省级映射支撑",
+        "建议从正式主库候选中剔除"
+      ],
+      "exclusionAction": "already_absent_marked_excluded",
+      "exclusionReason": "无中国 occurrence 支撑，且没有任何省级映射，保留会直接降低测试主数据可信度。",
+      "dbMatchedRows": []
+    },
+    {
+      "scientificName": "Cheritra freja (Fabricius, 1793)",
+      "canonicalName": "Cheritra freja",
+      "family": "Lycaenidae",
+      "genus": "Cheritra",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 0,
+      "outsideChinaCount": 1,
+      "rawRegionSamples": [
+        "Kachin"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)",
+        "缺少中国省级映射支撑",
+        "疑似非中国地区记录",
+        "建议从正式主库候选中剔除"
+      ],
+      "exclusionAction": "already_absent_marked_excluded",
+      "exclusionReason": "仅出现境外地区痕迹，缺乏中国省级映射，不应保留在中国测试主数据中。",
+      "dbMatchedRows": []
+    },
+    {
+      "scientificName": "Jamides caerulea (Druce, 1873)",
+      "canonicalName": "Jamides caerulea",
+      "family": "Lycaenidae",
+      "genus": "Jamides",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 0,
+      "outsideChinaCount": 1,
+      "rawRegionSamples": [
+        "Kachin"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)",
+        "缺少中国省级映射支撑",
+        "疑似非中国地区记录",
+        "建议从正式主库候选中剔除"
+      ],
+      "exclusionAction": "already_absent_marked_excluded",
+      "exclusionReason": "仅出现境外地区痕迹，缺乏中国省级映射，不应保留在中国测试主数据中。",
+      "dbMatchedRows": []
+    }
+  ]
+}

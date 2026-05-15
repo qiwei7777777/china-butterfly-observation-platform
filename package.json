@@ -1,0 +1,63 @@
+{
+  "name": "china-butterfly-observation-platform",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "db:generate": "prisma generate",
+    "db:migrate": "prisma migrate dev",
+    "db:seed": "tsx prisma/seed.ts",
+    "build:taxonomy": "tsx scripts/build-taxonomy.ts",
+    "build:distribution": "tsx scripts/build-distribution.ts",
+    "build:dataset": "tsx scripts/run-full-build.ts",
+    "import:generated": "tsx scripts/import-generated-dataset.ts",
+    "dataset:full": "npm run build:dataset && npm run import:generated",
+    "import:regions": "tsx scripts/import-regions.ts",
+    "import:taxa": "tsx scripts/import-taxa.ts",
+    "import:vernacular": "tsx scripts/import-vernacular.ts",
+    "import:distribution": "tsx scripts/import-distribution.ts",
+    "import:observations": "tsx scripts/import-observations.ts",
+    "link:synonyms": "tsx scripts/link-synonyms.ts",
+    "build:first-batch": "tsx scripts/build-first-batch-dataset.ts",
+    "dataset:first-batch": "npm run build:first-batch && npm run import:generated",
+    "build:first-batch:v2": "tsx scripts/build-first-batch-dataset-v2.ts",
+    "dataset:review:v2": "tsx scripts/review-first-batch-v2.ts",
+    "dataset:resolve:v2": "tsx scripts/resolve-v2-review.ts",
+    "import:processed:test": "tsx scripts/import-processed-test-dataset.ts"
+  },
+  "prisma": {
+    "seed": "tsx prisma/seed.ts"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.5.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "d3": "^7.9.0",
+    "echarts": "^5.6.0",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.511.0",
+    "next": "^15.2.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwind-merge": "^3.3.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/d3": "^7.4.3",
+    "@types/leaflet": "^1.9.18",
+    "@types/node": "^22.13.14",
+    "@types/react": "^19.0.12",
+    "@types/react-dom": "^19.0.4",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.22.0",
+    "eslint-config-next": "^15.2.2",
+    "postcss": "^8.5.3",
+    "prisma": "^6.5.0",
+    "tailwindcss": "^3.4.17",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}

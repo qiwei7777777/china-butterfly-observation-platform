@@ -1,0 +1,16 @@
+{
+  "generatedAt": "2026-03-16T04:24:36.975Z",
+  "acceptedSpecies": 554,
+  "synonymRows": 420,
+  "distributionRows": 2024,
+  "mappedProvinceCount": 33,
+  "chineseVernacularCount": 0,
+  "reportCounts": {
+    "taxaReviewNeeded": 119,
+    "nonChinaTaxaCandidates": 2,
+    "chineseNameGaps": 554,
+    "unmappedRegionAliases": 1,
+    "outsideChinaDistributionRows": 1,
+    "unmatchedDistributionTaxa": 175
+  }
+}

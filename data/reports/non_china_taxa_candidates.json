@@ -1,0 +1,36 @@
+{
+  "generatedAt": "2026-03-16T04:24:23.970Z",
+  "count": 2,
+  "rows": [
+    {
+      "scientificName": "Cheritra freja (Fabricius, 1793)",
+      "canonicalName": "Cheritra freja",
+      "family": "Lycaenidae",
+      "occurrenceCount": 1,
+      "outsideChinaCount": 1,
+      "rawRegionSamples": [
+        "Kachin"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)",
+        "缺少中国省级映射支撑",
+        "疑似非中国地区记录"
+      ]
+    },
+    {
+      "scientificName": "Jamides caerulea (Druce, 1873)",
+      "canonicalName": "Jamides caerulea",
+      "family": "Lycaenidae",
+      "occurrenceCount": 1,
+      "outsideChinaCount": 1,
+      "rawRegionSamples": [
+        "Kachin"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)",
+        "缺少中国省级映射支撑",
+        "疑似非中国地区记录"
+      ]
+    }
+  ]
+}

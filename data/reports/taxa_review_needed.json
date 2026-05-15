@@ -1,0 +1,1795 @@
+{
+  "generatedAt": "2026-03-16T04:24:23.971Z",
+  "count": 119,
+  "rows": [
+    {
+      "scientificName": "Hasora anura de Nicéville, 1889",
+      "canonicalName": "Hasora anura",
+      "family": "Hesperiidae",
+      "genus": "Hasora",
+      "occurrenceCount": 0,
+      "mappedProvinceCount": 0,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [],
+      "reasons": [
+        "无中国 occurrence 支撑",
+        "occurrence 记录偏少(0)",
+        "缺少中国省级映射支撑"
+      ]
+    },
+    {
+      "scientificName": "Plastingia naga de Nicéville, 1883",
+      "canonicalName": "Plastingia naga",
+      "family": "Hesperiidae",
+      "genus": "Plastingia",
+      "occurrenceCount": 0,
+      "mappedProvinceCount": 0,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [],
+      "reasons": [
+        "无中国 occurrence 支撑",
+        "occurrence 记录偏少(0)",
+        "缺少中国省级映射支撑"
+      ]
+    },
+    {
+      "scientificName": "Rapala rhoecus de Nicéville, 1895",
+      "canonicalName": "Rapala rhoecus",
+      "family": "Lycaenidae",
+      "genus": "Rapala",
+      "occurrenceCount": 0,
+      "mappedProvinceCount": 0,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [],
+      "reasons": [
+        "无中国 occurrence 支撑",
+        "occurrence 记录偏少(0)",
+        "缺少中国省级映射支撑"
+      ]
+    },
+    {
+      "scientificName": "Aeromachus piceus Leech, 1894",
+      "canonicalName": "Aeromachus piceus",
+      "family": "Hesperiidae",
+      "genus": "Aeromachus",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Zhejiang"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Aglais caschmirensis",
+      "canonicalName": "Aglais caschmirensis",
+      "family": "Nymphalidae",
+      "genus": "Aglais",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Aglais ladakensis",
+      "canonicalName": "Aglais ladakensis",
+      "family": "Nymphalidae",
+      "genus": "Aglais",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Xizang"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Agriades pheretiades (Eversmann, 1843)",
+      "canonicalName": "Agriades pheretiades",
+      "family": "Lycaenidae",
+      "genus": "Agriades",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Xinjiang Uygur"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Aldania raddei (Bremer, 1861)",
+      "canonicalName": "Aldania raddei",
+      "family": "Nymphalidae",
+      "genus": "Aldania",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Heilongjiang"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Ampittia dalailama (Mabille, 1876)",
+      "canonicalName": "Ampittia dalailama",
+      "family": "Hesperiidae",
+      "genus": "Ampittia",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Ampittia nanus (Leech, 1890)",
+      "canonicalName": "Ampittia nanus",
+      "family": "Hesperiidae",
+      "genus": "Ampittia",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Zhejiang"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Ancistroides nigrita (Latreille, 1824)",
+      "canonicalName": "Ancistroides nigrita",
+      "family": "Hesperiidae",
+      "genus": "Ancistroides",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Anthene emolus (Godart, 1823)",
+      "canonicalName": "Anthene emolus",
+      "family": "Lycaenidae",
+      "genus": "Anthene",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Apatura nycteis (Ménétriés, 1859)",
+      "canonicalName": "Apatura nycteis",
+      "family": "Nymphalidae",
+      "genus": "Apatura",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Beijing"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Aporia genestieri Oberthür, 1902",
+      "canonicalName": "Aporia genestieri",
+      "family": "Pieridae",
+      "genus": "Aporia",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Aporia leucodice (Eversmann, 1843)",
+      "canonicalName": "Aporia leucodice",
+      "family": "Pieridae",
+      "genus": "Aporia",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Xinjiang Uygur"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Aporia procris Leech, 1890",
+      "canonicalName": "Aporia procris",
+      "family": "Pieridae",
+      "genus": "Aporia",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Qinghai"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Araschnia davidis Poujade, 1885",
+      "canonicalName": "Araschnia davidis",
+      "family": "Nymphalidae",
+      "genus": "Araschnia",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Hubei"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Arhopala eumolphus (Cramer, 1782)",
+      "canonicalName": "Arhopala eumolphus",
+      "family": "Lycaenidae",
+      "genus": "Arhopala",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Ariadne merione (Cramer, 1779)",
+      "canonicalName": "Ariadne merione",
+      "family": "Nymphalidae",
+      "genus": "Ariadne",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Aricia agestis (Denis & Schiffermüller), 1775",
+      "canonicalName": "Aricia agestis",
+      "family": "Lycaenidae",
+      "genus": "Aricia",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Xinjiang Uygur"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Artopoetes pryeri (Murray, 1873)",
+      "canonicalName": "Artopoetes pryeri",
+      "family": "Lycaenidae",
+      "genus": "Artopoetes",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Liaoning"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Bhutanitis thaidina (Blanchard, 1871)",
+      "canonicalName": "Bhutanitis thaidina",
+      "family": "Papilionidae",
+      "genus": "Bhutanitis",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Sichuan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Bibasis etelka (Hewitson, 1871)",
+      "canonicalName": "Bibasis etelka",
+      "family": "Hesperiidae",
+      "genus": "Bibasis",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Byasa alcinous (Klug, 1836)",
+      "canonicalName": "Byasa alcinous",
+      "family": "Papilionidae",
+      "genus": "Byasa",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Jilin"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Byasa crassipes (Oberthür, 1879)",
+      "canonicalName": "Byasa crassipes",
+      "family": "Papilionidae",
+      "genus": "Byasa",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Byasa impediens (Seitz, 1907)",
+      "canonicalName": "Byasa impediens",
+      "family": "Papilionidae",
+      "genus": "Byasa",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Anhui"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Caerulea coeligena (Oberthür, 1876)",
+      "canonicalName": "Caerulea coeligena",
+      "family": "Lycaenidae",
+      "genus": "Caerulea",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Henan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Caltoris tulsi (de Nicéville, 1883)",
+      "canonicalName": "Caltoris tulsi",
+      "family": "Hesperiidae",
+      "genus": "Caltoris",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Capila pennicillatum (de Nicéville, 1892)",
+      "canonicalName": "Capila pennicillatum",
+      "family": "Hesperiidae",
+      "genus": "Capila",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Fujian"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Capila phanaeus (Hewitson, 1867)",
+      "canonicalName": "Capila phanaeus",
+      "family": "Hesperiidae",
+      "genus": "Capila",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Capila pieridoides",
+      "canonicalName": "Capila pieridoides",
+      "family": "Hesperiidae",
+      "genus": "Capila",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Guangdong"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Carterocephalus christophi Grum-Grshimailo, 1891",
+      "canonicalName": "Carterocephalus christophi",
+      "family": "Hesperiidae",
+      "genus": "Carterocephalus",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Sichuan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Carterocephalus dieckmanni Graeser, 1888",
+      "canonicalName": "Carterocephalus dieckmanni",
+      "family": "Hesperiidae",
+      "genus": "Carterocephalus",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Beijing"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Carterocephalus houangty Oberthür, 1886",
+      "canonicalName": "Carterocephalus houangty",
+      "family": "Hesperiidae",
+      "genus": "Carterocephalus",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Catochrysops panormus (Felder, 1860)",
+      "canonicalName": "Catochrysops panormus",
+      "family": "Lycaenidae",
+      "genus": "Catochrysops",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Hainan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Catochrysops strabo (Fabricius, 1793)",
+      "canonicalName": "Catochrysops strabo",
+      "family": "Lycaenidae",
+      "genus": "Catochrysops",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Catopsilia scylla (Linnaeus, 1763)",
+      "canonicalName": "Catopsilia scylla",
+      "family": "Pieridae",
+      "genus": "Catopsilia",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Hainan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Celaenorrhinus consanguinea Leech, 1891",
+      "canonicalName": "Celaenorrhinus consanguinea",
+      "family": "Hesperiidae",
+      "genus": "Celaenorrhinus",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Celaenorrhinus patula de Nicéville, 1889",
+      "canonicalName": "Celaenorrhinus patula",
+      "family": "Hesperiidae",
+      "genus": "Celaenorrhinus",
+      "occurrenceCount": 0,
+      "mappedProvinceCount": 0,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [],
+      "reasons": [
+        "无中国 occurrence 支撑",
+        "occurrence 记录偏少(0)",
+        "缺少中国省级映射支撑"
+      ]
+    },
+    {
+      "scientificName": "Celastrina filipjevi (Riley, 1934)",
+      "canonicalName": "Celastrina filipjevi",
+      "family": "Lycaenidae",
+      "genus": "Celastrina",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Liaoning"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Celastrina morsheadi (Evans, 1915)",
+      "canonicalName": "Celastrina morsheadi",
+      "family": "Lycaenidae",
+      "genus": "Celastrina",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Celastrina sugitanii (Matsumura, 1927)",
+      "canonicalName": "Celastrina sugitanii",
+      "family": "Lycaenidae",
+      "genus": "Celastrina",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Henan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Cheritra freja (Fabricius, 1793)",
+      "canonicalName": "Cheritra freja",
+      "family": "Lycaenidae",
+      "genus": "Cheritra",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 0,
+      "outsideChinaCount": 1,
+      "rawRegionSamples": [
+        "Kachin"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)",
+        "缺少中国省级映射支撑",
+        "疑似非中国地区记录"
+      ]
+    },
+    {
+      "scientificName": "Choaspes subcaudata (C.Felder & R.Felder, 1867)",
+      "canonicalName": "Choaspes subcaudata",
+      "family": "Hesperiidae",
+      "genus": "Choaspes",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Chrysozephyrus mushaellus (Matsumura, 1938)",
+      "canonicalName": "Chrysozephyrus mushaellus",
+      "family": "Lycaenidae",
+      "genus": "Chrysozephyrus",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Zhejiang"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Chrysozephyrus souleana (Riley, 1939)",
+      "canonicalName": "Chrysozephyrus souleana",
+      "family": "Lycaenidae",
+      "genus": "Chrysozephyrus",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Chrysozephyrus watsoni (Evans, 1927)",
+      "canonicalName": "Chrysozephyrus watsoni",
+      "family": "Lycaenidae",
+      "genus": "Chrysozephyrus",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Cirrochroa aoris Doubleday, 1847",
+      "canonicalName": "Cirrochroa aoris",
+      "family": "Nymphalidae",
+      "genus": "Cirrochroa",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Clossiana selenis (Eversmann, 1837)",
+      "canonicalName": "Clossiana selenis",
+      "family": "Nymphalidae",
+      "genus": "Clossiana",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Heilongjiang"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Coenonympha hero (Linnaeus, 1761)",
+      "canonicalName": "Coenonympha hero",
+      "family": "Nymphalidae",
+      "genus": "Coenonympha",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Hebei"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Coenonympha pamphilus (Linnaeus, 1758)",
+      "canonicalName": "Coenonympha pamphilus",
+      "family": "Nymphalidae",
+      "genus": "Coenonympha",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Xinjiang Uygur"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Coladenia agni (de Nicéville, 1883)",
+      "canonicalName": "Coladenia agni",
+      "family": "Hesperiidae",
+      "genus": "Coladenia",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Coladenia buchananii (de Nicéville, 1889)",
+      "canonicalName": "Coladenia buchananii",
+      "family": "Hesperiidae",
+      "genus": "Coladenia",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Colias heos (Herbst, 1792)",
+      "canonicalName": "Colias heos",
+      "family": "Pieridae",
+      "genus": "Colias",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Nei Mongol"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Colias staudingeri Alphéraky, 1881",
+      "canonicalName": "Colias staudingeri",
+      "family": "Pieridae",
+      "genus": "Colias",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Xinjiang Uygur"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Colias tyche (Böber, 1812)",
+      "canonicalName": "Colias tyche",
+      "family": "Pieridae",
+      "genus": "Colias",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Nei Mongol"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Colias wanda",
+      "canonicalName": "Colias wanda",
+      "family": "Pieridae",
+      "genus": "Colias",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Qinghai"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Cupido minimus Füssly, 1775",
+      "canonicalName": "Cupido minimus",
+      "family": "Lycaenidae",
+      "genus": "Cupido",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Gansu"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Cupitha purreea (Moore, 1877)",
+      "canonicalName": "Cupitha purreea",
+      "family": "Hesperiidae",
+      "genus": "Cupitha",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Hainan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Cyrestis themire Honrath, 1884",
+      "canonicalName": "Cyrestis themire",
+      "family": "Nymphalidae",
+      "genus": "Cyrestis",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Hainan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Dercas nina Mell, 1913",
+      "canonicalName": "Dercas nina",
+      "family": "Pieridae",
+      "genus": "Dercas",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Zhejiang"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Deudorix sankakuhonis (Matsumura, 1938)",
+      "canonicalName": "Deudorix sankakuhonis",
+      "family": "Lycaenidae",
+      "genus": "Deudorix",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Anhui"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Dilipa morgiana (Westwood, 1850)",
+      "canonicalName": "Dilipa morgiana",
+      "family": "Nymphalidae",
+      "genus": "Dilipa",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Discophora sondaica Boisduval, 1836",
+      "canonicalName": "Discophora sondaica",
+      "family": "Nymphalidae",
+      "genus": "Discophora",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "North"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Discophora timora",
+      "canonicalName": "Discophora timora",
+      "family": "Nymphalidae",
+      "genus": "Discophora",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Drupadia scaeva",
+      "canonicalName": "Drupadia scaeva",
+      "family": "Lycaenidae",
+      "genus": "Drupadia",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Elymnias malelas (Hewitson, 1863)",
+      "canonicalName": "Elymnias malelas",
+      "family": "Nymphalidae",
+      "genus": "Elymnias",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Erionota grandis (Leech, 1890)",
+      "canonicalName": "Erionota grandis",
+      "family": "Hesperiidae",
+      "genus": "Erionota",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Hubei"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Euploea sylvester (Fabricius, 1793)",
+      "canonicalName": "Euploea sylvester",
+      "family": "Nymphalidae",
+      "genus": "Euploea",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Hainan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Euthalia monina Fabricius, 1787",
+      "canonicalName": "Euthalia monina",
+      "family": "Nymphalidae",
+      "genus": "Euthalia",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Hainan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Everes sebrus (Hübner, 1824)",
+      "canonicalName": "Everes sebrus",
+      "family": "Lycaenidae",
+      "genus": "Everes",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Xinjiang Uygur"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Faunis aerope Leech, 1890",
+      "canonicalName": "Faunis aerope",
+      "family": "Nymphalidae",
+      "genus": "Faunis",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Guangdong"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Faunis canens Hübner",
+      "canonicalName": "Faunis canens",
+      "family": "Nymphalidae",
+      "genus": "Faunis",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Favonius korshunovi",
+      "canonicalName": "Favonius korshunovi",
+      "family": "Lycaenidae",
+      "genus": "Favonius",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Beijing"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Freyeria putli (Kollar)",
+      "canonicalName": "Freyeria putli",
+      "family": "Lycaenidae",
+      "genus": "Freyeria",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Gandaca harina (Horsfield, 1829)",
+      "canonicalName": "Gandaca harina",
+      "family": "Pieridae",
+      "genus": "Gandaca",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Gangara thyrsis (Fabricius, 1775)",
+      "canonicalName": "Gangara thyrsis",
+      "family": "Hesperiidae",
+      "genus": "Gangara",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Hainan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Ginzia frivaldsky (Lederer, 1855)",
+      "canonicalName": "Ginzia frivaldsky",
+      "family": "Lycaenidae",
+      "genus": "Ginzia",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Heilongjiang"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Gonepteryx maxima Butler, 1885",
+      "canonicalName": "Gonepteryx maxima",
+      "family": "Pieridae",
+      "genus": "Gonepteryx",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Gonerilia seraphim (Oberthür, 1886)",
+      "canonicalName": "Gonerilia seraphim",
+      "family": "Lycaenidae",
+      "genus": "Gonerilia",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Graphium aristeus (Stoll, 1780)",
+      "canonicalName": "Graphium aristeus",
+      "family": "Papilionidae",
+      "genus": "Graphium",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Hainan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Graphium mandarinus (Oberthür, 1879)",
+      "canonicalName": "Graphium mandarinus",
+      "family": "Papilionidae",
+      "genus": "Graphium",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Sichuan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Graphium sichuanica (Koiwaya, 1993)",
+      "canonicalName": "Graphium sichuanica",
+      "family": "Papilionidae",
+      "genus": "Graphium",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Sichuan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Halpe zema (Hewitson, 1877)",
+      "canonicalName": "Halpe zema",
+      "family": "Hesperiidae",
+      "genus": "Halpe",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Hasora taminatus (Hübner, 1818)",
+      "canonicalName": "Hasora taminatus",
+      "family": "Hesperiidae",
+      "genus": "Hasora",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Hainan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Herona marathus Doubleday, 1848",
+      "canonicalName": "Herona marathus",
+      "family": "Nymphalidae",
+      "genus": "Herona",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Hypolimnas misippus Linnaeus, 1764",
+      "canonicalName": "Hypolimnas misippus",
+      "family": "Nymphalidae",
+      "genus": "Hypolimnas",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Hainan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Ideopsis similis (Linnaeus, 1758)",
+      "canonicalName": "Ideopsis similis",
+      "family": "Nymphalidae",
+      "genus": "Ideopsis",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Guangxi"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Jamides caerulea (Druce, 1873)",
+      "canonicalName": "Jamides caerulea",
+      "family": "Lycaenidae",
+      "genus": "Jamides",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 0,
+      "outsideChinaCount": 1,
+      "rawRegionSamples": [
+        "Kachin"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)",
+        "缺少中国省级映射支撑",
+        "疑似非中国地区记录"
+      ]
+    },
+    {
+      "scientificName": "Jamides elpis",
+      "canonicalName": "Jamides elpis",
+      "family": "Lycaenidae",
+      "genus": "Jamides",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Koruthaialos rubecula (Plötz, 1882)",
+      "canonicalName": "Koruthaialos rubecula",
+      "family": "Hesperiidae",
+      "genus": "Koruthaialos",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Lelecella limenitoides Oberthür, 1890",
+      "canonicalName": "Lelecella limenitoides",
+      "family": "Nymphalidae",
+      "genus": "Lelecella",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Henan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Leptalina unicolor (Bremer & Grey, 1853)",
+      "canonicalName": "Leptalina unicolor",
+      "family": "Hesperiidae",
+      "genus": "Leptalina",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Beijing"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Lethe andersoni (Atkinson, 1871)",
+      "canonicalName": "Lethe andersoni",
+      "family": "Nymphalidae",
+      "genus": "Lethe",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Lethe dura (Marshall, 1882)",
+      "canonicalName": "Lethe dura",
+      "family": "Nymphalidae",
+      "genus": "Lethe",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Guangdong"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Lethe rohria Fabricius, 1787",
+      "canonicalName": "Lethe rohria",
+      "family": "Nymphalidae",
+      "genus": "Lethe",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Guangdong"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Lethe sura (Doubleday, 1849)",
+      "canonicalName": "Lethe sura",
+      "family": "Nymphalidae",
+      "genus": "Lethe",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Guangdong"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Limenitis doerriesi Staudinger, 1892",
+      "canonicalName": "Limenitis doerriesi",
+      "family": "Nymphalidae",
+      "genus": "Limenitis",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Zhejiang"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Limenitis moltrechti Kardakoff, 1928",
+      "canonicalName": "Limenitis moltrechti",
+      "family": "Nymphalidae",
+      "genus": "Limenitis",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Beijing"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Limenitis sydyi Lederer, 1853",
+      "canonicalName": "Limenitis sydyi",
+      "family": "Nymphalidae",
+      "genus": "Limenitis",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Zhejiang"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Luehdorfia puziloi (Erschoff, 1872)",
+      "canonicalName": "Luehdorfia puziloi",
+      "family": "Papilionidae",
+      "genus": "Luehdorfia",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Jilin"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Lycaena ouang (Oberthür, 1891)",
+      "canonicalName": "Lycaena ouang",
+      "family": "Lycaenidae",
+      "genus": "Lycaena",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Mandarinia regalis (Leech, 1889)",
+      "canonicalName": "Mandarinia regalis",
+      "family": "Nymphalidae",
+      "genus": "Mandarinia",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Zhejiang"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Maneca bhotea (Moore, 1884)",
+      "canonicalName": "Maneca bhotea",
+      "family": "Lycaenidae",
+      "genus": "Maneca",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Melitaea didymoides Eversmann, 1847",
+      "canonicalName": "Melitaea didymoides",
+      "family": "Nymphalidae",
+      "genus": "Melitaea",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Beijing"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Melitaea romanovi Grum-Grshimailo, 1891",
+      "canonicalName": "Melitaea romanovi",
+      "family": "Nymphalidae",
+      "genus": "Melitaea",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Gansu"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Mycalesis perseus Fabricius, 1775",
+      "canonicalName": "Mycalesis perseus",
+      "family": "Nymphalidae",
+      "genus": "Mycalesis",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Mycalesis visala Moore, 1857",
+      "canonicalName": "Mycalesis visala",
+      "family": "Nymphalidae",
+      "genus": "Mycalesis",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Neptis beroe Leech, 1890",
+      "canonicalName": "Neptis beroe",
+      "family": "Nymphalidae",
+      "genus": "Neptis",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Hunan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Neptis manasa Moore, 1857",
+      "canonicalName": "Neptis manasa",
+      "family": "Nymphalidae",
+      "genus": "Neptis",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Guangdong"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Neptis philyra Ménétriés, 1859",
+      "canonicalName": "Neptis philyra",
+      "family": "Nymphalidae",
+      "genus": "Neptis",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Guangdong"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Neptis sankara (Kollar, 1844)",
+      "canonicalName": "Neptis sankara",
+      "family": "Nymphalidae",
+      "genus": "Neptis",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Zhejiang"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Neptis speyeri Staudinger, 1887",
+      "canonicalName": "Neptis speyeri",
+      "family": "Nymphalidae",
+      "genus": "Neptis",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Zhejiang"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Ochlodes linga Evans, 1939",
+      "canonicalName": "Ochlodes linga",
+      "family": "Hesperiidae",
+      "genus": "Ochlodes",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Zhejiang"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Ochlodes thibetana (Oberthür, 1886)",
+      "canonicalName": "Ochlodes thibetana",
+      "family": "Hesperiidae",
+      "genus": "Ochlodes",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Orthomiella pontis (Elwes, 1887)",
+      "canonicalName": "Orthomiella pontis",
+      "family": "Lycaenidae",
+      "genus": "Orthomiella",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Orthomiella rantaizana Wileman, 1910",
+      "canonicalName": "Orthomiella rantaizana",
+      "family": "Lycaenidae",
+      "genus": "Orthomiella",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Yunnan"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Pantoporia hordonia (Stoll, 1790)",
+      "canonicalName": "Pantoporia hordonia",
+      "family": "Nymphalidae",
+      "genus": "Pantoporia",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Tai Po"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    },
+    {
+      "scientificName": "Pantoporia recurva (Leech, 1892)",
+      "canonicalName": "Pantoporia recurva",
+      "family": "Nymphalidae",
+      "genus": "Pantoporia",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 1,
+      "outsideChinaCount": 0,
+      "rawRegionSamples": [
+        "Hubei"
+      ],
+      "reasons": [
+        "occurrence 记录偏少(1)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,381 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum TaxonomicStatus {
+  accepted
+  synonym
+  misapplied
+  unresolved
+}
+
+enum TaxonRank {
+  kingdom
+  phylum
+  class
+  order
+  superfamily
+  family
+  subfamily
+  tribe
+  genus
+  subgenus
+  species
+  subspecies
+}
+
+enum RegionLevel {
+  country
+  province
+  city
+  county
+  custom
+}
+
+enum DistributionStatus {
+  present
+  endemic
+  introduced
+  doubtful
+  historical
+}
+
+enum BasisOfRecord {
+  HumanObservation
+  PreservedSpecimen
+  MachineObservation
+  MaterialSample
+}
+
+enum MediaType {
+  image
+  audio
+  video
+}
+
+enum SexType {
+  male
+  female
+  mixed
+  unknown
+}
+
+enum LifeStageType {
+  egg
+  larva
+  pupa
+  adult
+  unknown
+}
+
+enum UserRole {
+  admin
+  researcher
+  member
+}
+
+enum ReferenceSourceType {
+  paper
+  book
+  website
+  database
+}
+
+enum TaxonReferenceRelationType {
+  description_source
+  distribution_source
+  image_source
+  taxonomy_source
+}
+
+enum OccurrenceStatus {
+  present
+  absent
+}
+
+enum CollectionTargetLevel {
+  dream
+  priority
+  normal
+}
+
+model Taxon {
+  id                    String             @id @default(cuid())
+  taxonID               String?            @unique
+  parentTaxonId         String?            @map("parent_taxon_id")
+  acceptedTaxonId       String?            @map("accepted_taxon_id")
+  scientificName        String
+  authorship            String?
+  canonicalName         String
+  chineseName           String?            @map("chinese_name")
+  englishName           String?            @map("english_name")
+  taxonRank             TaxonRank          @map("taxon_rank")
+  taxonomicStatus       TaxonomicStatus    @default(accepted) @map("taxonomic_status")
+  kingdom               String?
+  phylum                String?
+  className             String?            @map("class_name")
+  orderName             String?            @map("order_name")
+  superfamily           String?
+  family                String?
+  subfamily             String?
+  tribe                 String?
+  genus                 String?
+  subgenus              String?
+  specificEpithet       String?            @map("specific_epithet")
+  infraspecificEpithet  String?            @map("infraspecific_epithet")
+  nameAccordingTo       String?            @map("name_according_to")
+  namePublishedIn       String?            @map("name_published_in")
+  remarks               String?
+  isButterfly           Boolean            @default(true) @map("is_butterfly")
+  createdAt             DateTime           @default(now()) @map("created_at")
+  updatedAt             DateTime           @updatedAt @map("updated_at")
+  parentTaxon           Taxon?             @relation("TaxonHierarchy", fields: [parentTaxonId], references: [id], onDelete: SetNull)
+  childTaxa             Taxon[]            @relation("TaxonHierarchy")
+  acceptedTaxon         Taxon?             @relation("TaxonSynonymy", fields: [acceptedTaxonId], references: [id], onDelete: SetNull)
+  synonyms              Taxon[]            @relation("TaxonSynonymy")
+  vernacularNames       VernacularName[]
+  descriptions          TaxonDescription[]
+  taxonReferences       TaxonReference[]
+  distributions         TaxonDistribution[]
+  observationRecords    ObservationRecord[]
+  mediaAssets           MediaAsset[]
+  collectionTargets     CollectionTarget[]
+
+  @@unique([scientificName, taxonomicStatus])
+  @@index([scientificName])
+  @@index([canonicalName])
+  @@index([chineseName])
+  @@index([taxonRank])
+  @@index([parentTaxonId])
+  @@map("taxa")
+}
+
+model VernacularName {
+  id             String   @id @default(cuid())
+  taxonId        String   @map("taxon_id")
+  languageCode   String   @map("language_code")
+  vernacularName String   @map("vernacular_name")
+  isPreferred    Boolean  @default(false) @map("is_preferred")
+  source         String?
+  remarks        String?
+  taxon          Taxon    @relation(fields: [taxonId], references: [id], onDelete: Cascade)
+
+  @@unique([taxonId, languageCode, vernacularName])
+  @@index([vernacularName])
+  @@map("vernacular_names")
+}
+
+model TaxonDescription {
+  id                     String   @id @default(cuid())
+  taxonId                String   @unique @map("taxon_id")
+  diagnosis              String?
+  morphologyMale         String?  @map("morphology_male")
+  morphologyFemale       String?  @map("morphology_female")
+  immatureStages         String?  @map("immature_stages")
+  hostPlantsText         String?  @map("host_plants_text")
+  nectarPlantsText       String?  @map("nectar_plants_text")
+  habitat                String?
+  behavior               String?
+  phenology              String?
+  conservationStatus     String?  @map("conservation_status")
+  endemicity             String?
+  rarityLevel            String?  @map("rarity_level")
+  chinaDistributionText  String?  @map("china_distribution_text")
+  globalDistributionText String?  @map("global_distribution_text")
+  notes                  String?
+  updatedAt              DateTime @updatedAt @map("updated_at")
+  taxon                  Taxon    @relation(fields: [taxonId], references: [id], onDelete: Cascade)
+
+  @@map("taxon_descriptions")
+}
+
+model Reference {
+  id                 String                @id @default(cuid())
+  title              String
+  authors            String?
+  year               Int?
+  journalOrPublisher String?               @map("journal_or_publisher")
+  url                String?
+  doi                String?
+  citationText       String?               @map("citation_text")
+  sourceType         ReferenceSourceType   @map("source_type")
+  notes              String?
+  taxonReferences    TaxonReference[]
+  distributionUses   TaxonDistribution[]
+  mediaAssets        MediaAsset[]
+
+  @@map("references")
+}
+
+model TaxonReference {
+  id           String                     @id @default(cuid())
+  taxonId      String                     @map("taxon_id")
+  referenceId  String                     @map("reference_id")
+  relationType TaxonReferenceRelationType @map("relation_type")
+  notes        String?
+  taxon        Taxon                      @relation(fields: [taxonId], references: [id], onDelete: Cascade)
+  reference    Reference                  @relation(fields: [referenceId], references: [id], onDelete: Cascade)
+
+  @@unique([taxonId, referenceId, relationType])
+  @@map("taxon_references")
+}
+
+model AdministrativeRegion {
+  id               String                 @id @default(cuid())
+  parentRegionId   String?                @map("parent_region_id")
+  regionName       String                 @map("region_name")
+  regionCode       String?                @unique @map("region_code")
+  regionLevel      RegionLevel            @map("region_level")
+  centerLatitude   Float?                 @map("center_latitude")
+  centerLongitude  Float?                 @map("center_longitude")
+  sortOrder        Int                    @default(0) @map("sort_order")
+  isActive         Boolean                @default(true) @map("is_active")
+  parentRegion     AdministrativeRegion?  @relation("RegionHierarchy", fields: [parentRegionId], references: [id], onDelete: SetNull)
+  childRegions     AdministrativeRegion[] @relation("RegionHierarchy")
+  taxonDistributions TaxonDistribution[]
+  observationEvents ObservationEvent[]
+  collectionTargets CollectionTarget[]
+
+  @@unique([parentRegionId, regionName, regionLevel])
+  @@index([parentRegionId])
+  @@map("administrative_regions")
+}
+
+model TaxonDistribution {
+  id                String             @id @default(cuid())
+  taxonId           String             @map("taxon_id")
+  regionId          String             @map("region_id")
+  distributionStatus DistributionStatus @map("distribution_status")
+  sourceReferenceId String?            @map("source_reference_id")
+  note              String?
+  taxon             Taxon              @relation(fields: [taxonId], references: [id], onDelete: Cascade)
+  region            AdministrativeRegion @relation(fields: [regionId], references: [id], onDelete: Cascade)
+  sourceReference   Reference?         @relation(fields: [sourceReferenceId], references: [id], onDelete: SetNull)
+
+  @@unique([taxonId, regionId])
+  @@index([regionId])
+  @@index([taxonId])
+  @@map("taxon_distributions")
+}
+
+model ObservationEvent {
+  id                            String              @id @default(cuid())
+  userId                        String?             @map("user_id")
+  eventDate                     DateTime            @map("event_date")
+  eventTime                     String?             @map("event_time")
+  endDate                       DateTime?           @map("end_date")
+  basisOfRecord                 BasisOfRecord       @map("basis_of_record")
+  recordedBy                    String?             @map("recorded_by")
+  identifiedBy                  String?             @map("identified_by")
+  samplingProtocol              String?             @map("sampling_protocol")
+  fieldNumber                   String?             @map("field_number")
+  locality                      String?
+  regionId                      String?             @map("region_id")
+  decimalLatitude               Float?              @map("decimal_latitude")
+  decimalLongitude              Float?              @map("decimal_longitude")
+  coordinateUncertaintyInMeters Float?              @map("coordinate_uncertainty_in_meters")
+  geodeticDatum                 String?             @map("geodetic_datum")
+  elevationInMeters             Float?              @map("elevation_in_meters")
+  habitat                       String?
+  weather                       String?
+  notes                         String?
+  createdAt                     DateTime            @default(now()) @map("created_at")
+  updatedAt                     DateTime            @updatedAt @map("updated_at")
+  user                          User?               @relation(fields: [userId], references: [id], onDelete: SetNull)
+  region                        AdministrativeRegion? @relation(fields: [regionId], references: [id], onDelete: SetNull)
+  observationRecords            ObservationRecord[]
+  mediaAssets                   MediaAsset[]
+
+  @@index([regionId])
+  @@index([eventDate])
+  @@map("observation_events")
+}
+
+model ObservationRecord {
+  id                      String           @id @default(cuid())
+  eventId                 String           @map("event_id")
+  taxonId                 String           @map("taxon_id")
+  individualCount         Int?             @map("individual_count")
+  sex                     SexType          @default(unknown)
+  lifeStage               LifeStageType    @default(unknown) @map("life_stage")
+  behavior                String?
+  identificationQualifier String?          @map("identification_qualifier")
+  identified              Boolean          @default(false)
+  occurrenceStatus        OccurrenceStatus @default(present) @map("occurrence_status")
+  establishmentMeans      String?          @map("establishment_means")
+  remarks                 String?
+  createdAt               DateTime         @default(now()) @map("created_at")
+  updatedAt               DateTime         @updatedAt @map("updated_at")
+  event                   ObservationEvent @relation(fields: [eventId], references: [id], onDelete: Cascade)
+  taxon                   Taxon            @relation(fields: [taxonId], references: [id], onDelete: Cascade)
+  mediaAssets             MediaAsset[]
+
+  @@index([taxonId])
+  @@index([eventId])
+  @@map("observation_records")
+}
+
+model MediaAsset {
+  id                  String             @id @default(cuid())
+  taxonId             String?            @map("taxon_id")
+  observationRecordId String?            @map("observation_record_id")
+  observationEventId  String?            @map("observation_event_id")
+  mediaType           MediaType          @map("media_type")
+  url                 String
+  thumbnailUrl        String?            @map("thumbnail_url")
+  title               String?
+  caption             String?
+  photographer        String?
+  copyrightHolder     String?            @map("copyright_holder")
+  license             String?
+  sourceReferenceId   String?            @map("source_reference_id")
+  shotDate            DateTime?          @map("shot_date")
+  sortOrder           Int                @default(0) @map("sort_order")
+  isPrimary           Boolean            @default(false) @map("is_primary")
+  taxon               Taxon?             @relation(fields: [taxonId], references: [id], onDelete: SetNull)
+  observationRecord   ObservationRecord? @relation(fields: [observationRecordId], references: [id], onDelete: SetNull)
+  observationEvent    ObservationEvent?  @relation(fields: [observationEventId], references: [id], onDelete: SetNull)
+  sourceReference     Reference?         @relation(fields: [sourceReferenceId], references: [id], onDelete: SetNull)
+
+  @@index([taxonId])
+  @@index([observationRecordId])
+  @@index([observationEventId])
+  @@map("media_assets")
+}
+
+model User {
+  id                String             @id @default(cuid())
+  email             String             @unique
+  username          String             @unique
+  passwordHash      String             @map("password_hash")
+  role              UserRole           @default(member)
+  displayName       String?            @map("display_name")
+  avatarUrl         String?            @map("avatar_url")
+  createdAt         DateTime           @default(now()) @map("created_at")
+  updatedAt         DateTime           @updatedAt @map("updated_at")
+  observationEvents ObservationEvent[]
+  collectionTargets CollectionTarget[]
+
+  @@map("users")
+}
+
+model CollectionTarget {
+  id             String                @id @default(cuid())
+  userId         String                @map("user_id")
+  taxonId        String                @map("taxon_id")
+  targetLevel    CollectionTargetLevel @map("target_level")
+  targetRegionId String?               @map("target_region_id")
+  notes          String?
+  createdAt      DateTime              @default(now()) @map("created_at")
+  user           User                  @relation(fields: [userId], references: [id], onDelete: Cascade)
+  taxon          Taxon                 @relation(fields: [taxonId], references: [id], onDelete: Cascade)
+  targetRegion   AdministrativeRegion? @relation(fields: [targetRegionId], references: [id], onDelete: SetNull)
+
+  @@unique([userId, taxonId, targetRegionId])
+  @@map("collection_targets")
+}

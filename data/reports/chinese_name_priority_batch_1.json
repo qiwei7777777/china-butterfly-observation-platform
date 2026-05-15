@@ -1,0 +1,1815 @@
+{
+  "generatedAt": "2026-03-17T14:14:19.834Z",
+  "basedOn": {
+    "acceptedSpeciesCount": 554,
+    "chineseNameGapCount": 554
+  },
+  "batch": "batch_1",
+  "batchSize": 100,
+  "rankingMethod": {
+    "note": "当前库没有独立页面访问日志，故使用页面访问代理分排序：occurrence 支撑 + 已导入分布 + 常见科/属权重。",
+    "formula": "pageAccessProxyScore = occurrenceCount*3 + distributionProvinceCount*4 + familyAcceptedSpeciesCount*0.5 + genusAcceptedSpeciesCount*0.25"
+  },
+  "rows": [
+    {
+      "rank": 1,
+      "scientificName": "Pieris rapae (Linnaeus, 1758)",
+      "canonicalName": "Pieris rapae",
+      "family": "Pieridae",
+      "genus": "Pieris",
+      "occurrenceCount": 372,
+      "distributionProvinceCount": 26,
+      "familyAcceptedSpeciesCount": 66,
+      "genusAcceptedSpeciesCount": 7,
+      "pageAccessProxyScore": 1254.75,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=372）",
+        "已有 26 条省级分布",
+        "属于高频科 Pieridae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 2,
+      "scientificName": "Delias pasithoe (Linnaeus, 1758)",
+      "canonicalName": "Delias pasithoe",
+      "family": "Pieridae",
+      "genus": "Delias",
+      "occurrenceCount": 241,
+      "distributionProvinceCount": 9,
+      "familyAcceptedSpeciesCount": 66,
+      "genusAcceptedSpeciesCount": 7,
+      "pageAccessProxyScore": 793.75,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=241）",
+        "已有 9 条省级分布",
+        "属于高频科 Pieridae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 3,
+      "scientificName": "Pseudozizeeria maha (Kollar, 1848)",
+      "canonicalName": "Pseudozizeeria maha",
+      "family": "Lycaenidae",
+      "genus": "Pseudozizeeria",
+      "occurrenceCount": 211,
+      "distributionProvinceCount": 20,
+      "familyAcceptedSpeciesCount": 126,
+      "genusAcceptedSpeciesCount": 1,
+      "pageAccessProxyScore": 776.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=211）",
+        "已有 20 条省级分布",
+        "属于高频科 Lycaenidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 4,
+      "scientificName": "Parnara guttatus (Bremer & Grey, 1853)",
+      "canonicalName": "Parnara guttatus",
+      "family": "Hesperiidae",
+      "genus": "Parnara",
+      "occurrenceCount": 208,
+      "distributionProvinceCount": 21,
+      "familyAcceptedSpeciesCount": 127,
+      "genusAcceptedSpeciesCount": 2,
+      "pageAccessProxyScore": 772,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=208）",
+        "已有 21 条省级分布",
+        "属于高频科 Hesperiidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 5,
+      "scientificName": "Papilio xuthus Linnaeus, 1767",
+      "canonicalName": "Papilio xuthus",
+      "family": "Papilionidae",
+      "genus": "Papilio",
+      "occurrenceCount": 210,
+      "distributionProvinceCount": 22,
+      "familyAcceptedSpeciesCount": 63,
+      "genusAcceptedSpeciesCount": 15,
+      "pageAccessProxyScore": 753.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=210）",
+        "已有 22 条省级分布",
+        "属于高频科 Papilionidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 6,
+      "scientificName": "Papilio polytes Linnaeus, 1758",
+      "canonicalName": "Papilio polytes",
+      "family": "Papilionidae",
+      "genus": "Papilio",
+      "occurrenceCount": 200,
+      "distributionProvinceCount": 18,
+      "familyAcceptedSpeciesCount": 63,
+      "genusAcceptedSpeciesCount": 15,
+      "pageAccessProxyScore": 707.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=200）",
+        "已有 18 条省级分布",
+        "属于高频科 Papilionidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 7,
+      "scientificName": "Graphium sarpedon (Linnaeus, 1758)",
+      "canonicalName": "Graphium sarpedon",
+      "family": "Papilionidae",
+      "genus": "Graphium",
+      "occurrenceCount": 174,
+      "distributionProvinceCount": 19,
+      "familyAcceptedSpeciesCount": 63,
+      "genusAcceptedSpeciesCount": 16,
+      "pageAccessProxyScore": 633.5,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=174）",
+        "已有 19 条省级分布",
+        "属于高频科 Papilionidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 8,
+      "scientificName": "Elkalyce argiades (Pallas, 1771)",
+      "canonicalName": "Elkalyce argiades",
+      "family": "Lycaenidae",
+      "genus": "Elkalyce",
+      "occurrenceCount": 160,
+      "distributionProvinceCount": 20,
+      "familyAcceptedSpeciesCount": 126,
+      "genusAcceptedSpeciesCount": 1,
+      "pageAccessProxyScore": 623.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=160）",
+        "已有 20 条省级分布",
+        "属于高频科 Lycaenidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 9,
+      "scientificName": "Colias poliographus Motschulsky, 1861",
+      "canonicalName": "Colias poliographus",
+      "family": "Pieridae",
+      "genus": "Colias",
+      "occurrenceCount": 165,
+      "distributionProvinceCount": 18,
+      "familyAcceptedSpeciesCount": 66,
+      "genusAcceptedSpeciesCount": 8,
+      "pageAccessProxyScore": 602,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=165）",
+        "已有 18 条省级分布",
+        "属于高频科 Pieridae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 10,
+      "scientificName": "Polygonia c-aureum (Linnaeus, 1758)",
+      "canonicalName": "Polygonia c-aureum",
+      "family": "Nymphalidae",
+      "genus": "Polygonia",
+      "occurrenceCount": 149,
+      "distributionProvinceCount": 16,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 2,
+      "pageAccessProxyScore": 597.5,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=149）",
+        "已有 16 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 11,
+      "scientificName": "Papilio bianor Cramer, 1777",
+      "canonicalName": "Papilio bianor",
+      "family": "Papilionidae",
+      "genus": "Papilio",
+      "occurrenceCount": 152,
+      "distributionProvinceCount": 18,
+      "familyAcceptedSpeciesCount": 63,
+      "genusAcceptedSpeciesCount": 15,
+      "pageAccessProxyScore": 563.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=152）",
+        "已有 18 条省级分布",
+        "属于高频科 Papilionidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 12,
+      "scientificName": "Pieris canidia (Sparrman, 1768)",
+      "canonicalName": "Pieris canidia",
+      "family": "Pieridae",
+      "genus": "Pieris",
+      "occurrenceCount": 123,
+      "distributionProvinceCount": 19,
+      "familyAcceptedSpeciesCount": 66,
+      "genusAcceptedSpeciesCount": 7,
+      "pageAccessProxyScore": 479.75,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=123）",
+        "已有 19 条省级分布",
+        "属于高频科 Pieridae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 13,
+      "scientificName": "Sericinus montela Gray, 1852",
+      "canonicalName": "Sericinus montela",
+      "family": "Papilionidae",
+      "genus": "Sericinus",
+      "occurrenceCount": 128,
+      "distributionProvinceCount": 12,
+      "familyAcceptedSpeciesCount": 63,
+      "genusAcceptedSpeciesCount": 1,
+      "pageAccessProxyScore": 463.75,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=128）",
+        "已有 12 条省级分布",
+        "属于高频科 Papilionidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 14,
+      "scientificName": "Lycaena phlaeas (Linnaeus, 1761)",
+      "canonicalName": "Lycaena phlaeas",
+      "family": "Lycaenidae",
+      "genus": "Lycaena",
+      "occurrenceCount": 113,
+      "distributionProvinceCount": 15,
+      "familyAcceptedSpeciesCount": 126,
+      "genusAcceptedSpeciesCount": 5,
+      "pageAccessProxyScore": 463.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=113）",
+        "已有 15 条省级分布",
+        "属于高频科 Lycaenidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 15,
+      "scientificName": "Vanessa indica (Herbst, 1794)",
+      "canonicalName": "Vanessa indica",
+      "family": "Nymphalidae",
+      "genus": "Vanessa",
+      "occurrenceCount": 77,
+      "distributionProvinceCount": 18,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 2,
+      "pageAccessProxyScore": 389.5,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=77）",
+        "已有 18 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 16,
+      "scientificName": "Pelopidas mathias (Fabricius, 1798)",
+      "canonicalName": "Pelopidas mathias",
+      "family": "Hesperiidae",
+      "genus": "Pelopidas",
+      "occurrenceCount": 84,
+      "distributionProvinceCount": 15,
+      "familyAcceptedSpeciesCount": 127,
+      "genusAcceptedSpeciesCount": 5,
+      "pageAccessProxyScore": 376.75,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=84）",
+        "已有 15 条省级分布",
+        "属于高频科 Hesperiidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 17,
+      "scientificName": "Lampides boeticus (Linnaeus, 1767)",
+      "canonicalName": "Lampides boeticus",
+      "family": "Lycaenidae",
+      "genus": "Lampides",
+      "occurrenceCount": 83,
+      "distributionProvinceCount": 16,
+      "familyAcceptedSpeciesCount": 126,
+      "genusAcceptedSpeciesCount": 1,
+      "pageAccessProxyScore": 376.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=83）",
+        "已有 16 条省级分布",
+        "属于高频科 Lycaenidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 18,
+      "scientificName": "Rapala nissa (Kollar, 1848)",
+      "canonicalName": "Rapala nissa",
+      "family": "Lycaenidae",
+      "genus": "Rapala",
+      "occurrenceCount": 80,
+      "distributionProvinceCount": 13,
+      "familyAcceptedSpeciesCount": 126,
+      "genusAcceptedSpeciesCount": 3,
+      "pageAccessProxyScore": 355.75,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=80）",
+        "已有 13 条省级分布",
+        "属于高频科 Lycaenidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 19,
+      "scientificName": "Pachliopta aristolochiae (Fabricius, 1775)",
+      "canonicalName": "Pachliopta aristolochiae",
+      "family": "Papilionidae",
+      "genus": "Pachliopta",
+      "occurrenceCount": 86,
+      "distributionProvinceCount": 13,
+      "familyAcceptedSpeciesCount": 63,
+      "genusAcceptedSpeciesCount": 1,
+      "pageAccessProxyScore": 341.75,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=86）",
+        "已有 13 条省级分布",
+        "属于高频科 Papilionidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 20,
+      "scientificName": "Abraximorpha davidii (Mabille, 1876)",
+      "canonicalName": "Abraximorpha davidii",
+      "family": "Hesperiidae",
+      "genus": "Abraximorpha",
+      "occurrenceCount": 76,
+      "distributionProvinceCount": 12,
+      "familyAcceptedSpeciesCount": 127,
+      "genusAcceptedSpeciesCount": 1,
+      "pageAccessProxyScore": 339.75,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=76）",
+        "已有 12 条省级分布",
+        "属于高频科 Hesperiidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 21,
+      "scientificName": "Pieris latouchei Mell, 1939",
+      "canonicalName": "Pieris latouchei",
+      "family": "Pieridae",
+      "genus": "Pieris",
+      "occurrenceCount": 90,
+      "distributionProvinceCount": 5,
+      "familyAcceptedSpeciesCount": 66,
+      "genusAcceptedSpeciesCount": 7,
+      "pageAccessProxyScore": 324.75,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=90）",
+        "已有 5 条省级分布",
+        "属于高频科 Pieridae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 22,
+      "scientificName": "Pontia edusa (Fabricius, 1777)",
+      "canonicalName": "Pontia edusa",
+      "family": "Pieridae",
+      "genus": "Pontia",
+      "occurrenceCount": 76,
+      "distributionProvinceCount": 15,
+      "familyAcceptedSpeciesCount": 66,
+      "genusAcceptedSpeciesCount": 2,
+      "pageAccessProxyScore": 321.5,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=76）",
+        "已有 15 条省级分布",
+        "属于高频科 Pieridae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 23,
+      "scientificName": "Celastrina argiolus (Linnaeus, 1758)",
+      "canonicalName": "Celastrina argiolus",
+      "family": "Lycaenidae",
+      "genus": "Celastrina",
+      "occurrenceCount": 68,
+      "distributionProvinceCount": 11,
+      "familyAcceptedSpeciesCount": 126,
+      "genusAcceptedSpeciesCount": 6,
+      "pageAccessProxyScore": 312.5,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=68）",
+        "已有 11 条省级分布",
+        "属于高频科 Lycaenidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 24,
+      "scientificName": "Papilio maackii Ménétriés, 1859",
+      "canonicalName": "Papilio maackii",
+      "family": "Papilionidae",
+      "genus": "Papilio",
+      "occurrenceCount": 78,
+      "distributionProvinceCount": 10,
+      "familyAcceptedSpeciesCount": 63,
+      "genusAcceptedSpeciesCount": 15,
+      "pageAccessProxyScore": 309.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=78）",
+        "已有 10 条省级分布",
+        "属于高频科 Papilionidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 25,
+      "scientificName": "Anthocharis scolymus Butler, 1866",
+      "canonicalName": "Anthocharis scolymus",
+      "family": "Pieridae",
+      "genus": "Anthocharis",
+      "occurrenceCount": 75,
+      "distributionProvinceCount": 12,
+      "familyAcceptedSpeciesCount": 66,
+      "genusAcceptedSpeciesCount": 4,
+      "pageAccessProxyScore": 307,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=75）",
+        "已有 12 条省级分布",
+        "属于高频科 Pieridae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 26,
+      "scientificName": "Lobocla bifasciatus (Bremer & Grey, 1853)",
+      "canonicalName": "Lobocla bifasciatus",
+      "family": "Hesperiidae",
+      "genus": "Lobocla",
+      "occurrenceCount": 69,
+      "distributionProvinceCount": 8,
+      "familyAcceptedSpeciesCount": 127,
+      "genusAcceptedSpeciesCount": 2,
+      "pageAccessProxyScore": 303,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=69）",
+        "已有 8 条省级分布",
+        "属于高频科 Hesperiidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 27,
+      "scientificName": "Luthrodes pandava",
+      "canonicalName": "Luthrodes pandava",
+      "family": "Lycaenidae",
+      "genus": "Luthrodes",
+      "occurrenceCount": 62,
+      "distributionProvinceCount": 9,
+      "familyAcceptedSpeciesCount": 126,
+      "genusAcceptedSpeciesCount": 1,
+      "pageAccessProxyScore": 285.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=62）",
+        "已有 9 条省级分布",
+        "属于高频科 Lycaenidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 28,
+      "scientificName": "Erynnis montanus (Bremer, 1861)",
+      "canonicalName": "Erynnis montanus",
+      "family": "Hesperiidae",
+      "genus": "Erynnis",
+      "occurrenceCount": 56,
+      "distributionProvinceCount": 13,
+      "familyAcceptedSpeciesCount": 127,
+      "genusAcceptedSpeciesCount": 1,
+      "pageAccessProxyScore": 283.75,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=56）",
+        "已有 13 条省级分布",
+        "属于高频科 Hesperiidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 29,
+      "scientificName": "Junonia lemonias (Linnaeus, 1758)",
+      "canonicalName": "Junonia lemonias",
+      "family": "Nymphalidae",
+      "genus": "Junonia",
+      "occurrenceCount": 59,
+      "distributionProvinceCount": 4,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 6,
+      "pageAccessProxyScore": 280.5,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=59）",
+        "已有 4 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 30,
+      "scientificName": "Colias fieldii Ménétriès, 1855",
+      "canonicalName": "Colias fieldii",
+      "family": "Pieridae",
+      "genus": "Colias",
+      "occurrenceCount": 58,
+      "distributionProvinceCount": 17,
+      "familyAcceptedSpeciesCount": 66,
+      "genusAcceptedSpeciesCount": 8,
+      "pageAccessProxyScore": 277,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=58）",
+        "已有 17 条省级分布",
+        "属于高频科 Pieridae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 31,
+      "scientificName": "Telchinia issoria",
+      "canonicalName": "Telchinia issoria",
+      "family": "Nymphalidae",
+      "genus": "Acraea",
+      "occurrenceCount": 49,
+      "distributionProvinceCount": 10,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 1,
+      "pageAccessProxyScore": 273.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=49）",
+        "已有 10 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 32,
+      "scientificName": "Papilio paris Linnaeus, 1758",
+      "canonicalName": "Papilio paris",
+      "family": "Papilionidae",
+      "genus": "Papilio",
+      "occurrenceCount": 64,
+      "distributionProvinceCount": 11,
+      "familyAcceptedSpeciesCount": 63,
+      "genusAcceptedSpeciesCount": 15,
+      "pageAccessProxyScore": 271.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=64）",
+        "已有 11 条省级分布",
+        "属于高频科 Papilionidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 33,
+      "scientificName": "Junonia iphita (Cramer, 1782)",
+      "canonicalName": "Junonia iphita",
+      "family": "Nymphalidae",
+      "genus": "Junonia",
+      "occurrenceCount": 55,
+      "distributionProvinceCount": 4,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 6,
+      "pageAccessProxyScore": 268.5,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=55）",
+        "已有 4 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 34,
+      "scientificName": "Papilio machaon Linnaeus, 1758",
+      "canonicalName": "Papilio machaon",
+      "family": "Papilionidae",
+      "genus": "Papilio",
+      "occurrenceCount": 55,
+      "distributionProvinceCount": 17,
+      "familyAcceptedSpeciesCount": 63,
+      "genusAcceptedSpeciesCount": 15,
+      "pageAccessProxyScore": 268.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=55）",
+        "已有 17 条省级分布",
+        "属于高频科 Papilionidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 35,
+      "scientificName": "Neptis sappho Pallas, 1771",
+      "canonicalName": "Neptis sappho",
+      "family": "Nymphalidae",
+      "genus": "Neptis",
+      "occurrenceCount": 44,
+      "distributionProvinceCount": 11,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 15,
+      "pageAccessProxyScore": 265.75,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=44）",
+        "已有 11 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 36,
+      "scientificName": "Eurema mandarina",
+      "canonicalName": "Eurema mandarina",
+      "family": "Pieridae",
+      "genus": "Eurema",
+      "occurrenceCount": 63,
+      "distributionProvinceCount": 9,
+      "familyAcceptedSpeciesCount": 66,
+      "genusAcceptedSpeciesCount": 5,
+      "pageAccessProxyScore": 259.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=63）",
+        "已有 9 条省级分布",
+        "属于高频科 Pieridae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 37,
+      "scientificName": "Argynnis hyperbius (Linnaeus, 1763)",
+      "canonicalName": "Argynnis hyperbius",
+      "family": "Nymphalidae",
+      "genus": "Argynnis",
+      "occurrenceCount": 43,
+      "distributionProvinceCount": 10,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 3,
+      "pageAccessProxyScore": 255.75,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=43）",
+        "已有 10 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 38,
+      "scientificName": "Luehdorfia chinensis Leech, 1893",
+      "canonicalName": "Luehdorfia chinensis",
+      "family": "Papilionidae",
+      "genus": "Luehdorfia",
+      "occurrenceCount": 67,
+      "distributionProvinceCount": 3,
+      "familyAcceptedSpeciesCount": 63,
+      "genusAcceptedSpeciesCount": 3,
+      "pageAccessProxyScore": 245.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=67）",
+        "已有 3 条省级分布",
+        "属于高频科 Papilionidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 39,
+      "scientificName": "Libythea lepita Moore, 1857",
+      "canonicalName": "Libythea lepita",
+      "family": "Nymphalidae",
+      "genus": "Libythea",
+      "occurrenceCount": 38,
+      "distributionProvinceCount": 11,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 1,
+      "pageAccessProxyScore": 244.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=38）",
+        "已有 11 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 40,
+      "scientificName": "Bibasis gomata (Moore, 1865)",
+      "canonicalName": "Bibasis gomata",
+      "family": "Hesperiidae",
+      "genus": "Bibasis",
+      "occurrenceCount": 49,
+      "distributionProvinceCount": 7,
+      "familyAcceptedSpeciesCount": 127,
+      "genusAcceptedSpeciesCount": 3,
+      "pageAccessProxyScore": 239.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=49）",
+        "已有 7 条省级分布",
+        "属于高频科 Hesperiidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 41,
+      "scientificName": "Plebejus argyrognomon (Virgstrassir, 1779)",
+      "canonicalName": "Plebejus argyrognomon",
+      "family": "Lycaenidae",
+      "genus": "Plebejus",
+      "occurrenceCount": 46,
+      "distributionProvinceCount": 9,
+      "familyAcceptedSpeciesCount": 126,
+      "genusAcceptedSpeciesCount": 2,
+      "pageAccessProxyScore": 237.5,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=46）",
+        "已有 9 条省级分布",
+        "属于高频科 Lycaenidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 42,
+      "scientificName": "Vanessa cardui (Linnaeus, 1758)",
+      "canonicalName": "Vanessa cardui",
+      "family": "Nymphalidae",
+      "genus": "Vanessa",
+      "occurrenceCount": 30,
+      "distributionProvinceCount": 11,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 2,
+      "pageAccessProxyScore": 220.5,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=30）",
+        "已有 11 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 43,
+      "scientificName": "Astictopterus jama C.Felder & R.Felder, 1860",
+      "canonicalName": "Astictopterus jama",
+      "family": "Hesperiidae",
+      "genus": "Astictopterus",
+      "occurrenceCount": 37,
+      "distributionProvinceCount": 10,
+      "familyAcceptedSpeciesCount": 127,
+      "genusAcceptedSpeciesCount": 1,
+      "pageAccessProxyScore": 214.75,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=37）",
+        "已有 10 条省级分布",
+        "属于高频科 Hesperiidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 44,
+      "scientificName": "Papilio protenor Cramer, 1775",
+      "canonicalName": "Papilio protenor",
+      "family": "Papilionidae",
+      "genus": "Papilio",
+      "occurrenceCount": 43,
+      "distributionProvinceCount": 12,
+      "familyAcceptedSpeciesCount": 63,
+      "genusAcceptedSpeciesCount": 15,
+      "pageAccessProxyScore": 212.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=43）",
+        "已有 12 条省级分布",
+        "属于高频科 Papilionidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 45,
+      "scientificName": "Taraka hamada (Druce, 1875)",
+      "canonicalName": "Taraka hamada",
+      "family": "Lycaenidae",
+      "genus": "Taraka",
+      "occurrenceCount": 34,
+      "distributionProvinceCount": 10,
+      "familyAcceptedSpeciesCount": 126,
+      "genusAcceptedSpeciesCount": 1,
+      "pageAccessProxyScore": 205.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=34）",
+        "已有 10 条省级分布",
+        "属于高频科 Lycaenidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 46,
+      "scientificName": "Hestina assimilis (Linnaeus, 1758)",
+      "canonicalName": "Hestina assimilis",
+      "family": "Nymphalidae",
+      "genus": "Hestina",
+      "occurrenceCount": 26,
+      "distributionProvinceCount": 10,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 2,
+      "pageAccessProxyScore": 204.5,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=26）",
+        "已有 10 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 47,
+      "scientificName": "Isoteinon lamprospilus C.Felder & R.Felder, 1862",
+      "canonicalName": "Isoteinon lamprospilus",
+      "family": "Hesperiidae",
+      "genus": "Isoteinon",
+      "occurrenceCount": 33,
+      "distributionProvinceCount": 10,
+      "familyAcceptedSpeciesCount": 127,
+      "genusAcceptedSpeciesCount": 1,
+      "pageAccessProxyScore": 202.75,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=33）",
+        "已有 10 条省级分布",
+        "属于高频科 Hesperiidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 48,
+      "scientificName": "Udaspes folus (Cramer, 1775)",
+      "canonicalName": "Udaspes folus",
+      "family": "Hesperiidae",
+      "genus": "Udaspes",
+      "occurrenceCount": 34,
+      "distributionProvinceCount": 9,
+      "familyAcceptedSpeciesCount": 127,
+      "genusAcceptedSpeciesCount": 1,
+      "pageAccessProxyScore": 201.75,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=34）",
+        "已有 9 条省级分布",
+        "属于高频科 Hesperiidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 49,
+      "scientificName": "Danaus chrysippus (Linnaeus, 1758)",
+      "canonicalName": "Danaus chrysippus",
+      "family": "Nymphalidae",
+      "genus": "Danaus",
+      "occurrenceCount": 31,
+      "distributionProvinceCount": 5,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 2,
+      "pageAccessProxyScore": 199.5,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=31）",
+        "已有 5 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 50,
+      "scientificName": "Hypolimnas bolina (Linnaeus, 1758)",
+      "canonicalName": "Hypolimnas bolina",
+      "family": "Nymphalidae",
+      "genus": "Hypolimnas",
+      "occurrenceCount": 31,
+      "distributionProvinceCount": 5,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 2,
+      "pageAccessProxyScore": 199.5,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=31）",
+        "已有 5 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 51,
+      "scientificName": "Curetis acuta Moore, 1877",
+      "canonicalName": "Curetis acuta",
+      "family": "Lycaenidae",
+      "genus": "Curetis",
+      "occurrenceCount": 32,
+      "distributionProvinceCount": 9,
+      "familyAcceptedSpeciesCount": 126,
+      "genusAcceptedSpeciesCount": 1,
+      "pageAccessProxyScore": 195.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=32）",
+        "已有 9 条省级分布",
+        "属于高频科 Lycaenidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 52,
+      "scientificName": "Byasa mencius (Felder & Felder, 1862)",
+      "canonicalName": "Byasa mencius",
+      "family": "Papilionidae",
+      "genus": "Byasa",
+      "occurrenceCount": 39,
+      "distributionProvinceCount": 11,
+      "familyAcceptedSpeciesCount": 63,
+      "genusAcceptedSpeciesCount": 9,
+      "pageAccessProxyScore": 194.75,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=39）",
+        "已有 11 条省级分布",
+        "属于高频科 Papilionidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 53,
+      "scientificName": "Junonia almana (Linnaeus, 1758)",
+      "canonicalName": "Junonia almana",
+      "family": "Nymphalidae",
+      "genus": "Junonia",
+      "occurrenceCount": 22,
+      "distributionProvinceCount": 10,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 6,
+      "pageAccessProxyScore": 193.5,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=22）",
+        "已有 10 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 54,
+      "scientificName": "Polygonia c-album (Linnaeus, 1758)",
+      "canonicalName": "Polygonia c-album",
+      "family": "Nymphalidae",
+      "genus": "Polygonia",
+      "occurrenceCount": 23,
+      "distributionProvinceCount": 9,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 2,
+      "pageAccessProxyScore": 191.5,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=23）",
+        "已有 9 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 55,
+      "scientificName": "Aglais urticae (Linnaeus, 1758)",
+      "canonicalName": "Aglais urticae",
+      "family": "Nymphalidae",
+      "genus": "Aglais",
+      "occurrenceCount": 24,
+      "distributionProvinceCount": 8,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 4,
+      "pageAccessProxyScore": 191,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=24）",
+        "已有 8 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 56,
+      "scientificName": "Junonia orithya Linnaeus, 1758",
+      "canonicalName": "Junonia orithya",
+      "family": "Nymphalidae",
+      "genus": "Junonia",
+      "occurrenceCount": 25,
+      "distributionProvinceCount": 7,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 6,
+      "pageAccessProxyScore": 190.5,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=25）",
+        "已有 7 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 57,
+      "scientificName": "Catopsilia pomona (Fabricius, 1775)",
+      "canonicalName": "Catopsilia pomona",
+      "family": "Pieridae",
+      "genus": "Catopsilia",
+      "occurrenceCount": 42,
+      "distributionProvinceCount": 7,
+      "familyAcceptedSpeciesCount": 66,
+      "genusAcceptedSpeciesCount": 3,
+      "pageAccessProxyScore": 187.75,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=42）",
+        "已有 7 条省级分布",
+        "属于高频科 Pieridae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 58,
+      "scientificName": "Baoris leechi (Elwes & Edwards, 1897)",
+      "canonicalName": "Baoris leechi",
+      "family": "Hesperiidae",
+      "genus": "Baoris",
+      "occurrenceCount": 33,
+      "distributionProvinceCount": 6,
+      "familyAcceptedSpeciesCount": 127,
+      "genusAcceptedSpeciesCount": 2,
+      "pageAccessProxyScore": 187,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=33）",
+        "已有 6 条省级分布",
+        "属于高频科 Hesperiidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 59,
+      "scientificName": "Byasa confusus",
+      "canonicalName": "Byasa confusus",
+      "family": "Papilionidae",
+      "genus": "Byasa",
+      "occurrenceCount": 39,
+      "distributionProvinceCount": 9,
+      "familyAcceptedSpeciesCount": 63,
+      "genusAcceptedSpeciesCount": 9,
+      "pageAccessProxyScore": 186.75,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=39）",
+        "已有 9 条省级分布",
+        "属于高频科 Papilionidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 60,
+      "scientificName": "Cyrestis thyodamas Boisduval, 1836",
+      "canonicalName": "Cyrestis thyodamas",
+      "family": "Nymphalidae",
+      "genus": "Cyrestis",
+      "occurrenceCount": 24,
+      "distributionProvinceCount": 6,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 4,
+      "pageAccessProxyScore": 183,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=24）",
+        "已有 6 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 61,
+      "scientificName": "Tagiades litigiosa Möschler, 1878",
+      "canonicalName": "Tagiades litigiosa",
+      "family": "Hesperiidae",
+      "genus": "Tagiades",
+      "occurrenceCount": 29,
+      "distributionProvinceCount": 7,
+      "familyAcceptedSpeciesCount": 127,
+      "genusAcceptedSpeciesCount": 3,
+      "pageAccessProxyScore": 179.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=29）",
+        "已有 7 条省级分布",
+        "属于高频科 Hesperiidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 62,
+      "scientificName": "Cupha erymanthis (Drury, 1773)",
+      "canonicalName": "Cupha erymanthis",
+      "family": "Nymphalidae",
+      "genus": "Cupha",
+      "occurrenceCount": 23,
+      "distributionProvinceCount": 6,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 1,
+      "pageAccessProxyScore": 179.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=23）",
+        "已有 6 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 63,
+      "scientificName": "Pyrgus maculatus (Bremer & Grey, 1853)",
+      "canonicalName": "Pyrgus maculatus",
+      "family": "Hesperiidae",
+      "genus": "Pyrgus",
+      "occurrenceCount": 25,
+      "distributionProvinceCount": 9,
+      "familyAcceptedSpeciesCount": 127,
+      "genusAcceptedSpeciesCount": 2,
+      "pageAccessProxyScore": 175,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=25）",
+        "已有 9 条省级分布",
+        "属于高频科 Hesperiidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 64,
+      "scientificName": "Araschnia doris Leech, 1892",
+      "canonicalName": "Araschnia doris",
+      "family": "Nymphalidae",
+      "genus": "Araschnia",
+      "occurrenceCount": 20,
+      "distributionProvinceCount": 7,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 4,
+      "pageAccessProxyScore": 175,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=20）",
+        "已有 7 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 65,
+      "scientificName": "Hestina persimilis (Westwood)",
+      "canonicalName": "Hestina persimilis",
+      "family": "Nymphalidae",
+      "genus": "Hestina",
+      "occurrenceCount": 20,
+      "distributionProvinceCount": 7,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 2,
+      "pageAccessProxyScore": 174.5,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=20）",
+        "已有 7 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 66,
+      "scientificName": "Polyura narcaeus (Hewitson, 1854)",
+      "canonicalName": "Polyura narcaeus",
+      "family": "Nymphalidae",
+      "genus": "Polyura",
+      "occurrenceCount": 18,
+      "distributionProvinceCount": 8,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 4,
+      "pageAccessProxyScore": 173,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=18）",
+        "已有 8 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 67,
+      "scientificName": "Elymnias hypermnestra Linnaeus, 1763",
+      "canonicalName": "Elymnias hypermnestra",
+      "family": "Nymphalidae",
+      "genus": "Elymnias",
+      "occurrenceCount": 23,
+      "distributionProvinceCount": 4,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 4,
+      "pageAccessProxyScore": 172,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=23）",
+        "已有 4 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 68,
+      "scientificName": "Anthocharis bambusarum Oberthür, 1876",
+      "canonicalName": "Anthocharis bambusarum",
+      "family": "Pieridae",
+      "genus": "Anthocharis",
+      "occurrenceCount": 40,
+      "distributionProvinceCount": 4,
+      "familyAcceptedSpeciesCount": 66,
+      "genusAcceptedSpeciesCount": 4,
+      "pageAccessProxyScore": 170,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=40）",
+        "已有 4 条省级分布",
+        "属于高频科 Pieridae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 69,
+      "scientificName": "Papilio helenus Linnaeus, 1758",
+      "canonicalName": "Papilio helenus",
+      "family": "Papilionidae",
+      "genus": "Papilio",
+      "occurrenceCount": 32,
+      "distributionProvinceCount": 9,
+      "familyAcceptedSpeciesCount": 63,
+      "genusAcceptedSpeciesCount": 15,
+      "pageAccessProxyScore": 167.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=32）",
+        "已有 9 条省级分布",
+        "属于高频科 Papilionidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 70,
+      "scientificName": "Neptis hylas Linnaeus, 1758",
+      "canonicalName": "Neptis hylas",
+      "family": "Nymphalidae",
+      "genus": "Neptis",
+      "occurrenceCount": 19,
+      "distributionProvinceCount": 5,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 15,
+      "pageAccessProxyScore": 166.75,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=19）",
+        "已有 5 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 71,
+      "scientificName": "Odontoptilum angulata (Felder, 1862)",
+      "canonicalName": "Odontoptilum angulata",
+      "family": "Hesperiidae",
+      "genus": "Odontoptilum",
+      "occurrenceCount": 27,
+      "distributionProvinceCount": 4,
+      "familyAcceptedSpeciesCount": 127,
+      "genusAcceptedSpeciesCount": 1,
+      "pageAccessProxyScore": 160.75,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=27）",
+        "已有 4 条省级分布",
+        "属于高频科 Hesperiidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 72,
+      "scientificName": "Ixias pyrene (Linnaeus, 1764)",
+      "canonicalName": "Ixias pyrene",
+      "family": "Pieridae",
+      "genus": "Ixias",
+      "occurrenceCount": 33,
+      "distributionProvinceCount": 7,
+      "familyAcceptedSpeciesCount": 66,
+      "genusAcceptedSpeciesCount": 1,
+      "pageAccessProxyScore": 160.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=33）",
+        "已有 7 条省级分布",
+        "属于高频科 Pieridae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 73,
+      "scientificName": "Ypthima argus Butler, 1878",
+      "canonicalName": "Ypthima argus",
+      "family": "Nymphalidae",
+      "genus": "Ypthima",
+      "occurrenceCount": 16,
+      "distributionProvinceCount": 6,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 4,
+      "pageAccessProxyScore": 159,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=16）",
+        "已有 6 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 74,
+      "scientificName": "Kallima inachus Boisduval, 1836",
+      "canonicalName": "Kallima inachus",
+      "family": "Nymphalidae",
+      "genus": "Kallima",
+      "occurrenceCount": 14,
+      "distributionProvinceCount": 7,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 2,
+      "pageAccessProxyScore": 156.5,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=14）",
+        "已有 7 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 75,
+      "scientificName": "Lethe chandica (Moore, 1857)",
+      "canonicalName": "Lethe chandica",
+      "family": "Nymphalidae",
+      "genus": "Lethe",
+      "occurrenceCount": 13,
+      "distributionProvinceCount": 7,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 13,
+      "pageAccessProxyScore": 156.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=13）",
+        "已有 7 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 76,
+      "scientificName": "Charaxes bernardus (Fabricius, 1793)",
+      "canonicalName": "Charaxes bernardus",
+      "family": "Nymphalidae",
+      "genus": "Charaxes",
+      "occurrenceCount": 12,
+      "distributionProvinceCount": 8,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 1,
+      "pageAccessProxyScore": 154.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=12）",
+        "已有 8 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 77,
+      "scientificName": "Parathyma selenophora (Kollar, 1848)",
+      "canonicalName": "Parathyma selenophora",
+      "family": "Nymphalidae",
+      "genus": "Parathyma",
+      "occurrenceCount": 13,
+      "distributionProvinceCount": 7,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 5,
+      "pageAccessProxyScore": 154.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=13）",
+        "已有 7 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 78,
+      "scientificName": "Pseudocoladenia fabia (Evans, 1949)",
+      "canonicalName": "Pseudocoladenia fabia",
+      "family": "Hesperiidae",
+      "genus": "Pseudocoladenia",
+      "occurrenceCount": 22,
+      "distributionProvinceCount": 6,
+      "familyAcceptedSpeciesCount": 127,
+      "genusAcceptedSpeciesCount": 2,
+      "pageAccessProxyScore": 154,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=22）",
+        "已有 6 条省级分布",
+        "属于高频科 Hesperiidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 79,
+      "scientificName": "Danaus genutia (Cramer, 1779)",
+      "canonicalName": "Danaus genutia",
+      "family": "Nymphalidae",
+      "genus": "Danaus",
+      "occurrenceCount": 17,
+      "distributionProvinceCount": 4,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 2,
+      "pageAccessProxyScore": 153.5,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=17）",
+        "已有 4 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 80,
+      "scientificName": "Kallima sylvia (Cramer, 1776)",
+      "canonicalName": "Kallima sylvia",
+      "family": "Nymphalidae",
+      "genus": "Kallima",
+      "occurrenceCount": 21,
+      "distributionProvinceCount": 1,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 2,
+      "pageAccessProxyScore": 153.5,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=21）",
+        "已有 1 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 81,
+      "scientificName": "Polyommatus amorata",
+      "canonicalName": "Polyommatus amorata",
+      "family": "Lycaenidae",
+      "genus": "Polyommatus",
+      "occurrenceCount": 23,
+      "distributionProvinceCount": 5,
+      "familyAcceptedSpeciesCount": 126,
+      "genusAcceptedSpeciesCount": 2,
+      "pageAccessProxyScore": 152.5,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=23）",
+        "已有 5 条省级分布",
+        "属于高频科 Lycaenidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 82,
+      "scientificName": "Leptotes plinius (Fabricius, 1793)",
+      "canonicalName": "Leptotes plinius",
+      "family": "Lycaenidae",
+      "genus": "Leptotes",
+      "occurrenceCount": 19,
+      "distributionProvinceCount": 8,
+      "familyAcceptedSpeciesCount": 126,
+      "genusAcceptedSpeciesCount": 1,
+      "pageAccessProxyScore": 152.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=19）",
+        "已有 8 条省级分布",
+        "属于高频科 Lycaenidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 83,
+      "scientificName": "Parantica aglea (Stoll, 1782)",
+      "canonicalName": "Parantica aglea",
+      "family": "Nymphalidae",
+      "genus": "Parantica",
+      "occurrenceCount": 15,
+      "distributionProvinceCount": 5,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 3,
+      "pageAccessProxyScore": 151.75,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=15）",
+        "已有 5 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 84,
+      "scientificName": "Penthema adelma (Felder, 1862)",
+      "canonicalName": "Penthema adelma",
+      "family": "Nymphalidae",
+      "genus": "Penthema",
+      "occurrenceCount": 15,
+      "distributionProvinceCount": 5,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 1,
+      "pageAccessProxyScore": 151.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=15）",
+        "已有 5 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 85,
+      "scientificName": "Neope muirheadii (Felder, 1862)",
+      "canonicalName": "Neope muirheadii",
+      "family": "Nymphalidae",
+      "genus": "Neope",
+      "occurrenceCount": 12,
+      "distributionProvinceCount": 7,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 3,
+      "pageAccessProxyScore": 150.75,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=12）",
+        "已有 7 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 86,
+      "scientificName": "Thymelicus sylvatica (Bremer, 1861)",
+      "canonicalName": "Thymelicus sylvatica",
+      "family": "Hesperiidae",
+      "genus": "Thymelicus",
+      "occurrenceCount": 18,
+      "distributionProvinceCount": 8,
+      "familyAcceptedSpeciesCount": 127,
+      "genusAcceptedSpeciesCount": 2,
+      "pageAccessProxyScore": 150,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=18）",
+        "已有 8 条省级分布",
+        "属于高频科 Hesperiidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 87,
+      "scientificName": "Matapa aria (Moore, 1865)",
+      "canonicalName": "Matapa aria",
+      "family": "Hesperiidae",
+      "genus": "Matapa",
+      "occurrenceCount": 22,
+      "distributionProvinceCount": 5,
+      "familyAcceptedSpeciesCount": 127,
+      "genusAcceptedSpeciesCount": 2,
+      "pageAccessProxyScore": 150,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=22）",
+        "已有 5 条省级分布",
+        "属于高频科 Hesperiidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 88,
+      "scientificName": "Ampittia virgata (Leech, 1890)",
+      "canonicalName": "Ampittia virgata",
+      "family": "Hesperiidae",
+      "genus": "Ampittia",
+      "occurrenceCount": 15,
+      "distributionProvinceCount": 10,
+      "familyAcceptedSpeciesCount": 127,
+      "genusAcceptedSpeciesCount": 5,
+      "pageAccessProxyScore": 149.75,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=15）",
+        "已有 10 条省级分布",
+        "属于高频科 Hesperiidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 89,
+      "scientificName": "Choaspes benjaminii (Guérin-Méneville, 1843)",
+      "canonicalName": "Choaspes benjaminii",
+      "family": "Hesperiidae",
+      "genus": "Choaspes",
+      "occurrenceCount": 20,
+      "distributionProvinceCount": 6,
+      "familyAcceptedSpeciesCount": 127,
+      "genusAcceptedSpeciesCount": 3,
+      "pageAccessProxyScore": 148.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=20）",
+        "已有 6 条省级分布",
+        "属于高频科 Hesperiidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 90,
+      "scientificName": "Stibochiona nicea (Gray, 1846)",
+      "canonicalName": "Stibochiona nicea",
+      "family": "Nymphalidae",
+      "genus": "Stibochiona",
+      "occurrenceCount": 14,
+      "distributionProvinceCount": 5,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 1,
+      "pageAccessProxyScore": 148.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=14）",
+        "已有 5 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 91,
+      "scientificName": "Delias hyparete (Linnaeus, 1758)",
+      "canonicalName": "Delias hyparete",
+      "family": "Pieridae",
+      "genus": "Delias",
+      "occurrenceCount": 31,
+      "distributionProvinceCount": 5,
+      "familyAcceptedSpeciesCount": 66,
+      "genusAcceptedSpeciesCount": 7,
+      "pageAccessProxyScore": 147.75,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=31）",
+        "已有 5 条省级分布",
+        "属于高频科 Pieridae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 92,
+      "scientificName": "Suastus gremius (Fabricius, 1798)",
+      "canonicalName": "Suastus gremius",
+      "family": "Hesperiidae",
+      "genus": "Suastus",
+      "occurrenceCount": 21,
+      "distributionProvinceCount": 5,
+      "familyAcceptedSpeciesCount": 127,
+      "genusAcceptedSpeciesCount": 2,
+      "pageAccessProxyScore": 147,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=21）",
+        "已有 5 条省级分布",
+        "属于高频科 Hesperiidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 93,
+      "scientificName": "Faunis eumeus Drury, 1770",
+      "canonicalName": "Faunis eumeus",
+      "family": "Nymphalidae",
+      "genus": "Faunis",
+      "occurrenceCount": 16,
+      "distributionProvinceCount": 3,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 3,
+      "pageAccessProxyScore": 146.75,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=16）",
+        "已有 3 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 94,
+      "scientificName": "Euploea mulciber (Cramer, 1777)",
+      "canonicalName": "Euploea mulciber",
+      "family": "Nymphalidae",
+      "genus": "Euploea",
+      "occurrenceCount": 13,
+      "distributionProvinceCount": 5,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 4,
+      "pageAccessProxyScore": 146,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=13）",
+        "已有 5 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 95,
+      "scientificName": "Thoressa submacula (Leech, 1890)",
+      "canonicalName": "Thoressa submacula",
+      "family": "Hesperiidae",
+      "genus": "Thoressa",
+      "occurrenceCount": 22,
+      "distributionProvinceCount": 4,
+      "familyAcceptedSpeciesCount": 127,
+      "genusAcceptedSpeciesCount": 1,
+      "pageAccessProxyScore": 145.75,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=22）",
+        "已有 4 条省级分布",
+        "属于高频科 Hesperiidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 96,
+      "scientificName": "Jamides bochus Stoll, 1782",
+      "canonicalName": "Jamides bochus",
+      "family": "Lycaenidae",
+      "genus": "Jamides",
+      "occurrenceCount": 15,
+      "distributionProvinceCount": 9,
+      "familyAcceptedSpeciesCount": 126,
+      "genusAcceptedSpeciesCount": 5,
+      "pageAccessProxyScore": 145.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=15）",
+        "已有 9 条省级分布",
+        "属于高频科 Lycaenidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 97,
+      "scientificName": "Notocrypta curvifascia (C.Felder & R.Felder, 1862)",
+      "canonicalName": "Notocrypta curvifascia",
+      "family": "Hesperiidae",
+      "genus": "Notocrypta",
+      "occurrenceCount": 19,
+      "distributionProvinceCount": 6,
+      "familyAcceptedSpeciesCount": 127,
+      "genusAcceptedSpeciesCount": 3,
+      "pageAccessProxyScore": 145.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=19）",
+        "已有 6 条省级分布",
+        "属于高频科 Hesperiidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 98,
+      "scientificName": "Hebomoia glaucippe (Linnaeus, 1758)",
+      "canonicalName": "Hebomoia glaucippe",
+      "family": "Pieridae",
+      "genus": "Hebomoia",
+      "occurrenceCount": 29,
+      "distributionProvinceCount": 6,
+      "familyAcceptedSpeciesCount": 66,
+      "genusAcceptedSpeciesCount": 1,
+      "pageAccessProxyScore": 144.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=29）",
+        "已有 6 条省级分布",
+        "属于高频科 Pieridae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 99,
+      "scientificName": "Lethe confusa Aurivillius, 1897",
+      "canonicalName": "Lethe confusa",
+      "family": "Nymphalidae",
+      "genus": "Lethe",
+      "occurrenceCount": 13,
+      "distributionProvinceCount": 4,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 13,
+      "pageAccessProxyScore": 144.25,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=13）",
+        "已有 4 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    },
+    {
+      "rank": 100,
+      "scientificName": "Dilipa fenestra (Leech, 1891)",
+      "canonicalName": "Dilipa fenestra",
+      "family": "Nymphalidae",
+      "genus": "Dilipa",
+      "occurrenceCount": 11,
+      "distributionProvinceCount": 6,
+      "familyAcceptedSpeciesCount": 172,
+      "genusAcceptedSpeciesCount": 2,
+      "pageAccessProxyScore": 143.5,
+      "priorityReason": [
+        "页面访问代理分高（occurrence=11）",
+        "已有 6 条省级分布",
+        "属于高频科 Nymphalidae"
+      ],
+      "writeRecommendation": "先补首选中文名，确认来源后再补别名。"
+    }
+  ]
+}

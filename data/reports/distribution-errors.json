@@ -1,0 +1,4007 @@
+{
+  "stage": "normalize-distribution",
+  "generatedAt": "2026-03-16T04:24:24.036Z",
+  "errors": [],
+  "dropped": [
+    {
+      "reason": "outside-china region",
+      "scientificName": "Troides helena (Linnaeus, 1758)",
+      "province": "Kachin"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio epycides",
+      "province": "Jiangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio epycides",
+      "province": "Jiangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio epycides",
+      "province": "Jiangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio Linnaeus, 1758",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio epycides",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio Linnaeus, 1758",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio arcturus Westwood, 1842",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio epycides",
+      "province": "Guizhou"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio Linnaeus, 1758",
+      "province": "Jiangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio syfanius albosyfanius",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio epycides",
+      "province": "Jiangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio epycides",
+      "province": "Jiangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio epycides",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio epycides",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio Linnaeus, 1758",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio Linnaeus, 1758",
+      "province": "Hainan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio Linnaeus, 1758",
+      "province": "Hainan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio epycides",
+      "province": "Hunan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio epycides",
+      "province": "Hunan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio epycides",
+      "province": "Sichuan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio epycides",
+      "province": "Hunan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio castor Westwood, 1842",
+      "province": "Guizhou"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio Linnaeus, 1758",
+      "province": "Guangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio Linnaeus, 1758",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio Linnaeus, 1758",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio Linnaeus, 1758",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio Linnaeus, 1758",
+      "province": "Guangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio krishna Moore, 1857",
+      "province": "Xizang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio Linnaeus, 1758",
+      "province": "Guizhou"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio Linnaeus, 1758",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Parnassius patricius Niepelt, 1911",
+      "province": "Qinghai"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Parnassius orleans Oberthür, 1890",
+      "province": "Qinghai"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio Linnaeus, 1758",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Parnassius szechenyii Frivaldszky, 1886",
+      "province": "Qinghai"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Papilio syfanius Oberthür, 1886",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Parnassius acco Gray, 1853",
+      "province": "Qinghai"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Parnassius apollo (Linnaeus, 1758)",
+      "province": "Xinjiang Uygur"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Parnassius actius (Eversmann, 1843)",
+      "province": "Xinjiang Uygur"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Parnassius staudingeri infernalis",
+      "province": "Xinjiang Uygur"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Atrophaneura Reakirt, 1864",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Parnassius loxias Püngeler, 1901",
+      "province": "Xinjiang Uygur"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Troides aeacus kaguya Nakahara & Esaki, 1930",
+      "province": "Hainan"
+    },
+    {
+      "reason": "outside-china region",
+      "scientificName": "Troides helena (Linnaeus, 1758)",
+      "province": "Kachin"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Delias pasithoe pasithoe Linnaeus, 1767",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Pontia callidice (Hübner, 1800)",
+      "province": "Sichuan"
+    },
+    {
+      "reason": "中国境内省级映射失败",
+      "scientificName": "Colias poliographus Motschulsky, 1861",
+      "province": ""
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Talbotia naganum",
+      "province": "Jiangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Talbotia naganum",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Talbotia naganum",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Talbotia naganum",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Pieris krueperi Staudinger, 1860",
+      "province": "Xinjiang Uygur"
+    },
+    {
+      "reason": "中国境内省级映射失败",
+      "scientificName": "Pieris rapae (Linnaeus, 1758)",
+      "province": ""
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Pieris Hübner, 1819",
+      "province": "Qinghai"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Talbotia naganum",
+      "province": "Fujian"
+    },
+    {
+      "reason": "中国境内省级映射失败",
+      "scientificName": "Pieris melete Ménétriès, 1857",
+      "province": ""
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Delias pasithoe pasithoe Linnaeus, 1767",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "中国境内省级映射失败",
+      "scientificName": "Pieris canidia (Sparrman, 1768)",
+      "province": ""
+    },
+    {
+      "reason": "中国境内省级映射失败",
+      "scientificName": "Pieris rapae (Linnaeus, 1758)",
+      "province": ""
+    },
+    {
+      "reason": "中国境内省级映射失败",
+      "scientificName": "Eurema hecabe (Linnaeus, 1758)",
+      "province": ""
+    },
+    {
+      "reason": "中国境内省级映射失败",
+      "scientificName": "Eurema hecabe (Linnaeus, 1758)",
+      "province": ""
+    },
+    {
+      "reason": "中国境内省级映射失败",
+      "scientificName": "Eurema hecabe (Linnaeus, 1758)",
+      "province": ""
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Pareronia valeria (Cramer, 1776)",
+      "province": "Hainan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Delias pasithoe pasithoe Linnaeus, 1767",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Delias pasithoe pasithoe Linnaeus, 1767",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Delias pasithoe pasithoe Linnaeus, 1767",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Delias pasithoe pasithoe Linnaeus, 1767",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Delias pasithoe pasithoe Linnaeus, 1767",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Delias pasithoe pasithoe Linnaeus, 1767",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Delias pasithoe pasithoe Linnaeus, 1767",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Delias pasithoe pasithoe Linnaeus, 1767",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Delias pasithoe pasithoe Linnaeus, 1767",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Delias pasithoe pasithoe Linnaeus, 1767",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Delias pasithoe pasithoe Linnaeus, 1767",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Delias pasithoe pasithoe Linnaeus, 1767",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Delias pasithoe pasithoe Linnaeus, 1767",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Pieris dulcinea (Butler, 1882)",
+      "province": "Heilongjiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Moduza procris",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Symbrenthia hypselis assama Fruhstorfer, 1900",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Junonia iphita iphita",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Symbrenthia hypselis assama Fruhstorfer, 1900",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Junonia lemonias lemonias",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Parantica melaneus swinhoei (Moore, 1883)",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Mimathyma chevana",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Symbrenthia hypselis assama Fruhstorfer, 1900",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "中国境内省级映射失败",
+      "scientificName": "Cupha erymanthis (Drury, 1773)",
+      "province": ""
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Symbrenthia hypselis assama Fruhstorfer, 1900",
+      "province": "Guangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Sichuan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Shanghai"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Symbrenthia hypselis assama Fruhstorfer, 1900",
+      "province": "Hainan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Apatura Fabricius, 1807",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Sichuan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Symbrenthia hypselis assama Fruhstorfer, 1900",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Symbrenthia hypselis assama Fruhstorfer, 1900",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Sichuan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Symbrenthia hypselis assama Fruhstorfer, 1900",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Sichuan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Symbrenthia hypselis assama Fruhstorfer, 1900",
+      "province": "Guangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Symbrenthia hypselis assama Fruhstorfer, 1900",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Guizhou"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Guangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Guangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Parasarpa dudu",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "outside-china region",
+      "scientificName": "Telchinia issoria",
+      "province": "Kachin"
+    },
+    {
+      "reason": "outside-china region",
+      "scientificName": "Junonia atlites (Linnaeus, 1763)",
+      "province": "Kachin"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Symbrenthia hypselis assama Fruhstorfer, 1900",
+      "province": "Kachin"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tanaecia lepidea (Butler, 1868)",
+      "province": "Kachin"
+    },
+    {
+      "reason": "outside-china region",
+      "scientificName": "Symbrenthia hypselis Godart, 1823",
+      "province": "Kachin"
+    },
+    {
+      "reason": "outside-china region",
+      "scientificName": "Parantica aglea (Stoll, 1782)",
+      "province": "Kachin"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Symbrenthia hypselis assama Fruhstorfer, 1900",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Terinos atlita Fabricius, 1787",
+      "province": "Guangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Sumalia daraxa",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Sumalia daraxa",
+      "province": "Hainan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Symbrenthia hypselis assama Fruhstorfer, 1900",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Symbrenthia hypselis assama Fruhstorfer, 1900",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Hainan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Islands"
+    },
+    {
+      "reason": "outside-china region",
+      "scientificName": "Kallima sylvia (Cramer, 1776)",
+      "province": "Kachin"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Sichuan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "North"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Symbrenthia hypselis assama Fruhstorfer, 1900",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Ypthima asterope Klug, 1832",
+      "province": "Yuen Long"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Symbrenthia hypselis assama Fruhstorfer, 1900",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Symbrenthia hypselis assama Fruhstorfer, 1900",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Parantica melaneus swinhoei (Moore, 1883)",
+      "province": "Hunan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Apatura Fabricius, 1807",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Cyrestis thyodamas chinensis Martin, 1903",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Cyrestis thyodamas chinensis Martin, 1903",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Junonia lemonias lemonias",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Ypthima lisandra Cramer, 1782",
+      "province": "Yuen Long"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Hunan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Shanghai"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Vagrans egista (Cramer, 1780)",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Symbrenthia brabira Moore, 1872",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Symbrenthia hypselis assama Fruhstorfer, 1900",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Hebei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Tianjin"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Limenitis sulpitia",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Symbrenthia hypselis assama Fruhstorfer, 1900",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Vanessa indica indica",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Limenitis sulpitia",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Hunan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Limenitis sulpitia",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Limenitis sulpitia",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Junonia lemonias lemonias",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Lasiommata deidamia (Eversmann, 1851)",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Limenitis sulpitia",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Mycalesis Hübner, 1818",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Lasiommata deidamia (Eversmann, 1851)",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Helcyra Felder, 1860",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Mimathyma chevana",
+      "province": "Jiangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Shanghai"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Mimathyma schrencki (Ménétriès, 1859) Menetries, 1859",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Danaus genutia genutia",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "中国境内省级映射失败",
+      "scientificName": "Vanessa cardui (Linnaeus, 1758)",
+      "province": ""
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Polyura dolon (Westwood, 1848)",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Mimathyma chevana",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Lasiommata deidamia (Eversmann, 1851)",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Symbrenthia Hübner, 1819",
+      "province": "Sichuan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Lasiommata deidamia (Eversmann, 1851)",
+      "province": "Gansu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Limenitis sulpitia",
+      "province": "Jiangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Limenitis sulpitia",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Shanxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Helcyra Felder, 1860",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Melanargia Meigen, 1828",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Limenitis sulpitia",
+      "province": "Sichuan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Lasiommata deidamia (Eversmann, 1851)",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Prothoe franck",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Limenitis sulpitia",
+      "province": "Jiangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Mycalesis Hübner, 1818",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Junonia lemonias lemonias",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Lasiommata deidamia (Eversmann, 1851)",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Junonia lemonias lemonias",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "中国境内省级映射失败",
+      "scientificName": "Vanessa indica (Herbst, 1794)",
+      "province": ""
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Junonia lemonias lemonias",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "中国境内省级映射失败",
+      "scientificName": "Vanessa cardui (Linnaeus, 1758)",
+      "province": ""
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tanaecia Butler, 1869",
+      "province": "Guizhou"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Apatura Fabricius, 1807",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Junonia iphita iphita",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Helcyra Felder, 1860",
+      "province": "Hunan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Apatura Fabricius, 1807",
+      "province": "Chongqing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Symbrenthia hypselis assama Fruhstorfer, 1900",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Helcyra Felder, 1860",
+      "province": "Hunan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Mimathyma chevana",
+      "province": "Hunan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Mimathyma chevana",
+      "province": "Hunan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Sephisa chandra (Moore, 1857)",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Ragadia crisilda Hewitson, 1862",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Ladoga camilla misera (Rocci, 1930)",
+      "province": "Chongqing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Limenitis sulpitia",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Calinaga buddha davidis Oberthür, 1879",
+      "province": "Sichuan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Boeberia parmenio",
+      "province": "Nei Mongol"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Fabriciana adippe vorax (Butler, 1871)",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Fabriciana adippe vorax (Butler, 1871)",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Chalinga pratti",
+      "province": "Guizhou"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Junonia iphita iphita",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Sichuan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Speyeria aglaja (Linnaeus, 1758)",
+      "province": "Liaoning"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Limenitis sulpitia",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Limenitis sulpitia",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Symbrenthia hypselis assama Fruhstorfer, 1900",
+      "province": "Sichuan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Lasiommata deidamia (Eversmann, 1851)",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Limenitis sulpitia",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Phaedyma aspasia (Leech, 1890)",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Fabriciana adippe vorax (Butler, 1871)",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Lasiommata deidamia (Eversmann, 1851)",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Junonia iphita iphita",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Fabriciana adippe vorax (Butler, 1871)",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Lasiommata deidamia (Eversmann, 1851)",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Sephisa dichroa princeps (Fixsen, 1887)",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Euthalia undosa rickettsi Hall, 1930",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Sephisa dichroa princeps (Fixsen, 1887)",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Limenitis sulpitia",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Mimathyma schrencki (Ménétriès, 1859) Menetries, 1859",
+      "province": "Shaanxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Limenitis sulpitia",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Limenitis sulpitia",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Sephisa dichroa princeps (Fixsen, 1887)",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Kaniska canace",
+      "province": "Shanghai"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Limenitis sulpitia",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Stichophthalma howqua Westwood, 1851",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Apatura Fabricius, 1807",
+      "province": "Tuen Mun"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Limenitis sulpitia",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Abisara echeria Stoll, 1790",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Flos Doherty, 1889",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Sinthusa Moore, 1884",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Abisara echeria Stoll, 1790",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Abisara echeria Stoll, 1790",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Flos Doherty, 1889",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Dodona dipoea Hewitson, 1865",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Dodona durga Kollar & Redtenbacher, 1844",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia Tutt, 1908",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Dodona egeon Westwood",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Dodona egeon Westwood",
+      "province": "Sichuan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Abisara echeria Stoll, 1790",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Zizeeria karsandra (Moore, 1865)",
+      "province": "Tuen Mun"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Flos Doherty, 1889",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Shanxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Dodona egeon Westwood",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Flos Doherty, 1889",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Cheritra freja (Fabricius, 1793)",
+      "province": "Kachin"
+    },
+    {
+      "reason": "outside-china region",
+      "scientificName": "Pseudozizeeria maha (Kollar, 1848)",
+      "province": "Kachin"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Jamides caerulea (Druce, 1873)",
+      "province": "Kachin"
+    },
+    {
+      "reason": "outside-china region",
+      "scientificName": "Acytolepis puspa (Horsfield, 1828)",
+      "province": "Kachin"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Heliophorus tamu eventa Fruhstorfer, 1918",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Rapala rhoecus de Nicéville, 1895",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Abisara echeria Stoll, 1790",
+      "province": "Hainan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Abisara echeria Stoll, 1790",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Abisara echeria Stoll, 1790",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Ginzia Okano, 1941",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Shanghai"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Ahlbergia frivaldszkyi (Lederer) Lederer",
+      "province": "Jilin"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Ahlbergia frivaldszkyi (Lederer) Lederer",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Orthomiella pontis fukiensis Forster, 1941",
+      "province": "Anhui"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Orthomiella pontis fukiensis Forster, 1941",
+      "province": "Anhui"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Orthomiella pontis fukiensis Forster, 1941",
+      "province": "Anhui"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Orthomiella pontis fukiensis Forster, 1941",
+      "province": "Anhui"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Orthomiella pontis fukiensis Forster, 1941",
+      "province": "Anhui"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Anhui"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Orthomiella pontis fukiensis Forster, 1941",
+      "province": "Anhui"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia Tutt, 1908",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Dodona ouida Hewitson, 1865",
+      "province": "Jiangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Ginzia Okano, 1941",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Ahlbergia maoweiweii",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Dodona deodata Hewitson, 1876",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Dodona deodata Hewitson, 1876",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Ahlbergia maoweiweii",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Orthomiella pontis fukiensis Forster, 1941",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Shanxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Celastrina oreas",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Yamamotozephyrus Saigusa, 1993",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Ginzia Okano, 1941",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia Tutt, 1908",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia Tutt, 1908",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Dodona ouida Hewitson, 1865",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia Tutt, 1908",
+      "province": "Jiangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Neolycaena tengstraemi davidi (Oberthür, 1881)",
+      "province": "Gansu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Shaanxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Celastrina oreas",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Neolycaena tengstraemi davidi (Oberthür, 1881)",
+      "province": "Gansu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Sichuan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Teratozephyrus arisanus (Wileman, 1911)",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Abisara echeria Stoll, 1790",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Shanghai"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Chongqing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Orthomiella pontis fukiensis Forster, 1941",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Abisara echeria Stoll, 1790",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Yamamotozephyrus Saigusa, 1993",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "outside-china region",
+      "scientificName": "Lampides boeticus (Linnaeus, 1767)",
+      "province": "Kachin"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Anhui"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Anhui"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Dodona egeon Westwood",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "中国境内省级映射失败",
+      "scientificName": "Lycaena phlaeas (Linnaeus, 1761)",
+      "province": ""
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Neolycaena tengstraemi davidi (Oberthür, 1881)",
+      "province": "Qinghai"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Shaanxiana Koiwaya, 1993",
+      "province": "Shaanxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Shaanxiana Koiwaya, 1993",
+      "province": "Shaanxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Gonerilia Shirôzu & Yamamoto, 1956",
+      "province": "Shaanxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Howarthia Shirôzu & Yamamoto, 1956",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Ussuriana fani",
+      "province": "Shaanxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia Tutt, 1908",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia Tutt, 1908",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Pseudogonerilia Koiwaya, 2007",
+      "province": "Shaanxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium eximium",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Abisara echeria Stoll, 1790",
+      "province": "Guangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium eximium",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium eximium",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium eximium",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Neozephyrus Sibatani & Ito, 1942",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium eximium",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium eximium",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Dodona deodata Hewitson, 1876",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium eximium",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium eximium",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium eximium",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Shanghai"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Celastrina oreas",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Rapala rhoecus de Nicéville, 1895",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Lycaenidae",
+      "province": "Shaanxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Wagimo slugeri (Oberthür, 1908)",
+      "province": "Shaanxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium eximium",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Shanghai"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Abisara echeria Stoll, 1790",
+      "province": "Guangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Abisara echeria Stoll, 1790",
+      "province": "Guangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium eximium",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia Tutt, 1908",
+      "province": "Shaanxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium eximium",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Neolycaena tengstraemi davidi (Oberthür, 1881)",
+      "province": "Hebei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium eximium",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Gonerilia Shirôzu & Yamamoto, 1956",
+      "province": "Shaanxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Shaanxiana Koiwaya, 1993",
+      "province": "Shaanxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium eximium",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium eximium",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Wagimo Sibatani & Ito, 1942",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium eximium",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Favonius orientalis leechi (Riley, 1939)",
+      "province": "Shaanxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Dodona durga Kollar & Redtenbacher, 1844",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Jiangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Dodona egeon Westwood",
+      "province": "Guizhou"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia Tutt, 1908",
+      "province": "Hainan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Hebei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Howarthia Shirôzu & Yamamoto, 1956",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Hebei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Sichuan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Heliophorus Geyer, 1832",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Pseudogonerilia Koiwaya, 2007",
+      "province": "Shaanxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Wagimo Sibatani & Ito, 1942",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Anhui"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Anhui"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Rapala rhoecus de Nicéville, 1895",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Shanghai"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Heliophorus Geyer, 1832",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Henan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Howarthia Shirôzu & Yamamoto, 1956",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia Tutt, 1908",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia Tutt, 1908",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Wagimo Sibatani & Ito, 1942",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Heliophorus ila matsumurae (Fruhstorfer, 1908)",
+      "province": "Guizhou"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia Tutt, 1908",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "中国境内省级映射失败",
+      "scientificName": "Lycaena dispar (Haworth, 1803)",
+      "province": ""
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Shanxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Lycaenidae",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Polycaena timur Staudinger, 1886",
+      "province": "Xinjiang Uygur"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Lycaena Fabricius, 1807",
+      "province": "Xinjiang Uygur"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia Tutt, 1908",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Lycaenidae",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Prosotas lutea (Martin, 1895)",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Polycaena princeps (Oberthür, 1886)",
+      "province": "Gansu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Polyommatus iphigenides",
+      "province": "Xinjiang Uygur"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Polycaena tamerlana Staudinger, 1886",
+      "province": "Xinjiang Uygur"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Gansu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Lycaena Fabricius, 1807",
+      "province": "Xinjiang Uygur"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium eximium",
+      "province": "Gansu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Gansu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Gansu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Celastrina oreas",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "中国境内省级映射失败",
+      "scientificName": "Tongeia fischeri (Eversmann, 1843)",
+      "province": ""
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Pseudogonerilia Koiwaya, 2007",
+      "province": "Shaanxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Zinaspa todara (Moore, 1883)",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium Scudder, 1876",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Dodona durga Kollar & Redtenbacher, 1844",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium eximium",
+      "province": "Heilongjiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Prosotas bhutea",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia Tutt, 1908",
+      "province": "Guangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia Tutt, 1908",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Liaoning"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia Tutt, 1908",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Heliophorus tamu eventa Fruhstorfer, 1918",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Heliophorus tamu eventa Fruhstorfer, 1918",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Guangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Satyrium eximium",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Shanghai"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Polycaena chauchowensis (Mell, 1923)",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Shanghai"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Esakiozephyrus Shirôzu & Yamamoto, 1956",
+      "province": "Xizang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Chongqing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tajuria cippus (Fabricius, 1798)",
+      "province": "Hainan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Shanxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Abisara echeria Stoll, 1790",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Shanxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Abisara echeria Stoll, 1790",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Abisara echeria Stoll, 1790",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tajuria Moore, 1881",
+      "province": "Guangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia Tutt, 1908",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Chrysozephyrus Shirôzu & Yamamoto, 1956",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Polycaena Staudinger, 1886",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Dodona deodata Hewitson, 1876",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Chrysozephyrus Shirôzu & Yamamoto, 1956",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Dodona durga Kollar & Redtenbacher, 1844",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Abisara echeria Stoll, 1790",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Monodontides Toxopeus, 1927",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Pratapa Moore, 1881",
+      "province": "Guangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia Tutt, 1908",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Henan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tajuria illurgis",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Hebei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Flos Doherty, 1889",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Abisara echeria Stoll, 1790",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia Tutt, 1908",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tongeia filicaudis",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Telicota bambusae",
+      "province": "Tai Po"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Aurivittia Grishin, 2019",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Hasora anura de Nicéville, 1889",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Pseudocoladenia dan",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Burara oedipodea",
+      "province": "Tai Po"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Telicota besta Evans, 1949",
+      "province": "Tai Po"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Plastingia naga de Nicéville, 1883",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Burara oedipodea",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Cephrenes Waterhouse & Lyell, 1914",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Burara oedipodea",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Plastingia naga de Nicéville, 1883",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Hasora anura de Nicéville, 1889",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Plastingia naga de Nicéville, 1883",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Burara vasutana",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Cephrenes Waterhouse & Lyell, 1914",
+      "province": "Hainan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Hasora anura de Nicéville, 1889",
+      "province": ""
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Hasora anura de Nicéville, 1889",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Hasora anura de Nicéville, 1889",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Pyrgus oberthuri (Leech, 1891)",
+      "province": "Sichuan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Hasora anura de Nicéville, 1889",
+      "province": "Jiangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Anhui"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Shaanxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Anhui"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Hasora anura de Nicéville, 1889",
+      "province": "Jiangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Anhui"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Burara miracula Evans, 1949",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Hasora anura de Nicéville, 1889",
+      "province": "Jiangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Syrichtus Boisduval, 1834",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Gerosis phisara",
+      "province": "Sichuan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Syrichtus Boisduval, 1834",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Hasora anura de Nicéville, 1889",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Barca de Nicéville, 1902",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Hasora anura de Nicéville, 1889",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Hasora anura de Nicéville, 1889",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Potanthus flava (Murray, 1875)",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Aeromachus de Nicéville, 1890",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Carterocephalus Lederer, 1852",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Carterocephalus Lederer, 1852",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Carterocephalus Lederer, 1852",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Hasora anura de Nicéville, 1889",
+      "province": "Jiangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Carterocephalus Lederer, 1852",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Carterocephalus Lederer, 1852",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Syrichtus Boisduval, 1834",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Jilin"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Burara miracula Evans, 1949",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Capila Moore, 1866",
+      "province": "Hainan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Potanthus trachala (Mabille, 1878)",
+      "province": "Yuen Long"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Acerbas de Nicéville, 1895",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Hasora anura de Nicéville, 1889",
+      "province": "Guizhou"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Ochlodes Scudder, 1872",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Ochlodes Scudder, 1872",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Jilin"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Liaoning"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Sebastonyma Watson, 1893",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Sovia lii Xue",
+      "province": "Gansu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Hasora anura de Nicéville, 1889",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Henan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Zinaida zina",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Ochlodes Scudder, 1872",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Ochlodes Scudder, 1872",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Hebei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Ochlodes Scudder, 1872",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Hasora anura de Nicéville, 1889",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Ochlodes Scudder, 1872",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Erynnis tages popoviana von Nordmann, 1851",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Burara miracula Evans, 1949",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Carterocephalus Lederer, 1852",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Ochlodes Scudder, 1872",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Ochlodes Scudder, 1872",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Sovia lucasii (Mabille, 1876)",
+      "province": "Sichuan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Acerbas de Nicéville, 1895",
+      "province": "Sichuan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Acerbas de Nicéville, 1895",
+      "province": "Sichuan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Hunan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Ochlodes Scudder, 1872",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Liaoning"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Tianjin"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Pyrgus alpina (Erschoff, 1874)",
+      "province": "Xinjiang Uygur"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Ochlodes Scudder, 1872",
+      "province": ""
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Burara oedipodea",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Scobura masutaroi Sugiyama, 1996",
+      "province": "Shaanxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Parnara guttatus batta Evans, 1949",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Burara miracula Evans, 1949",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Anhui"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Udaspes stellata (Oberthür, 1896)",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Parnara guttatus batta Evans, 1949",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Beijing"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Telicota bambusae",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Shandong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Parnara guttatus batta Evans, 1949",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Parnara guttatus batta Evans, 1949",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Parnara guttatus batta Evans, 1949",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Choaspes Moore, 1881",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Parnara guttatus batta Evans, 1949",
+      "province": "Jiangsu"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Anhui"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Burara jaina",
+      "province": "Guangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Hesperiidae",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Sebastonyma dolopia (Hewitson, 1868)",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Pseudocoladenia dan",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Hesperiidae",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Burara jaina",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Hasora anura de Nicéville, 1889",
+      "province": "Fujian"
+    },
+    {
+      "reason": "中国境内省级映射失败",
+      "scientificName": "Parnara guttatus (Bremer & Grey, 1853)",
+      "province": ""
+    },
+    {
+      "reason": "中国境内省级映射失败",
+      "scientificName": "Pelopidas mathias (Fabricius, 1798)",
+      "province": ""
+    },
+    {
+      "reason": "中国境内省级映射失败",
+      "scientificName": "Pelopidas mathias (Fabricius, 1798)",
+      "province": ""
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Burara oedipodea",
+      "province": "Fujian"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Cephrenes Waterhouse & Lyell, 1914",
+      "province": "Hainan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Burara oedipodea",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Hasora anura de Nicéville, 1889",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Hasora anura de Nicéville, 1889",
+      "province": "Hunan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Hasora anura de Nicéville, 1889",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Burara oedipodea",
+      "province": "Guangdong"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Aurivittia Grishin, 2019",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Aurivittia Grishin, 2019",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Hasora anura de Nicéville, 1889",
+      "province": "Yunnan"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Burara oedipodea",
+      "province": "Guangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Hubei"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Aurivittia Grishin, 2019",
+      "province": "Guangxi"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Zhejiang"
+    },
+    {
+      "reason": "学名无法匹配 accepted/synonym",
+      "scientificName": "Tagiades Hübner",
+      "province": "Zhejiang"
+    }
+  ]
+}

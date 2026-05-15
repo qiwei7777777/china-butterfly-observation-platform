@@ -1,0 +1,140 @@
+{
+  "startedAt": "2026-03-16T04:10:37.210Z",
+  "endedAt": "2026-03-16T04:24:24.070Z",
+  "strict": false,
+  "stage": "第一批数据清洗增强 V2",
+  "dataSources": [
+    "Catalogue of Life API",
+    "GBIF Species API",
+    "GBIF Occurrence API"
+  ],
+  "baseline": {
+    "acceptedSpecies": 200,
+    "distribution": 935,
+    "mappedProvinceCount": 28,
+    "droppedDistributionRows": 3564
+  },
+  "summary": {
+    "regions": 35,
+    "taxa": 974,
+    "acceptedSpecies": 554,
+    "synonyms": 420,
+    "vernacularNames": 1060,
+    "distribution": 2024,
+    "familyCount": 5,
+    "genusCount": 252,
+    "mappedProvinceCount": 33,
+    "chineseNameGapCount": 554,
+    "taxaReviewNeededCount": 119,
+    "nonChinaTaxaCandidateCount": 2,
+    "unmatchedDistributionTaxaCount": 175,
+    "unmappedRegionAliasCount": 1,
+    "outsideChinaDistributionCount": 1
+  },
+  "comparison": {
+    "acceptedSpecies": {
+      "from": 200,
+      "to": 554,
+      "delta": 354
+    },
+    "distribution": {
+      "from": 935,
+      "to": 2024,
+      "delta": 1089
+    },
+    "droppedDistributionRows": {
+      "from": 3564,
+      "to": 999,
+      "delta": -2565
+    },
+    "mappedProvinceCount": {
+      "from": 28,
+      "to": 33,
+      "delta": 5
+    }
+  },
+  "resolvedIssues": [
+    "accepted species 不再固定截断 200 条，改为按中国 occurrence 支撑扩容",
+    "CoL 仅保留精确学名命中，减少误引入明显非中国种",
+    "distribution 改为 canonicalName + synonym -> accepted 多级匹配",
+    "地区别名集中配置，香港/澳门/自治区英文别名可映射到省级行政区",
+    "outside-china 与中国境内映射失败已拆分为独立报告"
+  ],
+  "stillNeedsReview": [
+    "低 occurrence 支撑或仅单省命中的 accepted species 仍需人工复核",
+    "中文名仍主要依赖 GBIF/CoL，缺口较大，需要后续补录流程",
+    "outside-china stateProvince 记录需要结合原始标本和坐标进一步清洗"
+  ],
+  "fetchStats": {
+    "gbifOccurrence": {
+      "file": "data/raw/gbif_occurrence_raw.json",
+      "count": 9000,
+      "failed": 0,
+      "familySummary": [
+        {
+          "family": "Papilionidae",
+          "familyKey": 9417,
+          "occurrenceCount": 1800
+        },
+        {
+          "family": "Pieridae",
+          "familyKey": 5481,
+          "occurrenceCount": 1800
+        },
+        {
+          "family": "Nymphalidae",
+          "familyKey": 7017,
+          "occurrenceCount": 1800
+        },
+        {
+          "family": "Lycaenidae",
+          "familyKey": 5473,
+          "occurrenceCount": 1800
+        },
+        {
+          "family": "Hesperiidae",
+          "familyKey": 6953,
+          "occurrenceCount": 1800
+        }
+      ]
+    },
+    "gbifSpecies": {
+      "file": "data/raw/gbif_species_raw.json",
+      "count": 2975,
+      "failed": 0,
+      "acceptedCount": 613,
+      "synonymCount": 2362,
+      "selectedGenera": 277
+    },
+    "colTaxa": {
+      "file": "data/raw/col_taxa_raw.json",
+      "count": 0,
+      "failed": 0,
+      "queried": 560
+    }
+  },
+  "quality": {
+    "taxaValidationErrors": 0,
+    "distributionValidationErrors": 0,
+    "droppedDistributionRows": 999
+  },
+  "generatedFiles": [
+    "data/generated/regions.csv",
+    "data/raw/gbif_occurrence_raw.json",
+    "data/raw/gbif_species_raw.json",
+    "data/raw/col_taxa_raw.json",
+    "data/generated/taxa.csv",
+    "data/generated/vernacular_names.csv",
+    "data/intermediate/taxa_normalized.json",
+    "data/reports/taxa-errors.json",
+    "data/reports/non_china_taxa_candidates.json",
+    "data/reports/taxa_review_needed.json",
+    "data/reports/chinese_name_gaps.json",
+    "data/generated/distribution.csv",
+    "data/intermediate/distribution_normalized.json",
+    "data/reports/distribution-errors.json",
+    "data/reports/unmapped_region_aliases.json",
+    "data/reports/outside_china_distribution_rows.json",
+    "data/reports/unmatched_distribution_taxa.json"
+  ]
+}

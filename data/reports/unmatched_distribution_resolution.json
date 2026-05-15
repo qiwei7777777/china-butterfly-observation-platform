@@ -1,0 +1,1256 @@
+{
+  "generatedAt": "2026-03-16T06:50:11.369Z",
+  "summary": {
+    "originalCount": 175,
+    "resolvedCount": 62,
+    "unresolvedCount": 113,
+    "resolutionBreakdown": {
+      "genus_level_record": 47,
+      "subspecies_to_species": 15
+    }
+  },
+  "resolved": [
+    {
+      "scientificName": "Papilio Linnaeus, 1758",
+      "canonicalName": "Papilio",
+      "stateProvince": "Guangdong",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Atrophaneura Reakirt, 1864",
+      "canonicalName": "Atrophaneura",
+      "stateProvince": "Yunnan",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Troides aeacus kaguya Nakahara & Esaki, 1930",
+      "canonicalName": "Troides aeacus kaguya",
+      "stateProvince": "Hainan",
+      "resolutionType": "subspecies_to_species",
+      "matchedAcceptedScientificName": "Troides aeacus (Felder & Felder, 1860)",
+      "notes": "当前为亚种/变型写法，可先回落到 species 级 accepted"
+    },
+    {
+      "scientificName": "Delias pasithoe pasithoe Linnaeus, 1767",
+      "canonicalName": "Delias pasithoe pasithoe",
+      "stateProvince": "Guangdong",
+      "resolutionType": "subspecies_to_species",
+      "matchedAcceptedScientificName": "Delias pasithoe (Linnaeus, 1758)",
+      "notes": "当前为亚种/变型写法，可先回落到 species 级 accepted"
+    },
+    {
+      "scientificName": "Pieris Hübner, 1819",
+      "canonicalName": "Pieris",
+      "stateProvince": "Qinghai",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Symbrenthia hypselis assama Fruhstorfer, 1900",
+      "canonicalName": "Symbrenthia hypselis assama",
+      "stateProvince": "Fujian",
+      "resolutionType": "subspecies_to_species",
+      "matchedAcceptedScientificName": "Symbrenthia hypselis Godart, 1823",
+      "notes": "当前为亚种/变型写法，可先回落到 species 级 accepted"
+    },
+    {
+      "scientificName": "Junonia iphita iphita",
+      "canonicalName": "Junonia iphita iphita",
+      "stateProvince": "Guangdong",
+      "resolutionType": "subspecies_to_species",
+      "matchedAcceptedScientificName": "Junonia iphita (Cramer, 1782)",
+      "notes": "当前为亚种/变型写法，可先回落到 species 级 accepted"
+    },
+    {
+      "scientificName": "Junonia lemonias lemonias",
+      "canonicalName": "Junonia lemonias lemonias",
+      "stateProvince": "Guangdong",
+      "resolutionType": "subspecies_to_species",
+      "matchedAcceptedScientificName": "Junonia lemonias (Linnaeus, 1758)",
+      "notes": "当前为亚种/变型写法，可先回落到 species 级 accepted"
+    },
+    {
+      "scientificName": "Parantica melaneus swinhoei (Moore, 1883)",
+      "canonicalName": "Parantica melaneus swinhoei",
+      "stateProvince": "Yunnan",
+      "resolutionType": "subspecies_to_species",
+      "matchedAcceptedScientificName": "Parantica melaneus (Cramer)",
+      "notes": "当前为亚种/变型写法，可先回落到 species 级 accepted"
+    },
+    {
+      "scientificName": "Apatura Fabricius, 1807",
+      "canonicalName": "Apatura",
+      "stateProvince": "Guangdong",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Cyrestis thyodamas chinensis Martin, 1903",
+      "canonicalName": "Cyrestis thyodamas chinensis",
+      "stateProvince": "Guangdong",
+      "resolutionType": "subspecies_to_species",
+      "matchedAcceptedScientificName": "Cyrestis thyodamas Boisduval, 1836",
+      "notes": "当前为亚种/变型写法，可先回落到 species 级 accepted"
+    },
+    {
+      "scientificName": "Vanessa indica indica",
+      "canonicalName": "Vanessa indica indica",
+      "stateProvince": "Shandong",
+      "resolutionType": "subspecies_to_species",
+      "matchedAcceptedScientificName": "Vanessa indica (Herbst, 1794)",
+      "notes": "当前为亚种/变型写法，可先回落到 species 级 accepted"
+    },
+    {
+      "scientificName": "Mycalesis Hübner, 1818",
+      "canonicalName": "Mycalesis",
+      "stateProvince": "Zhejiang",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Helcyra Felder, 1860",
+      "canonicalName": "Helcyra",
+      "stateProvince": "Hubei",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Danaus genutia genutia",
+      "canonicalName": "Danaus genutia genutia",
+      "stateProvince": "Guangdong",
+      "resolutionType": "subspecies_to_species",
+      "matchedAcceptedScientificName": "Danaus genutia (Cramer, 1779)",
+      "notes": "当前为亚种/变型写法，可先回落到 species 级 accepted"
+    },
+    {
+      "scientificName": "Symbrenthia Hübner, 1819",
+      "canonicalName": "Symbrenthia",
+      "stateProvince": "Sichuan",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Melanargia Meigen, 1828",
+      "canonicalName": "Melanargia",
+      "stateProvince": "Zhejiang",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Tanaecia Butler, 1869",
+      "canonicalName": "Tanaecia",
+      "stateProvince": "Guizhou",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Flos Doherty, 1889",
+      "canonicalName": "Flos",
+      "stateProvince": "Fujian",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Sinthusa Moore, 1884",
+      "canonicalName": "Sinthusa",
+      "stateProvince": "Yunnan",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Tongeia Tutt, 1908",
+      "canonicalName": "Tongeia",
+      "stateProvince": "Yunnan",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Ginzia Okano, 1941",
+      "canonicalName": "Ginzia",
+      "stateProvince": "Hubei",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Orthomiella pontis fukiensis Forster, 1941",
+      "canonicalName": "Orthomiella pontis fukiensis",
+      "stateProvince": "Anhui",
+      "resolutionType": "subspecies_to_species",
+      "matchedAcceptedScientificName": "Orthomiella pontis (Elwes, 1887)",
+      "notes": "当前为亚种/变型写法，可先回落到 species 级 accepted"
+    },
+    {
+      "scientificName": "Satyrium Scudder, 1876",
+      "canonicalName": "Satyrium",
+      "stateProvince": "Zhejiang",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Yamamotozephyrus Saigusa, 1993",
+      "canonicalName": "Yamamotozephyrus",
+      "stateProvince": "Guangdong",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Shaanxiana Koiwaya, 1993",
+      "canonicalName": "Shaanxiana",
+      "stateProvince": "Shaanxi",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Gonerilia Shirôzu & Yamamoto, 1956",
+      "canonicalName": "Gonerilia",
+      "stateProvince": "Shaanxi",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Howarthia Shirôzu & Yamamoto, 1956",
+      "canonicalName": "Howarthia",
+      "stateProvince": "Guangdong",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Pseudogonerilia Koiwaya, 2007",
+      "canonicalName": "Pseudogonerilia",
+      "stateProvince": "Shaanxi",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Neozephyrus Sibatani & Ito, 1942",
+      "canonicalName": "Neozephyrus",
+      "stateProvince": "Yunnan",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Lycaenidae",
+      "canonicalName": "Lycaenidae",
+      "stateProvince": "Shaanxi",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Wagimo Sibatani & Ito, 1942",
+      "canonicalName": "Wagimo",
+      "stateProvince": "Zhejiang",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Heliophorus Geyer, 1832",
+      "canonicalName": "Heliophorus",
+      "stateProvince": "Yunnan",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Heliophorus ila matsumurae (Fruhstorfer, 1908)",
+      "canonicalName": "Heliophorus ila matsumurae",
+      "stateProvince": "Guizhou",
+      "resolutionType": "subspecies_to_species",
+      "matchedAcceptedScientificName": "Heliophorus ila (de Nicéville, 1896)",
+      "notes": "当前为亚种/变型写法，可先回落到 species 级 accepted"
+    },
+    {
+      "scientificName": "Lycaena Fabricius, 1807",
+      "canonicalName": "Lycaena",
+      "stateProvince": "Xinjiang Uygur",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Esakiozephyrus Shirôzu & Yamamoto, 1956",
+      "canonicalName": "Esakiozephyrus",
+      "stateProvince": "Xizang",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Tajuria Moore, 1881",
+      "canonicalName": "Tajuria",
+      "stateProvince": "Guangxi",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Chrysozephyrus Shirôzu & Yamamoto, 1956",
+      "canonicalName": "Chrysozephyrus",
+      "stateProvince": "Yunnan",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Polycaena Staudinger, 1886",
+      "canonicalName": "Polycaena",
+      "stateProvince": "Yunnan",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Monodontides Toxopeus, 1927",
+      "canonicalName": "Monodontides",
+      "stateProvince": "Yunnan",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Pratapa Moore, 1881",
+      "canonicalName": "Pratapa",
+      "stateProvince": "Guangxi",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Aurivittia Grishin, 2019",
+      "canonicalName": "Aurivittia",
+      "stateProvince": "Yunnan",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Cephrenes Waterhouse & Lyell, 1914",
+      "canonicalName": "Cephrenes",
+      "stateProvince": "Yunnan",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Tagiades Hübner",
+      "canonicalName": "Tagiades",
+      "stateProvince": "Hubei",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Syrichtus Boisduval, 1834",
+      "canonicalName": "Syrichtus",
+      "stateProvince": "Beijing",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Carterocephalus Lederer, 1852",
+      "canonicalName": "Carterocephalus",
+      "stateProvince": "Beijing",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Capila Moore, 1866",
+      "canonicalName": "Capila",
+      "stateProvince": "Hainan",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Ochlodes Scudder, 1872",
+      "canonicalName": "Ochlodes",
+      "stateProvince": "Beijing",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Sebastonyma Watson, 1893",
+      "canonicalName": "Sebastonyma",
+      "stateProvince": "Guangdong",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Parnara guttatus batta Evans, 1949",
+      "canonicalName": "Parnara guttatus batta",
+      "stateProvince": "Zhejiang",
+      "resolutionType": "subspecies_to_species",
+      "matchedAcceptedScientificName": "Parnara guttatus (Bremer & Grey, 1853)",
+      "notes": "当前为亚种/变型写法，可先回落到 species 级 accepted"
+    },
+    {
+      "scientificName": "Choaspes Moore, 1881",
+      "canonicalName": "Choaspes",
+      "stateProvince": "Zhejiang",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Hesperiidae",
+      "canonicalName": "Hesperiidae",
+      "stateProvince": "Yunnan",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Zenonoida Fan, Chiba, Huang, Fei, Wang & Sáfián, 2016",
+      "canonicalName": "Zenonoida",
+      "stateProvince": "Xizang",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Pelopidas mathias oberthueri Evans, 1937",
+      "canonicalName": "Pelopidas mathias oberthueri",
+      "stateProvince": "Shanghai",
+      "resolutionType": "subspecies_to_species",
+      "matchedAcceptedScientificName": "Pelopidas mathias (Fabricius, 1798)",
+      "notes": "当前为亚种/变型写法，可先回落到 species 级 accepted"
+    },
+    {
+      "scientificName": "Carterocephalus houangty shoka (Evans, 1914)",
+      "canonicalName": "Carterocephalus houangty shoka",
+      "stateProvince": "Xizang",
+      "resolutionType": "subspecies_to_species",
+      "matchedAcceptedScientificName": "Carterocephalus houangty Oberthür, 1886",
+      "notes": "当前为亚种/变型写法，可先回落到 species 级 accepted"
+    },
+    {
+      "scientificName": "Polytremis Mabille, 1904",
+      "canonicalName": "Polytremis",
+      "stateProvince": "Jiangxi",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Quedara Swinhoe, 1919",
+      "canonicalName": "Quedara",
+      "stateProvince": "Yunnan",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Daimio Murray, 1875",
+      "canonicalName": "Daimio",
+      "stateProvince": "Sichuan",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Pseudocoladenia Shirôzu & Saigusa, 1962",
+      "canonicalName": "Pseudocoladenia",
+      "stateProvince": "Zhejiang",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Caltoris Swinhoe, 1893",
+      "canonicalName": "Caltoris",
+      "stateProvince": "Shaanxi",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Thoressa Swinhoe, 1913",
+      "canonicalName": "Thoressa",
+      "stateProvince": "Guangdong",
+      "resolutionType": "genus_level_record",
+      "notes": "当前为属级记录，不应直接写入 species 分布"
+    },
+    {
+      "scientificName": "Isoteinon lamprospilus lamprospilus Felder & Felder, 1862",
+      "canonicalName": "Isoteinon lamprospilus lamprospilus",
+      "stateProvince": "Jiangxi",
+      "resolutionType": "subspecies_to_species",
+      "matchedAcceptedScientificName": "Isoteinon lamprospilus C.Felder & R.Felder, 1862",
+      "notes": "当前为亚种/变型写法，可先回落到 species 级 accepted"
+    }
+  ],
+  "unresolved": [
+    {
+      "scientificName": "Papilio epycides",
+      "canonicalName": "Papilio epycides",
+      "stateProvince": "Jiangxi",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Papilio arcturus Westwood, 1842",
+      "canonicalName": "Papilio arcturus",
+      "stateProvince": "Yunnan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Papilio syfanius albosyfanius",
+      "canonicalName": "Papilio syfanius albosyfanius",
+      "stateProvince": "Yunnan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Papilio castor Westwood, 1842",
+      "canonicalName": "Papilio castor",
+      "stateProvince": "Guizhou",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Papilio krishna Moore, 1857",
+      "canonicalName": "Papilio krishna",
+      "stateProvince": "Xizang",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Parnassius patricius Niepelt, 1911",
+      "canonicalName": "Parnassius patricius",
+      "stateProvince": "Qinghai",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Parnassius orleans Oberthür, 1890",
+      "canonicalName": "Parnassius orleans",
+      "stateProvince": "Qinghai",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Parnassius szechenyii Frivaldszky, 1886",
+      "canonicalName": "Parnassius szechenyii",
+      "stateProvince": "Qinghai",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Papilio syfanius Oberthür, 1886",
+      "canonicalName": "Papilio syfanius",
+      "stateProvince": "Yunnan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Parnassius acco Gray, 1853",
+      "canonicalName": "Parnassius acco",
+      "stateProvince": "Qinghai",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Parnassius apollo (Linnaeus, 1758)",
+      "canonicalName": "Parnassius apollo",
+      "stateProvince": "Xinjiang Uygur",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Parnassius actius (Eversmann, 1843)",
+      "canonicalName": "Parnassius actius",
+      "stateProvince": "Xinjiang Uygur",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Parnassius staudingeri infernalis",
+      "canonicalName": "Parnassius staudingeri infernalis",
+      "stateProvince": "Xinjiang Uygur",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Parnassius loxias Püngeler, 1901",
+      "canonicalName": "Parnassius loxias",
+      "stateProvince": "Xinjiang Uygur",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Pontia callidice (Hübner, 1800)",
+      "canonicalName": "Pontia callidice",
+      "stateProvince": "Sichuan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Talbotia naganum",
+      "canonicalName": "Talbotia naganum",
+      "stateProvince": "Jiangxi",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Pieris krueperi Staudinger, 1860",
+      "canonicalName": "Pieris krueperi",
+      "stateProvince": "Xinjiang Uygur",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Pareronia valeria (Cramer, 1776)",
+      "canonicalName": "Pareronia valeria",
+      "stateProvince": "Hainan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Pieris dulcinea (Butler, 1882)",
+      "canonicalName": "Pieris dulcinea",
+      "stateProvince": "Heilongjiang",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Moduza procris",
+      "canonicalName": "Moduza procris",
+      "stateProvince": "Guangdong",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Kaniska canace",
+      "canonicalName": "Kaniska canace",
+      "stateProvince": "Guangdong",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Mimathyma chevana",
+      "canonicalName": "Mimathyma chevana",
+      "stateProvince": "Jiangsu",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Parasarpa dudu",
+      "canonicalName": "Parasarpa dudu",
+      "stateProvince": "Guangdong",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Tanaecia lepidea (Butler, 1868)",
+      "canonicalName": "Tanaecia lepidea",
+      "stateProvince": "Kachin",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Terinos atlita Fabricius, 1787",
+      "canonicalName": "Terinos atlita",
+      "stateProvince": "Guangxi",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Sumalia daraxa",
+      "canonicalName": "Sumalia daraxa",
+      "stateProvince": "Yunnan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Ypthima asterope Klug, 1832",
+      "canonicalName": "Ypthima asterope",
+      "stateProvince": "Yuen Long",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Ypthima lisandra Cramer, 1782",
+      "canonicalName": "Ypthima lisandra",
+      "stateProvince": "Yuen Long",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Vagrans egista (Cramer, 1780)",
+      "canonicalName": "Vagrans egista",
+      "stateProvince": "Yunnan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Symbrenthia brabira Moore, 1872",
+      "canonicalName": "Symbrenthia brabira",
+      "stateProvince": "Zhejiang",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Limenitis sulpitia",
+      "canonicalName": "Limenitis sulpitia",
+      "stateProvince": "Hubei",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Lasiommata deidamia (Eversmann, 1851)",
+      "canonicalName": "Lasiommata deidamia",
+      "stateProvince": "Shandong",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Mimathyma schrencki (Ménétriès, 1859) Menetries, 1859",
+      "canonicalName": "Mimathyma schrencki",
+      "stateProvince": "Yunnan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Polyura dolon (Westwood, 1848)",
+      "canonicalName": "Polyura dolon",
+      "stateProvince": "Hubei",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Prothoe franck",
+      "canonicalName": "Prothoe franck",
+      "stateProvince": "Yunnan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Sephisa chandra (Moore, 1857)",
+      "canonicalName": "Sephisa chandra",
+      "stateProvince": "Yunnan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Ragadia crisilda Hewitson, 1862",
+      "canonicalName": "Ragadia crisilda",
+      "stateProvince": "Yunnan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Ladoga camilla misera (Rocci, 1930)",
+      "canonicalName": "Ladoga camilla misera",
+      "stateProvince": "Chongqing",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Calinaga buddha davidis Oberthür, 1879",
+      "canonicalName": "Calinaga buddha davidis",
+      "stateProvince": "Sichuan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Boeberia parmenio",
+      "canonicalName": "Boeberia parmenio",
+      "stateProvince": "Nei Mongol",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Fabriciana adippe vorax (Butler, 1871)",
+      "canonicalName": "Fabriciana adippe vorax",
+      "stateProvince": "Beijing",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Chalinga pratti",
+      "canonicalName": "Chalinga pratti",
+      "stateProvince": "Guizhou",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Speyeria aglaja (Linnaeus, 1758)",
+      "canonicalName": "Speyeria aglaja",
+      "stateProvince": "Liaoning",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Phaedyma aspasia (Leech, 1890)",
+      "canonicalName": "Phaedyma aspasia",
+      "stateProvince": "Zhejiang",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Sephisa dichroa princeps (Fixsen, 1887)",
+      "canonicalName": "Sephisa dichroa princeps",
+      "stateProvince": "Zhejiang",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Euthalia undosa rickettsi Hall, 1930",
+      "canonicalName": "Euthalia undosa rickettsi",
+      "stateProvince": "Zhejiang",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Stichophthalma howqua Westwood, 1851",
+      "canonicalName": "Stichophthalma howqua",
+      "stateProvince": "Zhejiang",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Abisara echeria Stoll, 1790",
+      "canonicalName": "Abisara echeria",
+      "stateProvince": "Guangdong",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Dodona dipoea Hewitson, 1865",
+      "canonicalName": "Dodona dipoea",
+      "stateProvince": "Yunnan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Dodona durga Kollar & Redtenbacher, 1844",
+      "canonicalName": "Dodona durga",
+      "stateProvince": "Yunnan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Dodona egeon Westwood",
+      "canonicalName": "Dodona egeon",
+      "stateProvince": "Guangdong",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Zizeeria karsandra (Moore, 1865)",
+      "canonicalName": "Zizeeria karsandra",
+      "stateProvince": "Tuen Mun",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Tongeia filicaudis",
+      "canonicalName": "Tongeia filicaudis",
+      "stateProvince": "Shanxi",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Cheritra freja (Fabricius, 1793)",
+      "canonicalName": "Cheritra freja",
+      "stateProvince": "Kachin",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Jamides caerulea (Druce, 1873)",
+      "canonicalName": "Jamides caerulea",
+      "stateProvince": "Kachin",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Heliophorus tamu eventa Fruhstorfer, 1918",
+      "canonicalName": "Heliophorus tamu eventa",
+      "stateProvince": "Yunnan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Rapala rhoecus de Nicéville, 1895",
+      "canonicalName": "Rapala rhoecus de",
+      "stateProvince": "Yunnan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Ahlbergia frivaldszkyi (Lederer) Lederer",
+      "canonicalName": "Ahlbergia frivaldszkyi",
+      "stateProvince": "Jilin",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Dodona ouida Hewitson, 1865",
+      "canonicalName": "Dodona ouida",
+      "stateProvince": "Jiangxi",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Ahlbergia maoweiweii",
+      "canonicalName": "Ahlbergia maoweiweii",
+      "stateProvince": "Zhejiang",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Dodona deodata Hewitson, 1876",
+      "canonicalName": "Dodona deodata",
+      "stateProvince": "Yunnan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Celastrina oreas",
+      "canonicalName": "Celastrina oreas",
+      "stateProvince": "Hubei",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Neolycaena tengstraemi davidi (Oberthür, 1881)",
+      "canonicalName": "Neolycaena tengstraemi davidi",
+      "stateProvince": "Gansu",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Teratozephyrus arisanus (Wileman, 1911)",
+      "canonicalName": "Teratozephyrus arisanus",
+      "stateProvince": "Zhejiang",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Ussuriana fani",
+      "canonicalName": "Ussuriana fani",
+      "stateProvince": "Shaanxi",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Satyrium eximium",
+      "canonicalName": "Satyrium eximium",
+      "stateProvince": "Beijing",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Wagimo slugeri (Oberthür, 1908)",
+      "canonicalName": "Wagimo slugeri",
+      "stateProvince": "Shaanxi",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Favonius orientalis leechi (Riley, 1939)",
+      "canonicalName": "Favonius orientalis leechi",
+      "stateProvince": "Shaanxi",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Polycaena timur Staudinger, 1886",
+      "canonicalName": "Polycaena timur",
+      "stateProvince": "Xinjiang Uygur",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Prosotas lutea (Martin, 1895)",
+      "canonicalName": "Prosotas lutea",
+      "stateProvince": "Yunnan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Polycaena princeps (Oberthür, 1886)",
+      "canonicalName": "Polycaena princeps",
+      "stateProvince": "Gansu",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Polyommatus iphigenides",
+      "canonicalName": "Polyommatus iphigenides",
+      "stateProvince": "Xinjiang Uygur",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Polycaena tamerlana Staudinger, 1886",
+      "canonicalName": "Polycaena tamerlana",
+      "stateProvince": "Xinjiang Uygur",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Zinaspa todara (Moore, 1883)",
+      "canonicalName": "Zinaspa todara",
+      "stateProvince": "Yunnan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Prosotas bhutea",
+      "canonicalName": "Prosotas bhutea",
+      "stateProvince": "Yunnan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Polycaena chauchowensis (Mell, 1923)",
+      "canonicalName": "Polycaena chauchowensis",
+      "stateProvince": "Yunnan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Tajuria cippus (Fabricius, 1798)",
+      "canonicalName": "Tajuria cippus",
+      "stateProvince": "Hainan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Tajuria illurgis",
+      "canonicalName": "Tajuria illurgis",
+      "stateProvince": "Yunnan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Telicota bambusae",
+      "canonicalName": "Telicota bambusae",
+      "stateProvince": "Tai Po",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Hasora anura de Nicéville, 1889",
+      "canonicalName": "Hasora anura de",
+      "stateProvince": "Fujian",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Pseudocoladenia dan",
+      "canonicalName": "Pseudocoladenia dan",
+      "stateProvince": "Yunnan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Burara oedipodea",
+      "canonicalName": "Burara oedipodea",
+      "stateProvince": "Tai Po",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Telicota besta Evans, 1949",
+      "canonicalName": "Telicota besta",
+      "stateProvince": "Tai Po",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Plastingia naga de Nicéville, 1883",
+      "canonicalName": "Plastingia naga de",
+      "stateProvince": "Yunnan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Burara vasutana",
+      "canonicalName": "Burara vasutana",
+      "stateProvince": "Yunnan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Pyrgus oberthuri (Leech, 1891)",
+      "canonicalName": "Pyrgus oberthuri",
+      "stateProvince": "Sichuan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Burara miracula Evans, 1949",
+      "canonicalName": "Burara miracula",
+      "stateProvince": "Fujian",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Gerosis phisara",
+      "canonicalName": "Gerosis phisara",
+      "stateProvince": "Sichuan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Barca de Nicéville, 1902",
+      "canonicalName": "Barca de",
+      "stateProvince": "Fujian",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Potanthus flava (Murray, 1875)",
+      "canonicalName": "Potanthus flava",
+      "stateProvince": "Jiangsu",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Aeromachus de Nicéville, 1890",
+      "canonicalName": "Aeromachus de",
+      "stateProvince": "Hubei",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Potanthus trachala (Mabille, 1878)",
+      "canonicalName": "Potanthus trachala",
+      "stateProvince": "Yuen Long",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Acerbas de Nicéville, 1895",
+      "canonicalName": "Acerbas de",
+      "stateProvince": "Fujian",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Sovia lii Xue",
+      "canonicalName": "Sovia lii",
+      "stateProvince": "Gansu",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Zinaida zina",
+      "canonicalName": "Zinaida zina",
+      "stateProvince": "Zhejiang",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Erynnis tages popoviana von Nordmann, 1851",
+      "canonicalName": "Erynnis tages popoviana von",
+      "stateProvince": "Beijing",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Sovia lucasii (Mabille, 1876)",
+      "canonicalName": "Sovia lucasii",
+      "stateProvince": "Sichuan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Pyrgus alpina (Erschoff, 1874)",
+      "canonicalName": "Pyrgus alpina",
+      "stateProvince": "Xinjiang Uygur",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Scobura masutaroi Sugiyama, 1996",
+      "canonicalName": "Scobura masutaroi",
+      "stateProvince": "Shaanxi",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Udaspes stellata (Oberthür, 1896)",
+      "canonicalName": "Udaspes stellata",
+      "stateProvince": "Yunnan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Burara jaina",
+      "canonicalName": "Burara jaina",
+      "stateProvince": "Guangxi",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Sebastonyma dolopia (Hewitson, 1868)",
+      "canonicalName": "Sebastonyma dolopia",
+      "stateProvince": "Yunnan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Thoressa kuata (Evans, 1940)",
+      "canonicalName": "Thoressa kuata",
+      "stateProvince": "Zhejiang",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Spialia sertorius orbifer (Hübner, 1823)",
+      "canonicalName": "Spialia sertorius orbifer",
+      "stateProvince": "Nei Mongol",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Daimio tethys moori (Mabille, 1876)",
+      "canonicalName": "Daimio tethys moori",
+      "stateProvince": "Shandong",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Thymelicus lineola (Ochsenheimer, 1808)",
+      "canonicalName": "Thymelicus lineola",
+      "stateProvince": "Qinghai",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Scobura coniata lyso (Evans, 1937)",
+      "canonicalName": "Scobura coniata lyso",
+      "stateProvince": "Zhejiang",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Pelopidas agna (Moore)",
+      "canonicalName": "Pelopidas agna",
+      "stateProvince": "Yunnan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Celaenorrhinus patula de Nicéville, 1889",
+      "canonicalName": "Celaenorrhinus patula de",
+      "stateProvince": "Sichuan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Pyrgus malvae (Linnaeus, 1758)",
+      "canonicalName": "Pyrgus malvae",
+      "stateProvince": "Xinjiang Uygur",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Pithauria stramineipennis linus Evans, 1937",
+      "canonicalName": "Pithauria stramineipennis linus",
+      "stateProvince": "Guizhou",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Polytremis discreta (Elwes & Edwards, 1897)",
+      "canonicalName": "Polytremis discreta",
+      "stateProvince": "Hainan",
+      "resolutionType": "unresolved",
+      "notes": ""
+    },
+    {
+      "scientificName": "Burara striata",
+      "canonicalName": "Burara striata",
+      "stateProvince": "Jiangxi",
+      "resolutionType": "unresolved",
+      "notes": ""
+    }
+  ]
+}

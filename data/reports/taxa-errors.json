@@ -1,0 +1,49 @@
+{
+  "stage": "normalize-taxa",
+  "generatedAt": "2026-03-16T04:24:23.969Z",
+  "errors": [],
+  "dropped": [
+    {
+      "reason": "accepted taxon 不满足中国范围过滤",
+      "scientificName": "Hasora anura de Nicéville, 1889",
+      "canonicalName": "Hasora anura",
+      "occurrenceCount": 0,
+      "mappedProvinceCount": 0
+    },
+    {
+      "reason": "accepted taxon 不满足中国范围过滤",
+      "scientificName": "Plastingia naga de Nicéville, 1883",
+      "canonicalName": "Plastingia naga",
+      "occurrenceCount": 0,
+      "mappedProvinceCount": 0
+    },
+    {
+      "reason": "accepted taxon 不满足中国范围过滤",
+      "scientificName": "Rapala rhoecus de Nicéville, 1895",
+      "canonicalName": "Rapala rhoecus",
+      "occurrenceCount": 0,
+      "mappedProvinceCount": 0
+    },
+    {
+      "reason": "accepted taxon 不满足中国范围过滤",
+      "scientificName": "Celaenorrhinus patula de Nicéville, 1889",
+      "canonicalName": "Celaenorrhinus patula",
+      "occurrenceCount": 0,
+      "mappedProvinceCount": 0
+    },
+    {
+      "reason": "accepted taxon 不满足中国范围过滤",
+      "scientificName": "Cheritra freja (Fabricius, 1793)",
+      "canonicalName": "Cheritra freja",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 0
+    },
+    {
+      "reason": "accepted taxon 不满足中国范围过滤",
+      "scientificName": "Jamides caerulea (Druce, 1873)",
+      "canonicalName": "Jamides caerulea",
+      "occurrenceCount": 1,
+      "mappedProvinceCount": 0
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "rankDistribution": {
+    "species": 17389,
+    "subspecies": 3092,
+    "genus": 586,
+    "unranked": 258,
+    "variety": 232,
+    "family": 28,
+    "form": 21
+  },
+  "statusDistribution": {
+    "accepted": 18687,
+    "synonym": 2820,
+    "provisionally_accepted": 99
+  },
+  "acceptedVsSynonym": {
+    "accepted": 244,
+    "synonym": 247
+  },
+  "distributionRows": 1459
+}

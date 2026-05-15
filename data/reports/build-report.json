@@ -1,0 +1,87 @@
+{
+  "startedAt": "2026-03-15T17:19:10.160Z",
+  "endedAt": "2026-03-15T17:24:17.259Z",
+  "strict": false,
+  "dataSources": [
+    "Catalogue of Life API",
+    "GBIF Species API",
+    "GBIF Occurrence API"
+  ],
+  "stage": "数据库原型数据建设阶段-第一批",
+  "summary": {
+    "regions": 35,
+    "taxa": 440,
+    "acceptedSpecies": 200,
+    "synonyms": 240,
+    "vernacularNames": 612,
+    "distribution": 935,
+    "familyCount": 5,
+    "genusCount": 42,
+    "mappedProvinceCount": 28
+  },
+  "fetchStats": {
+    "gbifOccurrence": {
+      "count": 9000,
+      "failed": 0,
+      "familySummary": [
+        {
+          "family": "Papilionidae",
+          "familyKey": 9417,
+          "occurrenceCount": 1800
+        },
+        {
+          "family": "Pieridae",
+          "familyKey": 5481,
+          "occurrenceCount": 1800
+        },
+        {
+          "family": "Nymphalidae",
+          "familyKey": 7017,
+          "occurrenceCount": 1800
+        },
+        {
+          "family": "Lycaenidae",
+          "familyKey": 5473,
+          "occurrenceCount": 1800
+        },
+        {
+          "family": "Hesperiidae",
+          "familyKey": 6953,
+          "occurrenceCount": 1800
+        }
+      ]
+    },
+    "gbifSpecies": {
+      "count": 1276,
+      "acceptedCount": 215,
+      "synonymCount": 1061,
+      "failed": 0,
+      "selectedGenera": 40
+    },
+    "colTaxa": {
+      "count": 17,
+      "queried": 197,
+      "failed": 0
+    }
+  },
+  "quality": {
+    "taxaValidationErrors": 0,
+    "distributionValidationErrors": 0,
+    "droppedDistributionRows": 3564,
+    "strictMode": false
+  },
+  "generatedFiles": [
+    "data/generated/regions.csv",
+    "data/raw/gbif_occurrence_raw.json",
+    "data/raw/gbif_species_raw.json",
+    "data/raw/col_taxa_raw.json",
+    "data/generated/taxa.csv",
+    "data/generated/vernacular_names.csv",
+    "data/intermediate/taxa_normalized.json",
+    "data/reports/taxa-errors.json",
+    "data/generated/distribution.csv",
+    "data/intermediate/distribution_normalized.json",
+    "data/reports/distribution-errors.json"
+  ],
+  "errorSummary": []
+}

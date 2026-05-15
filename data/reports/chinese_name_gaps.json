@@ -1,0 +1,3885 @@
+{
+  "generatedAt": "2026-03-16T04:24:23.971Z",
+  "count": 554,
+  "rows": [
+    {
+      "scientificName": "Pieris rapae (Linnaeus, 1758)",
+      "canonicalName": "Pieris rapae",
+      "family": "Pieridae",
+      "genus": "Pieris",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Papilio xuthus Linnaeus, 1767",
+      "canonicalName": "Papilio xuthus",
+      "family": "Papilionidae",
+      "genus": "Papilio",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Parnara guttatus (Bremer & Grey, 1853)",
+      "canonicalName": "Parnara guttatus",
+      "family": "Hesperiidae",
+      "genus": "Parnara",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pseudozizeeria maha (Kollar, 1848)",
+      "canonicalName": "Pseudozizeeria maha",
+      "family": "Lycaenidae",
+      "genus": "Pseudozizeeria",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Elkalyce argiades (Pallas, 1771)",
+      "canonicalName": "Elkalyce argiades",
+      "family": "Lycaenidae",
+      "genus": "Elkalyce",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Graphium sarpedon (Linnaeus, 1758)",
+      "canonicalName": "Graphium sarpedon",
+      "family": "Papilionidae",
+      "genus": "Graphium",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pieris canidia (Sparrman, 1768)",
+      "canonicalName": "Pieris canidia",
+      "family": "Pieridae",
+      "genus": "Pieris",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Papilio polytes Linnaeus, 1758",
+      "canonicalName": "Papilio polytes",
+      "family": "Papilionidae",
+      "genus": "Papilio",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Colias poliographus Motschulsky, 1861",
+      "canonicalName": "Colias poliographus",
+      "family": "Pieridae",
+      "genus": "Colias",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Papilio bianor Cramer, 1777",
+      "canonicalName": "Papilio bianor",
+      "family": "Papilionidae",
+      "genus": "Papilio",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Vanessa indica (Herbst, 1794)",
+      "canonicalName": "Vanessa indica",
+      "family": "Nymphalidae",
+      "genus": "Vanessa",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Colias fieldii Ménétriès, 1855",
+      "canonicalName": "Colias fieldii",
+      "family": "Pieridae",
+      "genus": "Colias",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Papilio machaon Linnaeus, 1758",
+      "canonicalName": "Papilio machaon",
+      "family": "Papilionidae",
+      "genus": "Papilio",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Polygonia c-aureum (Linnaeus, 1758)",
+      "canonicalName": "Polygonia c-aureum",
+      "family": "Nymphalidae",
+      "genus": "Polygonia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Lampides boeticus (Linnaeus, 1767)",
+      "canonicalName": "Lampides boeticus",
+      "family": "Lycaenidae",
+      "genus": "Lampides",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Lycaena phlaeas (Linnaeus, 1761)",
+      "canonicalName": "Lycaena phlaeas",
+      "family": "Lycaenidae",
+      "genus": "Lycaena",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pelopidas mathias (Fabricius, 1798)",
+      "canonicalName": "Pelopidas mathias",
+      "family": "Hesperiidae",
+      "genus": "Pelopidas",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pontia edusa (Fabricius, 1777)",
+      "canonicalName": "Pontia edusa",
+      "family": "Pieridae",
+      "genus": "Pontia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pachliopta aristolochiae (Fabricius, 1775)",
+      "canonicalName": "Pachliopta aristolochiae",
+      "family": "Papilionidae",
+      "genus": "Pachliopta",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Rapala nissa (Kollar, 1848)",
+      "canonicalName": "Rapala nissa",
+      "family": "Lycaenidae",
+      "genus": "Rapala",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Erynnis montanus (Bremer, 1861)",
+      "canonicalName": "Erynnis montanus",
+      "family": "Hesperiidae",
+      "genus": "Erynnis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Sericinus montela Gray, 1852",
+      "canonicalName": "Sericinus montela",
+      "family": "Papilionidae",
+      "genus": "Sericinus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Abraximorpha davidii (Mabille, 1876)",
+      "canonicalName": "Abraximorpha davidii",
+      "family": "Hesperiidae",
+      "genus": "Abraximorpha",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Anthocharis scolymus Butler, 1866",
+      "canonicalName": "Anthocharis scolymus",
+      "family": "Pieridae",
+      "genus": "Anthocharis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Papilio protenor Cramer, 1775",
+      "canonicalName": "Papilio protenor",
+      "family": "Papilionidae",
+      "genus": "Papilio",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Celastrina argiolus (Linnaeus, 1758)",
+      "canonicalName": "Celastrina argiolus",
+      "family": "Lycaenidae",
+      "genus": "Celastrina",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Papilio paris Linnaeus, 1758",
+      "canonicalName": "Papilio paris",
+      "family": "Papilionidae",
+      "genus": "Papilio",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Neptis sappho Pallas, 1771",
+      "canonicalName": "Neptis sappho",
+      "family": "Nymphalidae",
+      "genus": "Neptis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Byasa mencius (Felder & Felder, 1862)",
+      "canonicalName": "Byasa mencius",
+      "family": "Papilionidae",
+      "genus": "Byasa",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Libythea lepita Moore, 1857",
+      "canonicalName": "Libythea lepita",
+      "family": "Nymphalidae",
+      "genus": "Libythea",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Vanessa cardui (Linnaeus, 1758)",
+      "canonicalName": "Vanessa cardui",
+      "family": "Nymphalidae",
+      "genus": "Vanessa",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Papilio maackii Ménétriés, 1859",
+      "canonicalName": "Papilio maackii",
+      "family": "Papilionidae",
+      "genus": "Papilio",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Telchinia issoria",
+      "canonicalName": "Telchinia issoria",
+      "family": "Nymphalidae",
+      "genus": "Acraea",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Argynnis hyperbius (Linnaeus, 1763)",
+      "canonicalName": "Argynnis hyperbius",
+      "family": "Nymphalidae",
+      "genus": "Argynnis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Astictopterus jama C.Felder & R.Felder, 1860",
+      "canonicalName": "Astictopterus jama",
+      "family": "Hesperiidae",
+      "genus": "Astictopterus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Taraka hamada (Druce, 1875)",
+      "canonicalName": "Taraka hamada",
+      "family": "Lycaenidae",
+      "genus": "Taraka",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Isoteinon lamprospilus C.Felder & R.Felder, 1862",
+      "canonicalName": "Isoteinon lamprospilus",
+      "family": "Hesperiidae",
+      "genus": "Isoteinon",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Hestina assimilis (Linnaeus, 1758)",
+      "canonicalName": "Hestina assimilis",
+      "family": "Nymphalidae",
+      "genus": "Hestina",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Junonia almana (Linnaeus, 1758)",
+      "canonicalName": "Junonia almana",
+      "family": "Nymphalidae",
+      "genus": "Junonia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Ampittia virgata (Leech, 1890)",
+      "canonicalName": "Ampittia virgata",
+      "family": "Hesperiidae",
+      "genus": "Ampittia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Delias pasithoe (Linnaeus, 1758)",
+      "canonicalName": "Delias pasithoe",
+      "family": "Pieridae",
+      "genus": "Delias",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Eurema mandarina",
+      "canonicalName": "Eurema mandarina",
+      "family": "Pieridae",
+      "genus": "Eurema",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Luthrodes pandava",
+      "canonicalName": "Luthrodes pandava",
+      "family": "Lycaenidae",
+      "genus": "Luthrodes",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Plebejus argyrognomon (Virgstrassir, 1779)",
+      "canonicalName": "Plebejus argyrognomon",
+      "family": "Lycaenidae",
+      "genus": "Plebejus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Byasa confusus",
+      "canonicalName": "Byasa confusus",
+      "family": "Papilionidae",
+      "genus": "Byasa",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Udaspes folus (Cramer, 1775)",
+      "canonicalName": "Udaspes folus",
+      "family": "Hesperiidae",
+      "genus": "Udaspes",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Curetis acuta Moore, 1877",
+      "canonicalName": "Curetis acuta",
+      "family": "Lycaenidae",
+      "genus": "Curetis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Papilio helenus Linnaeus, 1758",
+      "canonicalName": "Papilio helenus",
+      "family": "Papilionidae",
+      "genus": "Papilio",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pyrgus maculatus (Bremer & Grey, 1853)",
+      "canonicalName": "Pyrgus maculatus",
+      "family": "Hesperiidae",
+      "genus": "Pyrgus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Polygonia c-album (Linnaeus, 1758)",
+      "canonicalName": "Polygonia c-album",
+      "family": "Nymphalidae",
+      "genus": "Polygonia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Graphium cloanthus Westwood, 1841",
+      "canonicalName": "Graphium cloanthus",
+      "family": "Papilionidae",
+      "genus": "Graphium",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Troides aeacus (Felder & Felder, 1860)",
+      "canonicalName": "Troides aeacus",
+      "family": "Papilionidae",
+      "genus": "Troides",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Jamides bochus Stoll, 1782",
+      "canonicalName": "Jamides bochus",
+      "family": "Lycaenidae",
+      "genus": "Jamides",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Heliophorus saphir (Blanchard, 1871)",
+      "canonicalName": "Heliophorus saphir",
+      "family": "Lycaenidae",
+      "genus": "Heliophorus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Lobocla bifasciatus (Bremer & Grey, 1853)",
+      "canonicalName": "Lobocla bifasciatus",
+      "family": "Hesperiidae",
+      "genus": "Lobocla",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Aglais urticae (Linnaeus, 1758)",
+      "canonicalName": "Aglais urticae",
+      "family": "Nymphalidae",
+      "genus": "Aglais",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Graphium chironides (Honrath, 1884)",
+      "canonicalName": "Graphium chironides",
+      "family": "Papilionidae",
+      "genus": "Graphium",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Leptotes plinius (Fabricius, 1793)",
+      "canonicalName": "Leptotes plinius",
+      "family": "Lycaenidae",
+      "genus": "Leptotes",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Polyura narcaeus (Hewitson, 1854)",
+      "canonicalName": "Polyura narcaeus",
+      "family": "Nymphalidae",
+      "genus": "Polyura",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Thymelicus sylvatica (Bremer, 1861)",
+      "canonicalName": "Thymelicus sylvatica",
+      "family": "Hesperiidae",
+      "genus": "Thymelicus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Aporia crataegi (Linnaeus, 1758)",
+      "canonicalName": "Aporia crataegi",
+      "family": "Pieridae",
+      "genus": "Aporia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Charaxes bernardus (Fabricius, 1793)",
+      "canonicalName": "Charaxes bernardus",
+      "family": "Nymphalidae",
+      "genus": "Charaxes",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Ochlodes subhyalina (Bremer & Grey, 1853)",
+      "canonicalName": "Ochlodes subhyalina",
+      "family": "Hesperiidae",
+      "genus": "Ochlodes",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Bibasis gomata (Moore, 1865)",
+      "canonicalName": "Bibasis gomata",
+      "family": "Hesperiidae",
+      "genus": "Bibasis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Catopsilia pomona (Fabricius, 1775)",
+      "canonicalName": "Catopsilia pomona",
+      "family": "Pieridae",
+      "genus": "Catopsilia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Ixias pyrene (Linnaeus, 1764)",
+      "canonicalName": "Ixias pyrene",
+      "family": "Pieridae",
+      "genus": "Ixias",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Tagiades litigiosa Möschler, 1878",
+      "canonicalName": "Tagiades litigiosa",
+      "family": "Hesperiidae",
+      "genus": "Tagiades",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Graphium agamemnon (Linnaeus, 1758)",
+      "canonicalName": "Graphium agamemnon",
+      "family": "Papilionidae",
+      "genus": "Graphium",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Junonia orithya Linnaeus, 1758",
+      "canonicalName": "Junonia orithya",
+      "family": "Nymphalidae",
+      "genus": "Junonia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Parnassius glacialis Butler, 1866",
+      "canonicalName": "Parnassius glacialis",
+      "family": "Papilionidae",
+      "genus": "Parnassius",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Araschnia doris Leech, 1892",
+      "canonicalName": "Araschnia doris",
+      "family": "Nymphalidae",
+      "genus": "Araschnia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Hestina persimilis (Westwood)",
+      "canonicalName": "Hestina persimilis",
+      "family": "Nymphalidae",
+      "genus": "Hestina",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Acytolepis puspa (Horsfield, 1828)",
+      "canonicalName": "Acytolepis puspa",
+      "family": "Lycaenidae",
+      "genus": "Acytolepis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Udara dilectus (Moore, 1879)",
+      "canonicalName": "Udara dilectus",
+      "family": "Lycaenidae",
+      "genus": "Udara",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Apatura ilia (Denis & Schiffermüller), 1775",
+      "canonicalName": "Apatura ilia",
+      "family": "Nymphalidae",
+      "genus": "Apatura",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Catopsilia pyranthe (Linnaeus, 1758)",
+      "canonicalName": "Catopsilia pyranthe",
+      "family": "Pieridae",
+      "genus": "Catopsilia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Rapala caerulea (Bremer & Grey, 1853)",
+      "canonicalName": "Rapala caerulea",
+      "family": "Lycaenidae",
+      "genus": "Rapala",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Thymelicus leonina (Butler, 1878)",
+      "canonicalName": "Thymelicus leonina",
+      "family": "Hesperiidae",
+      "genus": "Thymelicus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Graphium doson (Felder & Felder, 1864)",
+      "canonicalName": "Graphium doson",
+      "family": "Papilionidae",
+      "genus": "Graphium",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Kallima inachus Boisduval, 1836",
+      "canonicalName": "Kallima inachus",
+      "family": "Nymphalidae",
+      "genus": "Kallima",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Lethe chandica (Moore, 1857)",
+      "canonicalName": "Lethe chandica",
+      "family": "Nymphalidae",
+      "genus": "Lethe",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Parathyma selenophora (Kollar, 1848)",
+      "canonicalName": "Parathyma selenophora",
+      "family": "Nymphalidae",
+      "genus": "Parathyma",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Neope muirheadii (Felder, 1862)",
+      "canonicalName": "Neope muirheadii",
+      "family": "Nymphalidae",
+      "genus": "Neope",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pelopidas sinensis (Mabille, 1877)",
+      "canonicalName": "Pelopidas sinensis",
+      "family": "Hesperiidae",
+      "genus": "Pelopidas",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Baoris leechi (Elwes & Edwards, 1897)",
+      "canonicalName": "Baoris leechi",
+      "family": "Hesperiidae",
+      "genus": "Baoris",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Hebomoia glaucippe (Linnaeus, 1758)",
+      "canonicalName": "Hebomoia glaucippe",
+      "family": "Pieridae",
+      "genus": "Hebomoia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Papilio memnon Linnaeus, 1758",
+      "canonicalName": "Papilio memnon",
+      "family": "Papilionidae",
+      "genus": "Papilio",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Cyrestis thyodamas Boisduval, 1836",
+      "canonicalName": "Cyrestis thyodamas",
+      "family": "Nymphalidae",
+      "genus": "Cyrestis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Lamproptera curius (Fabricius, 1787)",
+      "canonicalName": "Lamproptera curius",
+      "family": "Papilionidae",
+      "genus": "Lamproptera",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Cupha erymanthis (Drury, 1773)",
+      "canonicalName": "Cupha erymanthis",
+      "family": "Nymphalidae",
+      "genus": "Cupha",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pseudocoladenia fabia (Evans, 1949)",
+      "canonicalName": "Pseudocoladenia fabia",
+      "family": "Hesperiidae",
+      "genus": "Pseudocoladenia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Choaspes benjaminii (Guérin-Méneville, 1843)",
+      "canonicalName": "Choaspes benjaminii",
+      "family": "Hesperiidae",
+      "genus": "Choaspes",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Notocrypta curvifascia (C.Felder & R.Felder, 1862)",
+      "canonicalName": "Notocrypta curvifascia",
+      "family": "Hesperiidae",
+      "genus": "Notocrypta",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Papilio elwesi",
+      "canonicalName": "Papilio elwesi",
+      "family": "Papilionidae",
+      "genus": "Papilio",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Erionota torus Evans, 1941",
+      "canonicalName": "Erionota torus",
+      "family": "Hesperiidae",
+      "genus": "Erionota",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Hasora badra (Moore, 1857)",
+      "canonicalName": "Hasora badra",
+      "family": "Hesperiidae",
+      "genus": "Hasora",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Polytremis lubricans (Herrich-Schäffer, 1869)",
+      "canonicalName": "Polytremis lubricans",
+      "family": "Hesperiidae",
+      "genus": "Polytremis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Satyrium w-album (Knoch, 1782)",
+      "canonicalName": "Satyrium w-album",
+      "family": "Lycaenidae",
+      "genus": "Satyrium",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Ypthima argus Butler, 1878",
+      "canonicalName": "Ypthima argus",
+      "family": "Nymphalidae",
+      "genus": "Ypthima",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Cigaritis lohita",
+      "canonicalName": "Cigaritis lohita",
+      "family": "Lycaenidae",
+      "genus": "Cigaritis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Mahathala ameria (Hewitson, 1862)",
+      "canonicalName": "Mahathala ameria",
+      "family": "Lycaenidae",
+      "genus": "Mahathala",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Dilipa fenestra (Leech, 1891)",
+      "canonicalName": "Dilipa fenestra",
+      "family": "Nymphalidae",
+      "genus": "Dilipa",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Gonepteryx amintha (Blanchard, 1871)",
+      "canonicalName": "Gonepteryx amintha",
+      "family": "Pieridae",
+      "genus": "Gonepteryx",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Potanthus confucius (C.Felder & R.Felder, 1862)",
+      "canonicalName": "Potanthus confucius",
+      "family": "Hesperiidae",
+      "genus": "Potanthus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Lycaena dispar (Haworth, 1803)",
+      "canonicalName": "Lycaena dispar",
+      "family": "Lycaenidae",
+      "genus": "Lycaena",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Cigaritis syama",
+      "canonicalName": "Cigaritis syama",
+      "family": "Lycaenidae",
+      "genus": "Cigaritis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pieris latouchei Mell, 1939",
+      "canonicalName": "Pieris latouchei",
+      "family": "Pieridae",
+      "genus": "Pieris",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Danaus chrysippus (Linnaeus, 1758)",
+      "canonicalName": "Danaus chrysippus",
+      "family": "Nymphalidae",
+      "genus": "Danaus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Delias hyparete (Linnaeus, 1758)",
+      "canonicalName": "Delias hyparete",
+      "family": "Pieridae",
+      "genus": "Delias",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Hypolimnas bolina (Linnaeus, 1758)",
+      "canonicalName": "Hypolimnas bolina",
+      "family": "Nymphalidae",
+      "genus": "Hypolimnas",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Polyommatus amorata",
+      "canonicalName": "Polyommatus amorata",
+      "family": "Lycaenidae",
+      "genus": "Polyommatus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Matapa aria (Moore, 1865)",
+      "canonicalName": "Matapa aria",
+      "family": "Hesperiidae",
+      "genus": "Matapa",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Suastus gremius (Fabricius, 1798)",
+      "canonicalName": "Suastus gremius",
+      "family": "Hesperiidae",
+      "genus": "Suastus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Neptis hylas Linnaeus, 1758",
+      "canonicalName": "Neptis hylas",
+      "family": "Nymphalidae",
+      "genus": "Neptis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Sinthusa chandrana (Moore, 1882)",
+      "canonicalName": "Sinthusa chandrana",
+      "family": "Lycaenidae",
+      "genus": "Sinthusa",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Tagiades menaka (Moore, 1865)",
+      "canonicalName": "Tagiades menaka",
+      "family": "Hesperiidae",
+      "genus": "Tagiades",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Zeltus amasa",
+      "canonicalName": "Zeltus amasa",
+      "family": "Lycaenidae",
+      "genus": "Zeltus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Iambrix salsala (Moore, 1865)",
+      "canonicalName": "Iambrix salsala",
+      "family": "Hesperiidae",
+      "genus": "Iambrix",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Arhopala bazalus (Hewitson, 1862)",
+      "canonicalName": "Arhopala bazalus",
+      "family": "Lycaenidae",
+      "genus": "Arhopala",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Cepora nerissa (Fabricius, 1775)",
+      "canonicalName": "Cepora nerissa",
+      "family": "Pieridae",
+      "genus": "Cepora",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Eurema hecabe (Linnaeus, 1758)",
+      "canonicalName": "Eurema hecabe",
+      "family": "Pieridae",
+      "genus": "Eurema",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Amblypodia rama (Kollar, 1848)",
+      "canonicalName": "Amblypodia rama",
+      "family": "Lycaenidae",
+      "genus": "Amblypodia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Parantica aglea (Stoll, 1782)",
+      "canonicalName": "Parantica aglea",
+      "family": "Nymphalidae",
+      "genus": "Parantica",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Penthema adelma (Felder, 1862)",
+      "canonicalName": "Penthema adelma",
+      "family": "Nymphalidae",
+      "genus": "Penthema",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Prosotas nora (Felder, 1860)",
+      "canonicalName": "Prosotas nora",
+      "family": "Lycaenidae",
+      "genus": "Prosotas",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Ampittia dioscorides (Fabricius, 1793)",
+      "canonicalName": "Ampittia dioscorides",
+      "family": "Hesperiidae",
+      "genus": "Ampittia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Gonepteryx aspasia Ménétriès, 1859",
+      "canonicalName": "Gonepteryx aspasia",
+      "family": "Pieridae",
+      "genus": "Gonepteryx",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Graphium antiphates (Cramer, 1775)",
+      "canonicalName": "Graphium antiphates",
+      "family": "Papilionidae",
+      "genus": "Graphium",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Stibochiona nicea (Gray, 1846)",
+      "canonicalName": "Stibochiona nicea",
+      "family": "Nymphalidae",
+      "genus": "Stibochiona",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Euploea mulciber (Cramer, 1777)",
+      "canonicalName": "Euploea mulciber",
+      "family": "Nymphalidae",
+      "genus": "Euploea",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Papilio demoleus Linnaeus, 1758",
+      "canonicalName": "Papilio demoleus",
+      "family": "Papilionidae",
+      "genus": "Papilio",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Udara albocaerulea (Moore, 1879)",
+      "canonicalName": "Udara albocaerulea",
+      "family": "Lycaenidae",
+      "genus": "Udara",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Notocrypta paralysos (Wood-Mason & de Nicéville, 1881)",
+      "canonicalName": "Notocrypta paralysos",
+      "family": "Hesperiidae",
+      "genus": "Notocrypta",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Aricia chinensis",
+      "canonicalName": "Aricia chinensis",
+      "family": "Lycaenidae",
+      "genus": "Aricia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Onryza maga (Leech, 1890)",
+      "canonicalName": "Onryza maga",
+      "family": "Hesperiidae",
+      "genus": "Onryza",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pantoporia jina (Moore, 1857)",
+      "canonicalName": "Pantoporia jina",
+      "family": "Nymphalidae",
+      "genus": "Pantoporia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Polyura nepenthes (Grose-Smith, 1883)",
+      "canonicalName": "Polyura nepenthes",
+      "family": "Nymphalidae",
+      "genus": "Polyura",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Scolitantides orion (Pallas, 1771)",
+      "canonicalName": "Scolitantides orion",
+      "family": "Lycaenidae",
+      "genus": "Scolitantides",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Mycalesis francisca Cramer, 1782",
+      "canonicalName": "Mycalesis francisca",
+      "family": "Nymphalidae",
+      "genus": "Mycalesis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Papilio dialis (Leech, 1893)",
+      "canonicalName": "Papilio dialis",
+      "family": "Papilionidae",
+      "genus": "Papilio",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Niphanda fusca (Bremer & Grey, 1853)",
+      "canonicalName": "Niphanda fusca",
+      "family": "Lycaenidae",
+      "genus": "Niphanda",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Satyrium prunoides (Staudinger, 1887)",
+      "canonicalName": "Satyrium prunoides",
+      "family": "Lycaenidae",
+      "genus": "Satyrium",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Junonia lemonias (Linnaeus, 1758)",
+      "canonicalName": "Junonia lemonias",
+      "family": "Nymphalidae",
+      "genus": "Junonia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Junonia iphita (Cramer, 1782)",
+      "canonicalName": "Junonia iphita",
+      "family": "Nymphalidae",
+      "genus": "Junonia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Anthocharis bambusarum Oberthür, 1876",
+      "canonicalName": "Anthocharis bambusarum",
+      "family": "Pieridae",
+      "genus": "Anthocharis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Odontoptilum angulata (Felder, 1862)",
+      "canonicalName": "Odontoptilum angulata",
+      "family": "Hesperiidae",
+      "genus": "Odontoptilum",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Elymnias hypermnestra Linnaeus, 1763",
+      "canonicalName": "Elymnias hypermnestra",
+      "family": "Nymphalidae",
+      "genus": "Elymnias",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Thoressa submacula (Leech, 1890)",
+      "canonicalName": "Thoressa submacula",
+      "family": "Hesperiidae",
+      "genus": "Thoressa",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Choaspes hemixanthus Rothschild, 1903",
+      "canonicalName": "Choaspes hemixanthus",
+      "family": "Hesperiidae",
+      "genus": "Choaspes",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Borbo cinnara (Wallace, 1866)",
+      "canonicalName": "Borbo cinnara",
+      "family": "Hesperiidae",
+      "genus": "Borbo",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Danaus genutia (Cramer, 1779)",
+      "canonicalName": "Danaus genutia",
+      "family": "Nymphalidae",
+      "genus": "Danaus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Ctenoptilum vasava (Moore, 1865)",
+      "canonicalName": "Ctenoptilum vasava",
+      "family": "Hesperiidae",
+      "genus": "Ctenoptilum",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Delias acalis (Godart, 1819)",
+      "canonicalName": "Delias acalis",
+      "family": "Pieridae",
+      "genus": "Delias",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pieris erutae",
+      "canonicalName": "Pieris erutae",
+      "family": "Pieridae",
+      "genus": "Pieris",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Hyarotis adrastus (Stoll, 1782)",
+      "canonicalName": "Hyarotis adrastus",
+      "family": "Hesperiidae",
+      "genus": "Hyarotis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Heliophorus epicles (Godart, 1823)",
+      "canonicalName": "Heliophorus epicles",
+      "family": "Lycaenidae",
+      "genus": "Heliophorus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Papilio macilentus Janson, 1877",
+      "canonicalName": "Papilio macilentus",
+      "family": "Papilionidae",
+      "genus": "Papilio",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Polytremis mencia (Moore, 1877)",
+      "canonicalName": "Polytremis mencia",
+      "family": "Hesperiidae",
+      "genus": "Polytremis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Cepora nadina (Lucas, 1852)",
+      "canonicalName": "Cepora nadina",
+      "family": "Pieridae",
+      "genus": "Cepora",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Lethe confusa Aurivillius, 1897",
+      "canonicalName": "Lethe confusa",
+      "family": "Nymphalidae",
+      "genus": "Lethe",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Eurema blanda (Boisduval, 1836)",
+      "canonicalName": "Eurema blanda",
+      "family": "Pieridae",
+      "genus": "Eurema",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Lethe verma (Kollar, 1844)",
+      "canonicalName": "Lethe verma",
+      "family": "Nymphalidae",
+      "genus": "Lethe",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Nacaduba kurava (Moore)",
+      "canonicalName": "Nacaduba kurava",
+      "family": "Lycaenidae",
+      "genus": "Nacaduba",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Artipe eryx (Linnaeus, 1771)",
+      "canonicalName": "Artipe eryx",
+      "family": "Lycaenidae",
+      "genus": "Artipe",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Parnassius nomion Fischer De Waldheim, 1823",
+      "canonicalName": "Parnassius nomion",
+      "family": "Papilionidae",
+      "genus": "Parnassius",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Chilasa clytia (Linnaeus, 1758)",
+      "canonicalName": "Chilasa clytia",
+      "family": "Papilionidae",
+      "genus": "Chilasa",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Celaenorrhinus maculosa (C.Felder & R.Felder, 1867)",
+      "canonicalName": "Celaenorrhinus maculosa",
+      "family": "Hesperiidae",
+      "genus": "Celaenorrhinus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Celastrina lavendularis (Moore, 1877)",
+      "canonicalName": "Celastrina lavendularis",
+      "family": "Lycaenidae",
+      "genus": "Celastrina",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Lethe syrcis (Hewitson, 1863)",
+      "canonicalName": "Lethe syrcis",
+      "family": "Nymphalidae",
+      "genus": "Lethe",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pieris brassicae (Linnaeus, 1758)",
+      "canonicalName": "Pieris brassicae",
+      "family": "Pieridae",
+      "genus": "Pieris",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Deudorix epijarbas (Moore, 1858)",
+      "canonicalName": "Deudorix epijarbas",
+      "family": "Lycaenidae",
+      "genus": "Deudorix",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Dichorragia nesimachus Boisduval, 1836",
+      "canonicalName": "Dichorragia nesimachus",
+      "family": "Nymphalidae",
+      "genus": "Dichorragia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Heliophorus ila (de Nicéville, 1896)",
+      "canonicalName": "Heliophorus ila",
+      "family": "Lycaenidae",
+      "genus": "Heliophorus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Lexias pardalis",
+      "canonicalName": "Lexias pardalis",
+      "family": "Nymphalidae",
+      "genus": "Lexias",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Neptis clinia Moore, 1872",
+      "canonicalName": "Neptis clinia",
+      "family": "Nymphalidae",
+      "genus": "Neptis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Nymphalis antiopa (Linnaeus, 1758)",
+      "canonicalName": "Nymphalis antiopa",
+      "family": "Nymphalidae",
+      "genus": "Nymphalis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Ochlodes venata (Bremer & Grey, 1853)",
+      "canonicalName": "Ochlodes venata",
+      "family": "Hesperiidae",
+      "genus": "Ochlodes",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Polyura athamas (Drury, 1773)",
+      "canonicalName": "Polyura athamas",
+      "family": "Nymphalidae",
+      "genus": "Polyura",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Thecla betulae (Linnaeus, 1758)",
+      "canonicalName": "Thecla betulae",
+      "family": "Lycaenidae",
+      "genus": "Thecla",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Zizula hylax (Fabricius, 1775)",
+      "canonicalName": "Zizula hylax",
+      "family": "Lycaenidae",
+      "genus": "Zizula",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Aglais io (Linnaeus, 1758)",
+      "canonicalName": "Aglais io",
+      "family": "Nymphalidae",
+      "genus": "Aglais",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Caltoris cahira (Moore, 1877)",
+      "canonicalName": "Caltoris cahira",
+      "family": "Hesperiidae",
+      "genus": "Caltoris",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Cethosia biblis (Drury, 1770)",
+      "canonicalName": "Cethosia biblis",
+      "family": "Nymphalidae",
+      "genus": "Cethosia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Leptidea amurensis (Ménétriés, 1859)",
+      "canonicalName": "Leptidea amurensis",
+      "family": "Pieridae",
+      "genus": "Leptidea",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Aporia largeteaui (Oberthür, 1881)",
+      "canonicalName": "Aporia largeteaui",
+      "family": "Pieridae",
+      "genus": "Aporia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Timelaea maculata (Bremer & Grey, 1853)",
+      "canonicalName": "Timelaea maculata",
+      "family": "Nymphalidae",
+      "genus": "Timelaea",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Ypthima multistriata Butler, 1883",
+      "canonicalName": "Ypthima multistriata",
+      "family": "Nymphalidae",
+      "genus": "Ypthima",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Luehdorfia chinensis Leech, 1893",
+      "canonicalName": "Luehdorfia chinensis",
+      "family": "Papilionidae",
+      "genus": "Luehdorfia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Appias lyncida (Cramer, 1779)",
+      "canonicalName": "Appias lyncida",
+      "family": "Pieridae",
+      "genus": "Appias",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Troides helena (Linnaeus, 1758)",
+      "canonicalName": "Troides helena",
+      "family": "Papilionidae",
+      "genus": "Troides",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Faunis eumeus Drury, 1770",
+      "canonicalName": "Faunis eumeus",
+      "family": "Nymphalidae",
+      "genus": "Faunis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Zizina otis (Fabricius, 1787)",
+      "canonicalName": "Zizina otis",
+      "family": "Lycaenidae",
+      "genus": "Zizina",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Mooreana trichoneura (C.Felder & R.Felder, 1860)",
+      "canonicalName": "Mooreana trichoneura",
+      "family": "Hesperiidae",
+      "genus": "Mooreana",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Prioneris thestylis (Doubleday, 1842)",
+      "canonicalName": "Prioneris thestylis",
+      "family": "Pieridae",
+      "genus": "Prioneris",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Junonia atlites (Linnaeus, 1763)",
+      "canonicalName": "Junonia atlites",
+      "family": "Nymphalidae",
+      "genus": "Junonia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Phalanta phalantha (Drury, 1773)",
+      "canonicalName": "Phalanta phalantha",
+      "family": "Nymphalidae",
+      "genus": "Phalanta",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Aeromachus inachus (Ménétriés, 1859)",
+      "canonicalName": "Aeromachus inachus",
+      "family": "Hesperiidae",
+      "genus": "Aeromachus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Delias belladonna (Fabricius, 1793)",
+      "canonicalName": "Delias belladonna",
+      "family": "Pieridae",
+      "genus": "Delias",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Lamproptera meges (Zincken, 1831)",
+      "canonicalName": "Lamproptera meges",
+      "family": "Papilionidae",
+      "genus": "Lamproptera",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pelopidas assamensis (de Nicéville, 1882)",
+      "canonicalName": "Pelopidas assamensis",
+      "family": "Hesperiidae",
+      "genus": "Pelopidas",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Coenonympha amaryllis Cramer, 1782",
+      "canonicalName": "Coenonympha amaryllis",
+      "family": "Nymphalidae",
+      "genus": "Coenonympha",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Parnara ganga Evans, 1937",
+      "canonicalName": "Parnara ganga",
+      "family": "Hesperiidae",
+      "genus": "Parnara",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Argynnis paphia (Linnaeus, 1758)",
+      "canonicalName": "Argynnis paphia",
+      "family": "Nymphalidae",
+      "genus": "Argynnis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Capila translucida (Leech, 1894)",
+      "canonicalName": "Capila translucida",
+      "family": "Hesperiidae",
+      "genus": "Capila",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Damora sagana (Doubleday)",
+      "canonicalName": "Damora sagana",
+      "family": "Nymphalidae",
+      "genus": "Damora",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Davidina armandi Oberthür, 1879",
+      "canonicalName": "Davidina armandi",
+      "family": "Nymphalidae",
+      "genus": "Davidina",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Iraota timoleon (Stoll, 1790)",
+      "canonicalName": "Iraota timoleon",
+      "family": "Lycaenidae",
+      "genus": "Iraota",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Jamides celeno (Cramer, 1775)",
+      "canonicalName": "Jamides celeno",
+      "family": "Lycaenidae",
+      "genus": "Jamides",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Parathyma ranga (Moore, 1857)",
+      "canonicalName": "Parathyma ranga",
+      "family": "Nymphalidae",
+      "genus": "Parathyma",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Amblopala avidiena (Hewitson, 1877)",
+      "canonicalName": "Amblopala avidiena",
+      "family": "Lycaenidae",
+      "genus": "Amblopala",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Caleta roxus",
+      "canonicalName": "Caleta roxus",
+      "family": "Lycaenidae",
+      "genus": "Caleta",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Heteropterus morpheus (Pallas, 1771)",
+      "canonicalName": "Heteropterus morpheus",
+      "family": "Hesperiidae",
+      "genus": "Heteropterus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Nacaduba berenice (Herrich-Schäffer, 1869)",
+      "canonicalName": "Nacaduba berenice",
+      "family": "Lycaenidae",
+      "genus": "Nacaduba",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Orthomiella lucida Forster, 1942",
+      "canonicalName": "Orthomiella lucida",
+      "family": "Lycaenidae",
+      "genus": "Orthomiella",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Plebicula escheri (Hübner)",
+      "canonicalName": "Plebicula escheri",
+      "family": "Lycaenidae",
+      "genus": "Plebicula",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Tirumala septentrionis (Butler, 1874)",
+      "canonicalName": "Tirumala septentrionis",
+      "family": "Nymphalidae",
+      "genus": "Tirumala",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Celaenorrhinus leucocera (Kollar, 1848)",
+      "canonicalName": "Celaenorrhinus leucocera",
+      "family": "Hesperiidae",
+      "genus": "Celaenorrhinus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Cogia sheila (Evans, 1939)",
+      "canonicalName": "Cogia sheila",
+      "family": "Hesperiidae",
+      "genus": "Cogia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Fixsenia pruni (Linnaeus, 1761)",
+      "canonicalName": "Fixsenia pruni",
+      "family": "Lycaenidae",
+      "genus": "Fixsenia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Jamides alecto (Felder, 1860)",
+      "canonicalName": "Jamides alecto",
+      "family": "Lycaenidae",
+      "genus": "Jamides",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Limenitis helmanni Lederer, 1853",
+      "canonicalName": "Limenitis helmanni",
+      "family": "Nymphalidae",
+      "genus": "Limenitis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Loxura atymnus (Cramer, 1782)",
+      "canonicalName": "Loxura atymnus",
+      "family": "Lycaenidae",
+      "genus": "Loxura",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Orthomiella sinensis (Elwes, 1887)",
+      "canonicalName": "Orthomiella sinensis",
+      "family": "Lycaenidae",
+      "genus": "Orthomiella",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Phaedyma columella (Cramer, 1782)",
+      "canonicalName": "Phaedyma columella",
+      "family": "Nymphalidae",
+      "genus": "Phaedyma",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Prosotas dubiosa (Semper)",
+      "canonicalName": "Prosotas dubiosa",
+      "family": "Lycaenidae",
+      "genus": "Prosotas",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Ypthima baldus Fabricius, 1775",
+      "canonicalName": "Ypthima baldus",
+      "family": "Nymphalidae",
+      "genus": "Ypthima",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Aeromachus jhora (de Nicéville, 1885)",
+      "canonicalName": "Aeromachus jhora",
+      "family": "Hesperiidae",
+      "genus": "Aeromachus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Ancema blanka (de Nicéville, 1895)",
+      "canonicalName": "Ancema blanka",
+      "family": "Lycaenidae",
+      "genus": "Ancema",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Appias albina (Boisduval, 1836)",
+      "canonicalName": "Appias albina",
+      "family": "Pieridae",
+      "genus": "Appias",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Atrophaneura aidoneus (Doubleday, 1845)",
+      "canonicalName": "Atrophaneura aidoneus",
+      "family": "Papilionidae",
+      "genus": "Atrophaneura",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Childrena childreni (Gray, 1831)",
+      "canonicalName": "Childrena childreni",
+      "family": "Nymphalidae",
+      "genus": "Childrena",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Eurema laeta (Boisduval, 1836)",
+      "canonicalName": "Eurema laeta",
+      "family": "Pieridae",
+      "genus": "Eurema",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Everes lacturnus Godart",
+      "canonicalName": "Everes lacturnus",
+      "family": "Lycaenidae",
+      "genus": "Everes",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Megisba malaya (Horsfield, 1828)",
+      "canonicalName": "Megisba malaya",
+      "family": "Lycaenidae",
+      "genus": "Megisba",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Melanitis phedima Cramer, 1782",
+      "canonicalName": "Melanitis phedima",
+      "family": "Nymphalidae",
+      "genus": "Melanitis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Mycalesis gotama Moore, 1857",
+      "canonicalName": "Mycalesis gotama",
+      "family": "Nymphalidae",
+      "genus": "Mycalesis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Neptis nata Moore, 1857",
+      "canonicalName": "Neptis nata",
+      "family": "Nymphalidae",
+      "genus": "Neptis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Oeneis mongolica (Oberthür, 1876)",
+      "canonicalName": "Oeneis mongolica",
+      "family": "Nymphalidae",
+      "genus": "Oeneis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pantoporia zeroca (Moore, 1872)",
+      "canonicalName": "Pantoporia zeroca",
+      "family": "Nymphalidae",
+      "genus": "Pantoporia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Phengaris teleius (Virgstrassir, 1779)",
+      "canonicalName": "Phengaris teleius",
+      "family": "Lycaenidae",
+      "genus": "Phengaris",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pieris melete Ménétriès, 1857",
+      "canonicalName": "Pieris melete",
+      "family": "Pieridae",
+      "genus": "Pieris",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Polyura eudamippus (Doubleday, 1843)",
+      "canonicalName": "Polyura eudamippus",
+      "family": "Nymphalidae",
+      "genus": "Polyura",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Surendra quercetorum (Moore, 1857)",
+      "canonicalName": "Surendra quercetorum",
+      "family": "Lycaenidae",
+      "genus": "Surendra",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Tirumala limniace (Cramer, 1775)",
+      "canonicalName": "Tirumala limniace",
+      "family": "Nymphalidae",
+      "genus": "Tirumala",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Tongeia fischeri (Eversmann, 1843)",
+      "canonicalName": "Tongeia fischeri",
+      "family": "Lycaenidae",
+      "genus": "Tongeia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Ypthima megalomma Butler, 1874",
+      "canonicalName": "Ypthima megalomma",
+      "family": "Nymphalidae",
+      "genus": "Ypthima",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Aporia bieti Oberthür, 1884",
+      "canonicalName": "Aporia bieti",
+      "family": "Pieridae",
+      "genus": "Aporia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Creon cleobis (Godart, 1823)",
+      "canonicalName": "Creon cleobis",
+      "family": "Lycaenidae",
+      "genus": "Creon",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Euchrysops cnejus (Fabricius, 1798)",
+      "canonicalName": "Euchrysops cnejus",
+      "family": "Lycaenidae",
+      "genus": "Euchrysops",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Hesperia florinda",
+      "canonicalName": "Hesperia florinda",
+      "family": "Hesperiidae",
+      "genus": "Hesperia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Leptidea morsei Fenton, 1881",
+      "canonicalName": "Leptidea morsei",
+      "family": "Pieridae",
+      "genus": "Leptidea",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Lethe europa Fabricius, 1775",
+      "canonicalName": "Lethe europa",
+      "family": "Nymphalidae",
+      "genus": "Lethe",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Nymphalis xanthomelas (Denis & Schiffermüller), 1775",
+      "canonicalName": "Nymphalis xanthomelas",
+      "family": "Nymphalidae",
+      "genus": "Nymphalis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Palaeonympha opalina Butler, 1871",
+      "canonicalName": "Palaeonympha opalina",
+      "family": "Nymphalidae",
+      "genus": "Palaeonympha",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Parathyma opalina (Kollar, 1848)",
+      "canonicalName": "Parathyma opalina",
+      "family": "Nymphalidae",
+      "genus": "Parathyma",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pithecops corvus Fruhstorfer, 1919",
+      "canonicalName": "Pithecops corvus",
+      "family": "Lycaenidae",
+      "genus": "Pithecops",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Satarupa monbeigi Oberthür, 1921",
+      "canonicalName": "Satarupa monbeigi",
+      "family": "Hesperiidae",
+      "genus": "Satarupa",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Timelaea albescens Oberthür",
+      "canonicalName": "Timelaea albescens",
+      "family": "Nymphalidae",
+      "genus": "Timelaea",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Ariadne ariadne (Linnaeus, 1763)",
+      "canonicalName": "Ariadne ariadne",
+      "family": "Nymphalidae",
+      "genus": "Ariadne",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Aporia hippia (Bremer, 1861)",
+      "canonicalName": "Aporia hippia",
+      "family": "Pieridae",
+      "genus": "Aporia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Leptosia nina (Fabricius, 1793)",
+      "canonicalName": "Leptosia nina",
+      "family": "Pieridae",
+      "genus": "Leptosia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Papilio dehaanii",
+      "canonicalName": "Papilio dehaanii",
+      "family": "Papilionidae",
+      "genus": "Papilio",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Albulina orbitulus (von Prunner, 1798)",
+      "canonicalName": "Albulina orbitulus",
+      "family": "Lycaenidae",
+      "genus": "Albulina",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Neope bremeri (Felder, 1862)",
+      "canonicalName": "Neope bremeri",
+      "family": "Nymphalidae",
+      "genus": "Neope",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Parnassius epaphus Oberthür, 1879",
+      "canonicalName": "Parnassius epaphus",
+      "family": "Papilionidae",
+      "genus": "Parnassius",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Tagiades gana (Moore, 1865)",
+      "canonicalName": "Tagiades gana",
+      "family": "Hesperiidae",
+      "genus": "Tagiades",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Vindula erota (Fabricius, 1793)",
+      "canonicalName": "Vindula erota",
+      "family": "Nymphalidae",
+      "genus": "Vindula",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Junonia hierta Fabricius, 1798",
+      "canonicalName": "Junonia hierta",
+      "family": "Nymphalidae",
+      "genus": "Junonia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Neptis rivularis (Scopoli, 1763)",
+      "canonicalName": "Neptis rivularis",
+      "family": "Nymphalidae",
+      "genus": "Neptis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Anthene lycaenina (Felder, 1868)",
+      "canonicalName": "Anthene lycaenina",
+      "family": "Lycaenidae",
+      "genus": "Anthene",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Cirrochroa tyche Felder, 1861",
+      "canonicalName": "Cirrochroa tyche",
+      "family": "Nymphalidae",
+      "genus": "Cirrochroa",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Mycalesis horsfieldii (Moore)",
+      "canonicalName": "Mycalesis horsfieldii",
+      "family": "Nymphalidae",
+      "genus": "Mycalesis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Parathyma nefte (Cramer, 1782)",
+      "canonicalName": "Parathyma nefte",
+      "family": "Nymphalidae",
+      "genus": "Parathyma",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Arhopala centaurus (Fabricius, 1775)",
+      "canonicalName": "Arhopala centaurus",
+      "family": "Lycaenidae",
+      "genus": "Arhopala",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Caltoris bromus (Leech, 1844)",
+      "canonicalName": "Caltoris bromus",
+      "family": "Hesperiidae",
+      "genus": "Caltoris",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Graphium leechi (Rothschild, 1895)",
+      "canonicalName": "Graphium leechi",
+      "family": "Papilionidae",
+      "genus": "Graphium",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pareronia hippia",
+      "canonicalName": "Pareronia hippia",
+      "family": "Pieridae",
+      "genus": "Pareronia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pseudergolis wedah (Kollar, 1848)",
+      "canonicalName": "Pseudergolis wedah",
+      "family": "Nymphalidae",
+      "genus": "Pseudergolis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Zographetus satwa (de Nicéville, 1884)",
+      "canonicalName": "Zographetus satwa",
+      "family": "Hesperiidae",
+      "genus": "Zographetus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Caleta elna",
+      "canonicalName": "Caleta elna",
+      "family": "Lycaenidae",
+      "genus": "Caleta",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Celastrina hersilia (Leech, 1893)",
+      "canonicalName": "Celastrina hersilia",
+      "family": "Lycaenidae",
+      "genus": "Celastrina",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Deudorix rapaloides (Naritomi, 1941)",
+      "canonicalName": "Deudorix rapaloides",
+      "family": "Lycaenidae",
+      "genus": "Deudorix",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Euploea midamus (Linnaeus, 1758)",
+      "canonicalName": "Euploea midamus",
+      "family": "Nymphalidae",
+      "genus": "Euploea",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Euthalia phemius Doubleday, 1848",
+      "canonicalName": "Euthalia phemius",
+      "family": "Nymphalidae",
+      "genus": "Euthalia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Glaucopsyche lycormas (Butler, 1866)",
+      "canonicalName": "Glaucopsyche lycormas",
+      "family": "Lycaenidae",
+      "genus": "Glaucopsyche",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Hasora vitta (Butler, 1870)",
+      "canonicalName": "Hasora vitta",
+      "family": "Hesperiidae",
+      "genus": "Hasora",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Japonica lutea",
+      "canonicalName": "Japonica lutea",
+      "family": "Lycaenidae",
+      "genus": "Japonica",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Luehdorfia longicaudata Lee, 1982",
+      "canonicalName": "Luehdorfia longicaudata",
+      "family": "Papilionidae",
+      "genus": "Luehdorfia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pantoporia fortuna (Leech, 1889)",
+      "canonicalName": "Pantoporia fortuna",
+      "family": "Nymphalidae",
+      "genus": "Pantoporia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Parnassius bremeri Bremer, 1864",
+      "canonicalName": "Parnassius bremeri",
+      "family": "Papilionidae",
+      "genus": "Parnassius",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pelopidas jansonis (Butler, 1878)",
+      "canonicalName": "Pelopidas jansonis",
+      "family": "Hesperiidae",
+      "genus": "Pelopidas",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pieris extensa Poujade, 1888",
+      "canonicalName": "Pieris extensa",
+      "family": "Pieridae",
+      "genus": "Pieris",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Ravenna niveus (Nire, 1920)",
+      "canonicalName": "Ravenna niveus",
+      "family": "Lycaenidae",
+      "genus": "Ravenna",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Sasakia charonda (Hewitson, 1862)",
+      "canonicalName": "Sasakia charonda",
+      "family": "Nymphalidae",
+      "genus": "Sasakia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Vagrans sinha",
+      "canonicalName": "Vagrans sinha",
+      "family": "Nymphalidae",
+      "genus": "Vagrans",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Aemona amathusia Hewitson, 1867",
+      "canonicalName": "Aemona amathusia",
+      "family": "Nymphalidae",
+      "genus": "Aemona",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Araschnia levana (Linnaeus, 1758)",
+      "canonicalName": "Araschnia levana",
+      "family": "Nymphalidae",
+      "genus": "Araschnia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Argyronome laodice (Pallas, 1771)",
+      "canonicalName": "Argyronome laodice",
+      "family": "Nymphalidae",
+      "genus": "Argyronome",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Carterocephalus argyrostigma Eversmann, 1851",
+      "canonicalName": "Carterocephalus argyrostigma",
+      "family": "Hesperiidae",
+      "genus": "Carterocephalus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Cethosia cyane (Drury, 1770)",
+      "canonicalName": "Cethosia cyane",
+      "family": "Nymphalidae",
+      "genus": "Cethosia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Charana mandarinus (Hewitson, 1863)",
+      "canonicalName": "Charana mandarinus",
+      "family": "Lycaenidae",
+      "genus": "Charana",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Chilades laius (Cramer, 1782)",
+      "canonicalName": "Chilades laius",
+      "family": "Lycaenidae",
+      "genus": "Chilades",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Graphium mullah",
+      "canonicalName": "Graphium mullah",
+      "family": "Papilionidae",
+      "genus": "Graphium",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Graphium xenocles (Doubleday, 1842)",
+      "canonicalName": "Graphium xenocles",
+      "family": "Papilionidae",
+      "genus": "Graphium",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Hypolycaena erylus (Godart, 1823)",
+      "canonicalName": "Hypolycaena erylus",
+      "family": "Lycaenidae",
+      "genus": "Hypolycaena",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Meandrusa sciron (Leech, 1890)",
+      "canonicalName": "Meandrusa sciron",
+      "family": "Papilionidae",
+      "genus": "Meandrusa",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Mycalesis mineus Linnaeus, 1858",
+      "canonicalName": "Mycalesis mineus",
+      "family": "Nymphalidae",
+      "genus": "Mycalesis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Nacaduba pactolus (Felder, 1860)",
+      "canonicalName": "Nacaduba pactolus",
+      "family": "Lycaenidae",
+      "genus": "Nacaduba",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Neptis miah Moore, 1857",
+      "canonicalName": "Neptis miah",
+      "family": "Nymphalidae",
+      "genus": "Neptis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Neptis pryeri Butler, 1871",
+      "canonicalName": "Neptis pryeri",
+      "family": "Nymphalidae",
+      "genus": "Neptis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Notocrypta feisthamelii (Boisduval, 1832)",
+      "canonicalName": "Notocrypta feisthamelii",
+      "family": "Hesperiidae",
+      "genus": "Notocrypta",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pantoporia punctata (Leech, 1890)",
+      "canonicalName": "Pantoporia punctata",
+      "family": "Nymphalidae",
+      "genus": "Pantoporia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Papilio bootes Westwood, 1842",
+      "canonicalName": "Papilio bootes",
+      "family": "Papilionidae",
+      "genus": "Papilio",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Polyommatus eros (Ochsenheimer, 1808)",
+      "canonicalName": "Polyommatus eros",
+      "family": "Lycaenidae",
+      "genus": "Polyommatus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Rapala manea (Hewitson, 1863)",
+      "canonicalName": "Rapala manea",
+      "family": "Lycaenidae",
+      "genus": "Rapala",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Thaumantis diores Doubleday, 1845",
+      "canonicalName": "Thaumantis diores",
+      "family": "Nymphalidae",
+      "genus": "Thaumantis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Ampittia subvittatus",
+      "canonicalName": "Ampittia subvittatus",
+      "family": "Hesperiidae",
+      "genus": "Ampittia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Ancema ctesia (Hewitson, 1865)",
+      "canonicalName": "Ancema ctesia",
+      "family": "Lycaenidae",
+      "genus": "Ancema",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Anthocharis bieti Oberthür, 1884",
+      "canonicalName": "Anthocharis bieti",
+      "family": "Pieridae",
+      "genus": "Anthocharis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Anthocharis thibetana",
+      "canonicalName": "Anthocharis thibetana",
+      "family": "Pieridae",
+      "genus": "Anthocharis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Appias galba (Wallace, 1887)",
+      "canonicalName": "Appias galba",
+      "family": "Pieridae",
+      "genus": "Appias",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Arhopala paramuta (de Nicéville, 1884)",
+      "canonicalName": "Arhopala paramuta",
+      "family": "Lycaenidae",
+      "genus": "Arhopala",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Arnetta atkinsoni (Moore, 1878)",
+      "canonicalName": "Arnetta atkinsoni",
+      "family": "Hesperiidae",
+      "genus": "Arnetta",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Badamia exclamationis (Fabricius, 1775)",
+      "canonicalName": "Badamia exclamationis",
+      "family": "Hesperiidae",
+      "genus": "Badamia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Baoris farri (Moore, 1878)",
+      "canonicalName": "Baoris farri",
+      "family": "Hesperiidae",
+      "genus": "Baoris",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Burara harisa",
+      "canonicalName": "Burara harisa",
+      "family": "Hesperiidae",
+      "genus": "Bibasis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Chersonesia risa (Doubleday)",
+      "canonicalName": "Chersonesia risa",
+      "family": "Nymphalidae",
+      "genus": "Chersonesia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Coladenia hoenei Evans, 1939",
+      "canonicalName": "Coladenia hoenei",
+      "family": "Hesperiidae",
+      "genus": "Coladenia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Colias hyale (Linnaeus, 1758)",
+      "canonicalName": "Colias hyale",
+      "family": "Pieridae",
+      "genus": "Colias",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Cyrestis nivea Zincken, 1831",
+      "canonicalName": "Cyrestis nivea",
+      "family": "Nymphalidae",
+      "genus": "Cyrestis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Delias agostina Hewitson, 1852",
+      "canonicalName": "Delias agostina",
+      "family": "Pieridae",
+      "genus": "Delias",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Delias berinda Moore, 1872",
+      "canonicalName": "Delias berinda",
+      "family": "Pieridae",
+      "genus": "Delias",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Dercas verhuelli (van der Hoeven, 1839)",
+      "canonicalName": "Dercas verhuelli",
+      "family": "Pieridae",
+      "genus": "Dercas",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Doleschallia bisaltide Cramer, 1777",
+      "canonicalName": "Doleschallia bisaltide",
+      "family": "Nymphalidae",
+      "genus": "Doleschallia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Elymnias patna Westwood",
+      "canonicalName": "Elymnias patna",
+      "family": "Nymphalidae",
+      "genus": "Elymnias",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Erionota thrax (Linnaeus, 1767)",
+      "canonicalName": "Erionota thrax",
+      "family": "Hesperiidae",
+      "genus": "Erionota",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Esakiozephyrus bieti (Oberthür, 1886)",
+      "canonicalName": "Esakiozephyrus bieti",
+      "family": "Lycaenidae",
+      "genus": "Esakiozephyrus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Euripus nyctelius (Doubleday, 1845)",
+      "canonicalName": "Euripus nyctelius",
+      "family": "Nymphalidae",
+      "genus": "Euripus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Graphium eurous (Leech, 1893)",
+      "canonicalName": "Graphium eurous",
+      "family": "Papilionidae",
+      "genus": "Graphium",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Graphium eurypylus (Linnaeus, 1758)",
+      "canonicalName": "Graphium eurypylus",
+      "family": "Papilionidae",
+      "genus": "Graphium",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Halpe porus (Mabille, 1876)",
+      "canonicalName": "Halpe porus",
+      "family": "Hesperiidae",
+      "genus": "Halpe",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Hesperia comma Linnaeus, 1758",
+      "canonicalName": "Hesperia comma",
+      "family": "Hesperiidae",
+      "genus": "Hesperia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Lethe violaceopicta (Poujade, 1884)",
+      "canonicalName": "Lethe violaceopicta",
+      "family": "Nymphalidae",
+      "genus": "Lethe",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Lycaena svenhedini (Nordström, 1935)",
+      "canonicalName": "Lycaena svenhedini",
+      "family": "Lycaenidae",
+      "genus": "Lycaena",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Miletus chinensis Felder, 1862",
+      "canonicalName": "Miletus chinensis",
+      "family": "Lycaenidae",
+      "genus": "Miletus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Neope pulaha (Moore, 1857)",
+      "canonicalName": "Neope pulaha",
+      "family": "Nymphalidae",
+      "genus": "Neope",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Neopithecops zalmora Butler, 1870",
+      "canonicalName": "Neopithecops zalmora",
+      "family": "Lycaenidae",
+      "genus": "Neopithecops",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Neptis alwina Bremer, 1853",
+      "canonicalName": "Neptis alwina",
+      "family": "Nymphalidae",
+      "genus": "Neptis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Neptis soma Moore, 1858",
+      "canonicalName": "Neptis soma",
+      "family": "Nymphalidae",
+      "genus": "Neptis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Ochlodes ochracea (Bremer, 1861)",
+      "canonicalName": "Ochlodes ochracea",
+      "family": "Hesperiidae",
+      "genus": "Ochlodes",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Parathyma asura (Moore, 1857)",
+      "canonicalName": "Parathyma asura",
+      "family": "Nymphalidae",
+      "genus": "Parathyma",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pelopidas conjuncta (Herrich-Schäffer, 1869)",
+      "canonicalName": "Pelopidas conjuncta",
+      "family": "Hesperiidae",
+      "genus": "Pelopidas",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Plebejus subsolanus",
+      "canonicalName": "Plebejus subsolanus",
+      "family": "Lycaenidae",
+      "genus": "Plebejus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Polytremis pellucida (Murray, 1875)",
+      "canonicalName": "Polytremis pellucida",
+      "family": "Hesperiidae",
+      "genus": "Polytremis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Potanthus pava (Fruhstorfer, 1911)",
+      "canonicalName": "Potanthus pava",
+      "family": "Hesperiidae",
+      "genus": "Potanthus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pratapa deva (Moore, 1857)",
+      "canonicalName": "Pratapa deva",
+      "family": "Lycaenidae",
+      "genus": "Pratapa",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pyrgus alveus (Hübner, 1802)",
+      "canonicalName": "Pyrgus alveus",
+      "family": "Hesperiidae",
+      "genus": "Pyrgus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Satarupa nymphalis (Speyer, 1879)",
+      "canonicalName": "Satarupa nymphalis",
+      "family": "Hesperiidae",
+      "genus": "Satarupa",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Syrichtus tessellum (Hübner, 1803)",
+      "canonicalName": "Syrichtus tessellum",
+      "family": "Hesperiidae",
+      "genus": "Syrichtus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Tajuria maculatus (Hewitson, 1865)",
+      "canonicalName": "Tajuria maculatus",
+      "family": "Lycaenidae",
+      "genus": "Tajuria",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Telicota ohara (Plötz, 1883)",
+      "canonicalName": "Telicota ohara",
+      "family": "Hesperiidae",
+      "genus": "Telicota",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Yasoda tripunctata (Hewitson, 1863)",
+      "canonicalName": "Yasoda tripunctata",
+      "family": "Lycaenidae",
+      "genus": "Yasoda",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Zizina emelina",
+      "canonicalName": "Zizina emelina",
+      "family": "Lycaenidae",
+      "genus": "Zizina",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Delias descombesi (Boisduval, 1836)",
+      "canonicalName": "Delias descombesi",
+      "family": "Pieridae",
+      "genus": "Delias",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Kallima sylvia (Cramer, 1776)",
+      "canonicalName": "Kallima sylvia",
+      "family": "Nymphalidae",
+      "genus": "Kallima",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Aporia agathon (Gray, 1831)",
+      "canonicalName": "Aporia agathon",
+      "family": "Pieridae",
+      "genus": "Aporia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Chrysozephyrus scintillans (Leech, 1893)",
+      "canonicalName": "Chrysozephyrus scintillans",
+      "family": "Lycaenidae",
+      "genus": "Chrysozephyrus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Hasora schoenherr (Latreille, 1824)",
+      "canonicalName": "Hasora schoenherr",
+      "family": "Hesperiidae",
+      "genus": "Hasora",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Childrena zenobia (Leech, 1890)",
+      "canonicalName": "Childrena zenobia",
+      "family": "Nymphalidae",
+      "genus": "Childrena",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Parnassius cephalus Grum-Grshimailo, 1891",
+      "canonicalName": "Parnassius cephalus",
+      "family": "Papilionidae",
+      "genus": "Parnassius",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Appias libythea (Fabricius, 1775)",
+      "canonicalName": "Appias libythea",
+      "family": "Pieridae",
+      "genus": "Appias",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Carterocephalus silvicola (Meigen, 1829)",
+      "canonicalName": "Carterocephalus silvicola",
+      "family": "Hesperiidae",
+      "genus": "Carterocephalus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pedesta rubella (Devyatkin, 1996)",
+      "canonicalName": "Pedesta rubella",
+      "family": "Hesperiidae",
+      "genus": "Pedesta",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Byasa hedistus (Jordan, 1928)",
+      "canonicalName": "Byasa hedistus",
+      "family": "Papilionidae",
+      "genus": "Byasa",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Carterocephalus alcina Evans, 1939",
+      "canonicalName": "Carterocephalus alcina",
+      "family": "Hesperiidae",
+      "genus": "Carterocephalus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Cyrestis cocles Fabricius, 1787",
+      "canonicalName": "Cyrestis cocles",
+      "family": "Nymphalidae",
+      "genus": "Cyrestis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Matapa sasivarna (Moore, 1865)",
+      "canonicalName": "Matapa sasivarna",
+      "family": "Hesperiidae",
+      "genus": "Matapa",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Parnassius acdestis Grum-Grshimailo, 1891",
+      "canonicalName": "Parnassius acdestis",
+      "family": "Papilionidae",
+      "genus": "Parnassius",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Spalgis epius",
+      "canonicalName": "Spalgis epius",
+      "family": "Lycaenidae",
+      "genus": "Spalgis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Spialia galba (Fabricius, 1793)",
+      "canonicalName": "Spialia galba",
+      "family": "Hesperiidae",
+      "genus": "Spialia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Tanaecia julii Bougainville, 1837",
+      "canonicalName": "Tanaecia julii",
+      "family": "Nymphalidae",
+      "genus": "Tanaecia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Aporia delavayi (Oberthür, 1890)",
+      "canonicalName": "Aporia delavayi",
+      "family": "Pieridae",
+      "genus": "Aporia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Barca bicolor (Oberthür, 1896)",
+      "canonicalName": "Barca bicolor",
+      "family": "Hesperiidae",
+      "genus": "Barca",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Byasa dasarada (Moore, 1857)",
+      "canonicalName": "Byasa dasarada",
+      "family": "Papilionidae",
+      "genus": "Byasa",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Byasa polyeuctes (Doubleday, 1842)",
+      "canonicalName": "Byasa polyeuctes",
+      "family": "Papilionidae",
+      "genus": "Byasa",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Graphium alebion (Gray, 1853)",
+      "canonicalName": "Graphium alebion",
+      "family": "Papilionidae",
+      "genus": "Graphium",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Halpe dizangpusa Huang, 2002",
+      "canonicalName": "Halpe dizangpusa",
+      "family": "Hesperiidae",
+      "genus": "Halpe",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Jamides pura (Moore, 1886)",
+      "canonicalName": "Jamides pura",
+      "family": "Lycaenidae",
+      "genus": "Jamides",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Lebadea martha Fabricius, 1787",
+      "canonicalName": "Lebadea martha",
+      "family": "Nymphalidae",
+      "genus": "Lebadea",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Leucantigius atayalica (Shirôzu & Murayama, 1943)",
+      "canonicalName": "Leucantigius atayalica",
+      "family": "Lycaenidae",
+      "genus": "Leucantigius",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Lobocla contractus (Leech, 1894)",
+      "canonicalName": "Lobocla contractus",
+      "family": "Hesperiidae",
+      "genus": "Lobocla",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Neptis kuangtungensis Mell, 1923",
+      "canonicalName": "Neptis kuangtungensis",
+      "family": "Nymphalidae",
+      "genus": "Neptis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Parantica melaneus (Cramer)",
+      "canonicalName": "Parantica melaneus",
+      "family": "Nymphalidae",
+      "genus": "Parantica",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Parnassius maharaja Avinoff, 1916",
+      "canonicalName": "Parnassius maharaja",
+      "family": "Papilionidae",
+      "genus": "Parnassius",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Parnassius simo Gray, 1853",
+      "canonicalName": "Parnassius simo",
+      "family": "Papilionidae",
+      "genus": "Parnassius",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pirdana hyela (Hewitson, 1867)",
+      "canonicalName": "Pirdana hyela",
+      "family": "Hesperiidae",
+      "genus": "Pirdana",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Polytremis nascens (Leech, 1894)",
+      "canonicalName": "Polytremis nascens",
+      "family": "Hesperiidae",
+      "genus": "Polytremis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pseudocoladenia pinsbukana Shimonoya & Murayama, 1976",
+      "canonicalName": "Pseudocoladenia pinsbukana",
+      "family": "Hesperiidae",
+      "genus": "Pseudocoladenia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Tanaecia jahnu (Moore, 1857)",
+      "canonicalName": "Tanaecia jahnu",
+      "family": "Nymphalidae",
+      "genus": "Tanaecia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Ticherra acte (Moore, 1857)",
+      "canonicalName": "Ticherra acte",
+      "family": "Lycaenidae",
+      "genus": "Ticherra",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Unkana flava Evans, 1932",
+      "canonicalName": "Unkana flava",
+      "family": "Hesperiidae",
+      "genus": "Unkana",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Antigius attilia (Bremer, 1861)",
+      "canonicalName": "Antigius attilia",
+      "family": "Lycaenidae",
+      "genus": "Antigius",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Apostictopterus fuliginosus Leech, 1894",
+      "canonicalName": "Apostictopterus fuliginosus",
+      "family": "Hesperiidae",
+      "genus": "Apostictopterus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Araragi enthea (Janson, 1877)",
+      "canonicalName": "Araragi enthea",
+      "family": "Lycaenidae",
+      "genus": "Araragi",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Araschnia prorsoides (Blanchard, 1871)",
+      "canonicalName": "Araschnia prorsoides",
+      "family": "Nymphalidae",
+      "genus": "Araschnia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Argynnis anadyomene Felder, 1861",
+      "canonicalName": "Argynnis anadyomene",
+      "family": "Nymphalidae",
+      "genus": "Argynnis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Baltia butleri (Moore, 1882)",
+      "canonicalName": "Baltia butleri",
+      "family": "Pieridae",
+      "genus": "Baltia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Byasa nevilli (Wood-Mason, 1882)",
+      "canonicalName": "Byasa nevilli",
+      "family": "Papilionidae",
+      "genus": "Byasa",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Caprona alida (de Nicéville, 1891)",
+      "canonicalName": "Caprona alida",
+      "family": "Hesperiidae",
+      "genus": "Caprona",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Carcharodus alceae (Esper, 1780)",
+      "canonicalName": "Carcharodus alceae",
+      "family": "Hesperiidae",
+      "genus": "Carcharodus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Colias palaeno (Linnaeus, 1761)",
+      "canonicalName": "Colias palaeno",
+      "family": "Pieridae",
+      "genus": "Colias",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Darpa hanria Moore, 1865",
+      "canonicalName": "Darpa hanria",
+      "family": "Hesperiidae",
+      "genus": "Darpa",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Darpa striata (Druce, 1873)",
+      "canonicalName": "Darpa striata",
+      "family": "Hesperiidae",
+      "genus": "Darpa",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Dodona spec (Westwood, 1851)",
+      "canonicalName": "Dodona spec",
+      "family": "Lycaenidae",
+      "genus": "Dodona",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Elymnias nesaea Linnaeus, 1758",
+      "canonicalName": "Elymnias nesaea",
+      "family": "Nymphalidae",
+      "genus": "Elymnias",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Erionota acroleucus (Wood-Mason & de Nicéville, 1881)",
+      "canonicalName": "Erionota acroleucus",
+      "family": "Hesperiidae",
+      "genus": "Erionota",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Euploea core (Cramer, 1780)",
+      "canonicalName": "Euploea core",
+      "family": "Nymphalidae",
+      "genus": "Euploea",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Eurema andersoni (Moore, 1886)",
+      "canonicalName": "Eurema andersoni",
+      "family": "Pieridae",
+      "genus": "Eurema",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Euthalia lubentina Cramer, 1779",
+      "canonicalName": "Euthalia lubentina",
+      "family": "Nymphalidae",
+      "genus": "Euthalia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Graphium agetes (Westwood, 1841)",
+      "canonicalName": "Graphium agetes",
+      "family": "Papilionidae",
+      "genus": "Graphium",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Hasora chromus (Cramer, 1780)",
+      "canonicalName": "Hasora chromus",
+      "family": "Hesperiidae",
+      "genus": "Hasora",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Lethe diana (Butler, 1866)",
+      "canonicalName": "Lethe diana",
+      "family": "Nymphalidae",
+      "genus": "Lethe",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Lethe kansa (Moore, 1857)",
+      "canonicalName": "Lethe kansa",
+      "family": "Nymphalidae",
+      "genus": "Lethe",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Lethe mekara (Moore, 1857)",
+      "canonicalName": "Lethe mekara",
+      "family": "Nymphalidae",
+      "genus": "Lethe",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Lycaena li (Oberthür, 1886)",
+      "canonicalName": "Lycaena li",
+      "family": "Lycaenidae",
+      "genus": "Lycaena",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Melanitis leda Linnaeus, 1758",
+      "canonicalName": "Melanitis leda",
+      "family": "Nymphalidae",
+      "genus": "Melanitis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Mycalesis anaxias Hewitson, 1862",
+      "canonicalName": "Mycalesis anaxias",
+      "family": "Nymphalidae",
+      "genus": "Mycalesis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Nacaduba beroe (C.Felder & R.Felder, 1865)",
+      "canonicalName": "Nacaduba beroe",
+      "family": "Lycaenidae",
+      "genus": "Nacaduba",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Ochlodes klapperichi Evans, 1940",
+      "canonicalName": "Ochlodes klapperichi",
+      "family": "Hesperiidae",
+      "genus": "Ochlodes",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Parantica sita (Kollar, 1844)",
+      "canonicalName": "Parantica sita",
+      "family": "Nymphalidae",
+      "genus": "Parantica",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Parnassius imperator Oberthür, 1883",
+      "canonicalName": "Parnassius imperator",
+      "family": "Papilionidae",
+      "genus": "Parnassius",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Parnassius stubbendorfii Ménétriés, 1849",
+      "canonicalName": "Parnassius stubbendorfii",
+      "family": "Papilionidae",
+      "genus": "Parnassius",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pontia chloridice (Hübner, 1813)",
+      "canonicalName": "Pontia chloridice",
+      "family": "Pieridae",
+      "genus": "Pontia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Prioneris philonome (Boisduval, 1836)",
+      "canonicalName": "Prioneris philonome",
+      "family": "Pieridae",
+      "genus": "Prioneris",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pyroneura margherita (Doherty, 1889)",
+      "canonicalName": "Pyroneura margherita",
+      "family": "Hesperiidae",
+      "genus": "Pyroneura",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Rachana jalindra (Horsfield, 1829)",
+      "canonicalName": "Rachana jalindra",
+      "family": "Hesperiidae",
+      "genus": "Rachana",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Sarangesa dasahara (Moore, 1865)",
+      "canonicalName": "Sarangesa dasahara",
+      "family": "Hesperiidae",
+      "genus": "Sarangesa",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Scobura isota (Swinhoe, 1893)",
+      "canonicalName": "Scobura isota",
+      "family": "Hesperiidae",
+      "genus": "Scobura",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Suastus minuta (Moore, 1877)",
+      "canonicalName": "Suastus minuta",
+      "family": "Hesperiidae",
+      "genus": "Suastus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Symbrenthia hypselis Godart, 1823",
+      "canonicalName": "Symbrenthia hypselis",
+      "family": "Nymphalidae",
+      "genus": "Symbrenthia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Thersamonia thersamon (Esper, 1784)",
+      "canonicalName": "Thersamonia thersamon",
+      "family": "Lycaenidae",
+      "genus": "Thersamonia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Aeromachus piceus Leech, 1894",
+      "canonicalName": "Aeromachus piceus",
+      "family": "Hesperiidae",
+      "genus": "Aeromachus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Aglais caschmirensis",
+      "canonicalName": "Aglais caschmirensis",
+      "family": "Nymphalidae",
+      "genus": "Aglais",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Aglais ladakensis",
+      "canonicalName": "Aglais ladakensis",
+      "family": "Nymphalidae",
+      "genus": "Aglais",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Agriades pheretiades (Eversmann, 1843)",
+      "canonicalName": "Agriades pheretiades",
+      "family": "Lycaenidae",
+      "genus": "Agriades",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Aldania raddei (Bremer, 1861)",
+      "canonicalName": "Aldania raddei",
+      "family": "Nymphalidae",
+      "genus": "Aldania",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Ampittia dalailama (Mabille, 1876)",
+      "canonicalName": "Ampittia dalailama",
+      "family": "Hesperiidae",
+      "genus": "Ampittia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Ampittia nanus (Leech, 1890)",
+      "canonicalName": "Ampittia nanus",
+      "family": "Hesperiidae",
+      "genus": "Ampittia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Ancistroides nigrita (Latreille, 1824)",
+      "canonicalName": "Ancistroides nigrita",
+      "family": "Hesperiidae",
+      "genus": "Ancistroides",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Anthene emolus (Godart, 1823)",
+      "canonicalName": "Anthene emolus",
+      "family": "Lycaenidae",
+      "genus": "Anthene",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Apatura nycteis (Ménétriés, 1859)",
+      "canonicalName": "Apatura nycteis",
+      "family": "Nymphalidae",
+      "genus": "Apatura",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Aporia genestieri Oberthür, 1902",
+      "canonicalName": "Aporia genestieri",
+      "family": "Pieridae",
+      "genus": "Aporia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Aporia leucodice (Eversmann, 1843)",
+      "canonicalName": "Aporia leucodice",
+      "family": "Pieridae",
+      "genus": "Aporia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Aporia procris Leech, 1890",
+      "canonicalName": "Aporia procris",
+      "family": "Pieridae",
+      "genus": "Aporia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Araschnia davidis Poujade, 1885",
+      "canonicalName": "Araschnia davidis",
+      "family": "Nymphalidae",
+      "genus": "Araschnia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Arhopala eumolphus (Cramer, 1782)",
+      "canonicalName": "Arhopala eumolphus",
+      "family": "Lycaenidae",
+      "genus": "Arhopala",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Ariadne merione (Cramer, 1779)",
+      "canonicalName": "Ariadne merione",
+      "family": "Nymphalidae",
+      "genus": "Ariadne",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Aricia agestis (Denis & Schiffermüller), 1775",
+      "canonicalName": "Aricia agestis",
+      "family": "Lycaenidae",
+      "genus": "Aricia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Artopoetes pryeri (Murray, 1873)",
+      "canonicalName": "Artopoetes pryeri",
+      "family": "Lycaenidae",
+      "genus": "Artopoetes",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Bhutanitis thaidina (Blanchard, 1871)",
+      "canonicalName": "Bhutanitis thaidina",
+      "family": "Papilionidae",
+      "genus": "Bhutanitis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Bibasis etelka (Hewitson, 1871)",
+      "canonicalName": "Bibasis etelka",
+      "family": "Hesperiidae",
+      "genus": "Bibasis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Byasa alcinous (Klug, 1836)",
+      "canonicalName": "Byasa alcinous",
+      "family": "Papilionidae",
+      "genus": "Byasa",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Byasa crassipes (Oberthür, 1879)",
+      "canonicalName": "Byasa crassipes",
+      "family": "Papilionidae",
+      "genus": "Byasa",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Byasa impediens (Seitz, 1907)",
+      "canonicalName": "Byasa impediens",
+      "family": "Papilionidae",
+      "genus": "Byasa",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Caerulea coeligena (Oberthür, 1876)",
+      "canonicalName": "Caerulea coeligena",
+      "family": "Lycaenidae",
+      "genus": "Caerulea",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Caltoris tulsi (de Nicéville, 1883)",
+      "canonicalName": "Caltoris tulsi",
+      "family": "Hesperiidae",
+      "genus": "Caltoris",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Capila pennicillatum (de Nicéville, 1892)",
+      "canonicalName": "Capila pennicillatum",
+      "family": "Hesperiidae",
+      "genus": "Capila",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Capila phanaeus (Hewitson, 1867)",
+      "canonicalName": "Capila phanaeus",
+      "family": "Hesperiidae",
+      "genus": "Capila",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Capila pieridoides",
+      "canonicalName": "Capila pieridoides",
+      "family": "Hesperiidae",
+      "genus": "Capila",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Carterocephalus christophi Grum-Grshimailo, 1891",
+      "canonicalName": "Carterocephalus christophi",
+      "family": "Hesperiidae",
+      "genus": "Carterocephalus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Carterocephalus dieckmanni Graeser, 1888",
+      "canonicalName": "Carterocephalus dieckmanni",
+      "family": "Hesperiidae",
+      "genus": "Carterocephalus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Carterocephalus houangty Oberthür, 1886",
+      "canonicalName": "Carterocephalus houangty",
+      "family": "Hesperiidae",
+      "genus": "Carterocephalus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Catochrysops panormus (Felder, 1860)",
+      "canonicalName": "Catochrysops panormus",
+      "family": "Lycaenidae",
+      "genus": "Catochrysops",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Catochrysops strabo (Fabricius, 1793)",
+      "canonicalName": "Catochrysops strabo",
+      "family": "Lycaenidae",
+      "genus": "Catochrysops",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Catopsilia scylla (Linnaeus, 1763)",
+      "canonicalName": "Catopsilia scylla",
+      "family": "Pieridae",
+      "genus": "Catopsilia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Celaenorrhinus consanguinea Leech, 1891",
+      "canonicalName": "Celaenorrhinus consanguinea",
+      "family": "Hesperiidae",
+      "genus": "Celaenorrhinus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Celastrina filipjevi (Riley, 1934)",
+      "canonicalName": "Celastrina filipjevi",
+      "family": "Lycaenidae",
+      "genus": "Celastrina",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Celastrina morsheadi (Evans, 1915)",
+      "canonicalName": "Celastrina morsheadi",
+      "family": "Lycaenidae",
+      "genus": "Celastrina",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Celastrina sugitanii (Matsumura, 1927)",
+      "canonicalName": "Celastrina sugitanii",
+      "family": "Lycaenidae",
+      "genus": "Celastrina",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Choaspes subcaudata (C.Felder & R.Felder, 1867)",
+      "canonicalName": "Choaspes subcaudata",
+      "family": "Hesperiidae",
+      "genus": "Choaspes",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Chrysozephyrus mushaellus (Matsumura, 1938)",
+      "canonicalName": "Chrysozephyrus mushaellus",
+      "family": "Lycaenidae",
+      "genus": "Chrysozephyrus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Chrysozephyrus souleana (Riley, 1939)",
+      "canonicalName": "Chrysozephyrus souleana",
+      "family": "Lycaenidae",
+      "genus": "Chrysozephyrus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Chrysozephyrus watsoni (Evans, 1927)",
+      "canonicalName": "Chrysozephyrus watsoni",
+      "family": "Lycaenidae",
+      "genus": "Chrysozephyrus",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Cirrochroa aoris Doubleday, 1847",
+      "canonicalName": "Cirrochroa aoris",
+      "family": "Nymphalidae",
+      "genus": "Cirrochroa",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Clossiana selenis (Eversmann, 1837)",
+      "canonicalName": "Clossiana selenis",
+      "family": "Nymphalidae",
+      "genus": "Clossiana",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Coenonympha hero (Linnaeus, 1761)",
+      "canonicalName": "Coenonympha hero",
+      "family": "Nymphalidae",
+      "genus": "Coenonympha",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Coenonympha pamphilus (Linnaeus, 1758)",
+      "canonicalName": "Coenonympha pamphilus",
+      "family": "Nymphalidae",
+      "genus": "Coenonympha",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Coladenia agni (de Nicéville, 1883)",
+      "canonicalName": "Coladenia agni",
+      "family": "Hesperiidae",
+      "genus": "Coladenia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Coladenia buchananii (de Nicéville, 1889)",
+      "canonicalName": "Coladenia buchananii",
+      "family": "Hesperiidae",
+      "genus": "Coladenia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Colias heos (Herbst, 1792)",
+      "canonicalName": "Colias heos",
+      "family": "Pieridae",
+      "genus": "Colias",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Colias staudingeri Alphéraky, 1881",
+      "canonicalName": "Colias staudingeri",
+      "family": "Pieridae",
+      "genus": "Colias",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Colias tyche (Böber, 1812)",
+      "canonicalName": "Colias tyche",
+      "family": "Pieridae",
+      "genus": "Colias",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Colias wanda",
+      "canonicalName": "Colias wanda",
+      "family": "Pieridae",
+      "genus": "Colias",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Cupido minimus Füssly, 1775",
+      "canonicalName": "Cupido minimus",
+      "family": "Lycaenidae",
+      "genus": "Cupido",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Cupitha purreea (Moore, 1877)",
+      "canonicalName": "Cupitha purreea",
+      "family": "Hesperiidae",
+      "genus": "Cupitha",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Cyrestis themire Honrath, 1884",
+      "canonicalName": "Cyrestis themire",
+      "family": "Nymphalidae",
+      "genus": "Cyrestis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Dercas nina Mell, 1913",
+      "canonicalName": "Dercas nina",
+      "family": "Pieridae",
+      "genus": "Dercas",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Deudorix sankakuhonis (Matsumura, 1938)",
+      "canonicalName": "Deudorix sankakuhonis",
+      "family": "Lycaenidae",
+      "genus": "Deudorix",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Dilipa morgiana (Westwood, 1850)",
+      "canonicalName": "Dilipa morgiana",
+      "family": "Nymphalidae",
+      "genus": "Dilipa",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Discophora sondaica Boisduval, 1836",
+      "canonicalName": "Discophora sondaica",
+      "family": "Nymphalidae",
+      "genus": "Discophora",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Discophora timora",
+      "canonicalName": "Discophora timora",
+      "family": "Nymphalidae",
+      "genus": "Discophora",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Drupadia scaeva",
+      "canonicalName": "Drupadia scaeva",
+      "family": "Lycaenidae",
+      "genus": "Drupadia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Elymnias malelas (Hewitson, 1863)",
+      "canonicalName": "Elymnias malelas",
+      "family": "Nymphalidae",
+      "genus": "Elymnias",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Erionota grandis (Leech, 1890)",
+      "canonicalName": "Erionota grandis",
+      "family": "Hesperiidae",
+      "genus": "Erionota",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Euploea sylvester (Fabricius, 1793)",
+      "canonicalName": "Euploea sylvester",
+      "family": "Nymphalidae",
+      "genus": "Euploea",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Euthalia monina Fabricius, 1787",
+      "canonicalName": "Euthalia monina",
+      "family": "Nymphalidae",
+      "genus": "Euthalia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Everes sebrus (Hübner, 1824)",
+      "canonicalName": "Everes sebrus",
+      "family": "Lycaenidae",
+      "genus": "Everes",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Faunis aerope Leech, 1890",
+      "canonicalName": "Faunis aerope",
+      "family": "Nymphalidae",
+      "genus": "Faunis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Faunis canens Hübner",
+      "canonicalName": "Faunis canens",
+      "family": "Nymphalidae",
+      "genus": "Faunis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Favonius korshunovi",
+      "canonicalName": "Favonius korshunovi",
+      "family": "Lycaenidae",
+      "genus": "Favonius",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Freyeria putli (Kollar)",
+      "canonicalName": "Freyeria putli",
+      "family": "Lycaenidae",
+      "genus": "Freyeria",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Gandaca harina (Horsfield, 1829)",
+      "canonicalName": "Gandaca harina",
+      "family": "Pieridae",
+      "genus": "Gandaca",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Gangara thyrsis (Fabricius, 1775)",
+      "canonicalName": "Gangara thyrsis",
+      "family": "Hesperiidae",
+      "genus": "Gangara",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Ginzia frivaldsky (Lederer, 1855)",
+      "canonicalName": "Ginzia frivaldsky",
+      "family": "Lycaenidae",
+      "genus": "Ginzia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Gonepteryx maxima Butler, 1885",
+      "canonicalName": "Gonepteryx maxima",
+      "family": "Pieridae",
+      "genus": "Gonepteryx",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Gonerilia seraphim (Oberthür, 1886)",
+      "canonicalName": "Gonerilia seraphim",
+      "family": "Lycaenidae",
+      "genus": "Gonerilia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Graphium aristeus (Stoll, 1780)",
+      "canonicalName": "Graphium aristeus",
+      "family": "Papilionidae",
+      "genus": "Graphium",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Graphium mandarinus (Oberthür, 1879)",
+      "canonicalName": "Graphium mandarinus",
+      "family": "Papilionidae",
+      "genus": "Graphium",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Graphium sichuanica (Koiwaya, 1993)",
+      "canonicalName": "Graphium sichuanica",
+      "family": "Papilionidae",
+      "genus": "Graphium",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Halpe zema (Hewitson, 1877)",
+      "canonicalName": "Halpe zema",
+      "family": "Hesperiidae",
+      "genus": "Halpe",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Hasora taminatus (Hübner, 1818)",
+      "canonicalName": "Hasora taminatus",
+      "family": "Hesperiidae",
+      "genus": "Hasora",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Herona marathus Doubleday, 1848",
+      "canonicalName": "Herona marathus",
+      "family": "Nymphalidae",
+      "genus": "Herona",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Hypolimnas misippus Linnaeus, 1764",
+      "canonicalName": "Hypolimnas misippus",
+      "family": "Nymphalidae",
+      "genus": "Hypolimnas",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Ideopsis similis (Linnaeus, 1758)",
+      "canonicalName": "Ideopsis similis",
+      "family": "Nymphalidae",
+      "genus": "Ideopsis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Jamides elpis",
+      "canonicalName": "Jamides elpis",
+      "family": "Lycaenidae",
+      "genus": "Jamides",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Koruthaialos rubecula (Plötz, 1882)",
+      "canonicalName": "Koruthaialos rubecula",
+      "family": "Hesperiidae",
+      "genus": "Koruthaialos",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Lelecella limenitoides Oberthür, 1890",
+      "canonicalName": "Lelecella limenitoides",
+      "family": "Nymphalidae",
+      "genus": "Lelecella",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Leptalina unicolor (Bremer & Grey, 1853)",
+      "canonicalName": "Leptalina unicolor",
+      "family": "Hesperiidae",
+      "genus": "Leptalina",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Lethe andersoni (Atkinson, 1871)",
+      "canonicalName": "Lethe andersoni",
+      "family": "Nymphalidae",
+      "genus": "Lethe",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Lethe dura (Marshall, 1882)",
+      "canonicalName": "Lethe dura",
+      "family": "Nymphalidae",
+      "genus": "Lethe",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Lethe rohria Fabricius, 1787",
+      "canonicalName": "Lethe rohria",
+      "family": "Nymphalidae",
+      "genus": "Lethe",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Lethe sura (Doubleday, 1849)",
+      "canonicalName": "Lethe sura",
+      "family": "Nymphalidae",
+      "genus": "Lethe",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Limenitis doerriesi Staudinger, 1892",
+      "canonicalName": "Limenitis doerriesi",
+      "family": "Nymphalidae",
+      "genus": "Limenitis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Limenitis moltrechti Kardakoff, 1928",
+      "canonicalName": "Limenitis moltrechti",
+      "family": "Nymphalidae",
+      "genus": "Limenitis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Limenitis sydyi Lederer, 1853",
+      "canonicalName": "Limenitis sydyi",
+      "family": "Nymphalidae",
+      "genus": "Limenitis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Luehdorfia puziloi (Erschoff, 1872)",
+      "canonicalName": "Luehdorfia puziloi",
+      "family": "Papilionidae",
+      "genus": "Luehdorfia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Lycaena ouang (Oberthür, 1891)",
+      "canonicalName": "Lycaena ouang",
+      "family": "Lycaenidae",
+      "genus": "Lycaena",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Mandarinia regalis (Leech, 1889)",
+      "canonicalName": "Mandarinia regalis",
+      "family": "Nymphalidae",
+      "genus": "Mandarinia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Maneca bhotea (Moore, 1884)",
+      "canonicalName": "Maneca bhotea",
+      "family": "Lycaenidae",
+      "genus": "Maneca",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Melitaea didymoides Eversmann, 1847",
+      "canonicalName": "Melitaea didymoides",
+      "family": "Nymphalidae",
+      "genus": "Melitaea",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Melitaea romanovi Grum-Grshimailo, 1891",
+      "canonicalName": "Melitaea romanovi",
+      "family": "Nymphalidae",
+      "genus": "Melitaea",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Mycalesis perseus Fabricius, 1775",
+      "canonicalName": "Mycalesis perseus",
+      "family": "Nymphalidae",
+      "genus": "Mycalesis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Mycalesis visala Moore, 1857",
+      "canonicalName": "Mycalesis visala",
+      "family": "Nymphalidae",
+      "genus": "Mycalesis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Neptis beroe Leech, 1890",
+      "canonicalName": "Neptis beroe",
+      "family": "Nymphalidae",
+      "genus": "Neptis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Neptis manasa Moore, 1857",
+      "canonicalName": "Neptis manasa",
+      "family": "Nymphalidae",
+      "genus": "Neptis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Neptis philyra Ménétriés, 1859",
+      "canonicalName": "Neptis philyra",
+      "family": "Nymphalidae",
+      "genus": "Neptis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Neptis sankara (Kollar, 1844)",
+      "canonicalName": "Neptis sankara",
+      "family": "Nymphalidae",
+      "genus": "Neptis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Neptis speyeri Staudinger, 1887",
+      "canonicalName": "Neptis speyeri",
+      "family": "Nymphalidae",
+      "genus": "Neptis",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Ochlodes linga Evans, 1939",
+      "canonicalName": "Ochlodes linga",
+      "family": "Hesperiidae",
+      "genus": "Ochlodes",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Ochlodes thibetana (Oberthür, 1886)",
+      "canonicalName": "Ochlodes thibetana",
+      "family": "Hesperiidae",
+      "genus": "Ochlodes",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Orthomiella pontis (Elwes, 1887)",
+      "canonicalName": "Orthomiella pontis",
+      "family": "Lycaenidae",
+      "genus": "Orthomiella",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Orthomiella rantaizana Wileman, 1910",
+      "canonicalName": "Orthomiella rantaizana",
+      "family": "Lycaenidae",
+      "genus": "Orthomiella",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pantoporia hordonia (Stoll, 1790)",
+      "canonicalName": "Pantoporia hordonia",
+      "family": "Nymphalidae",
+      "genus": "Pantoporia",
+      "source": "GBIF Species API"
+    },
+    {
+      "scientificName": "Pantoporia recurva (Leech, 1892)",
+      "canonicalName": "Pantoporia recurva",
+      "family": "Nymphalidae",
+      "genus": "Pantoporia",
+      "source": "GBIF Species API"
+    }
+  ],
+  "note": "当前仅基于 GBIF/CoL 已获取俗名统计，未伪造中文名；建议后续接入人工补录流程。"
+}
